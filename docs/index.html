@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Radar de Subastas</title>
+  <meta name="description" content="Lotes de subastas oficiales en Colombia, filtrados por tu presupuesto.">
+  <meta name="theme-color" content="#0b2545">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/favicon.png">
+  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Radar Subastas">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-fila">
+      <h1><img src="iconos/favicon.png" alt="" width="26" height="26"> Radar de Subastas</h1>
+      <button id="btn-actualizar" class="btn-icono" aria-label="Actualizar datos">⟳ Actualizar</button>
+    </div>
+    <div class="modos" role="tablist" aria-label="Modo">
+      <button role="tab" data-modo="aprender">🐣 Poco riesgo / Aprender</button>
+      <button role="tab" data-modo="normal">🚗 Normal</button>
+    </div>
+    <p class="antiestafa" role="note">⚠️ Las entidades nunca piden dinero por WhatsApp, teléfono ni a cuentas personales. Puja solo en la página oficial.</p>
+  </header>
+
+  <main>
+    <!-- PANTALLA: LOTES -->
+    <section id="pantalla-lotes" class="pantalla activa">
+      <p id="info-consulta" class="info-consulta">Cargando…</p>
+      <div id="avisos-fuentes"></div>
+
+      <details id="panel-filtros" class="panel-filtros">
+        <summary>🔎 Filtros y orden <span id="resumen-filtros"></span></summary>
+        <div class="filtros">
+          <label>Precio base máximo
+            <input id="f-precio" inputmode="numeric" placeholder="Sin tope" autocomplete="off">
+          </label>
+          <label>Depósito que puedo pagar (máximo)
+            <input id="f-deposito" inputmode="numeric" placeholder="Sin tope" autocomplete="off">
+          </label>
+          <label>Categoría
+            <select id="f-categoria"></select>
+          </label>
+          <label>Ciudad
+            <select id="f-ciudad"></select>
+          </label>
+          <label>Entidad vendedora
+            <select id="f-entidad"></select>
+          </label>
+          <label>Cierra en los próximos
+            <select id="f-dias">
+              <option value="">Cualquier fecha</option>
+              <option value="1">1 día</option>
+              <option value="3">3 días</option>
+              <option value="7">7 días</option>
+              <option value="15">15 días</option>
+              <option value="30">30 días</option>
+            </select>
+          </label>
+          <label>Buscar texto
+            <input id="f-texto" type="search" placeholder="Ej.: oro, Toyota, Medellín" autocomplete="off">
+          </label>
+          <label>Ordenar por
+            <select id="f-orden">
+              <option value="cierre">Cierre más próximo</option>
+              <option value="precio-asc">Precio: menor a mayor</option>
+              <option value="precio-desc">Precio: mayor a menor</option>
+              <option value="novedad">Más nuevos primero</option>
+            </select>
+          </label>
+          <button id="btn-limpiar" class="btn-secundario" type="button">Limpiar filtros</button>
+        </div>
+      </details>
+
+      <p id="conteo" class="conteo"></p>
+      <div id="lista" class="lista"></div>
+      <button id="btn-mas" class="btn-secundario btn-mas" hidden>Ver más lotes</button>
+    </section>
+
+    <!-- PANTALLA: FUENTES -->
+    <section id="pantalla-fuentes" class="pantalla">
+      <h2>Fuentes oficiales</h2>
+      <p class="ayuda">El robot consulta estas páginas una vez al día (6:00 a. m., hora Colombia). La app solo muestra información pública: <b>nunca puja, paga ni inicia sesión por ti</b>.</p>
+      <div id="lista-fuentes"></div>
+    </section>
+
+    <!-- PANTALLA: AJUSTES / MIS DATOS -->
+    <section id="pantalla-ajustes" class="pantalla">
+      <h2>Mis datos y ajustes</h2>
+      <div class="tarjeta-simple">
+        <h3>Modo "Poco riesgo / Aprender"</h3>
+        <label>Presupuesto máximo por defecto
+          <input id="a-tope-aprender" inputmode="numeric" autocomplete="off">
+        </label>
+        <p class="ayuda">Se usa como "Precio base máximo" cuando cambias a este modo.</p>
+      </div>
+      <div class="tarjeta-simple">
+        <h3>🔒 Privacidad</h3>
+        <p class="ayuda">Tus ajustes y datos personales se guardan <b>solo en este celular</b>. Nunca se envían al repositorio (que es público) ni a ningún servidor.</p>
+        <button id="btn-exportar" class="btn-secundario">⬇️ Exportar respaldo</button>
+        <label class="btn-secundario btn-archivo">⬆️ Importar respaldo
+          <input id="in-importar" type="file" accept="application/json,.json" hidden>
+        </label>
+        <button id="btn-borrar" class="btn-peligro">Borrar mis datos de este celular</button>
+      </div>
+      <div class="tarjeta-simple">
+        <h3>🤖 Pedir una consulta nueva al robot</h3>
+        <p class="ayuda">El robot corre solo cada día a las 6:00 a. m. Si quieres datos más frescos, puedes pedirle otra consulta desde GitHub (máximo 2 al día, para respetar los sitios):</p>
+        <ol class="ayuda">
+          <li>Toca el botón de abajo (se abre GitHub; inicia sesión con tu cuenta).</li>
+          <li>Toca <b>"Run workflow"</b> y otra vez <b>"Run workflow"</b> (botón verde).</li>
+          <li>Espera 2–4 minutos y toca <b>⟳ Actualizar</b> aquí.</li>
+        </ol>
+        <a id="link-robot" class="btn-secundario" target="_blank" rel="noopener">Abrir el robot en GitHub</a>
+      </div>
+      <div class="tarjeta-simple">
+        <h3>📲 Instalar en el celular</h3>
+        <p class="ayuda"><b>Android (Chrome):</b> menú ⋮ → "Agregar a la pantalla principal" o "Instalar app".<br>
+        <b>iPhone (Safari):</b> botón Compartir (cuadro con flecha) → "Agregar a inicio".</p>
+      </div>
+      <p class="ayuda version">Radar de Subastas · Fase 1</p>
+    </section>
+  </main>
+
+  <nav class="barra-inferior">
+    <button data-pantalla="lotes" class="activa">📋<span>Lotes</span></button>
+    <button data-pantalla="fuentes">🏛️<span>Fuentes</span></button>
+    <button data-pantalla="ajustes">⚙️<span>Mis datos</span></button>
+  </nav>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

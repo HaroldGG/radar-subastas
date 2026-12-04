@@ -1,0 +1,42 @@
+{
+ "actualizado": "2026-12-04T09:09:38-05:00",
+ "ejecuciones": {
+  "2026-12-03": 1,
+  "2026-12-04": 1
+ },
+ "max_ejecuciones_dia": 2,
+ "fuentes": [
+  {
+   "id": "el_martillo",
+   "nombre": "El Martillo del Banco Popular",
+   "url": "https://www.elmartillo.com.co",
+   "tipo": "bancaria",
+   "modos": [
+    "aprender",
+    "normal"
+   ],
+   "descripcion": "Martillo del Banco Popular. Vende bienes de la DIAN, SAE, Banco Popular, entidades públicas y empresas: joyas, vehículos, chatarra, inmuebles y más. El saldo se paga en 4 días hábiles; comisión usual 2,5 % + IVA sobre la adjudicación.",
+   "ultima_ok": "2026-12-04T09:09:38-05:00",
+   "cantidad": 234,
+   "ultimo_intento": "2026-12-04T09:09:38-05:00",
+   "ok": true,
+   "error": null
+  }
+ ],
+ "proximamente": [
+  {
+   "id": "superbid",
+   "nombre": "Superbid Colombia",
+   "url": "https://www.superbid.com.co",
+   "tipo": "privada",
+   "nota": "Conector previsto para la Fase 2."
+  },
+  {
+   "id": "cisa",
+   "nombre": "CISA – Inmuebles del Estado",
+   "url": "https://inmuebles.cisa.gov.co/PortalComercializacion",
+   "tipo": "gubernamental",
+   "nota": "Conector previsto para la Fase 2."
+  }
+ ]
+}
