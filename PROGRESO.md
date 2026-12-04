@@ -2,7 +2,7 @@
 
 > Leer este archivo al empezar cada sesión.
 
-## Estado actual: Fase 1 construida y probada en GitHub — falta publicarla
+## Estado actual: Fase 1 publicada — esperando visto bueno
 
 ## Hecho
 - **Prueba de acceso a El Martillo (2026-12-03)**
@@ -35,11 +35,14 @@
   "Mis datos" con exportar/importar respaldo. Funciona sin conexión (service worker).
 
 ## Pendiente
-1. Fusionar la solicitud de cambios #1 a `main` (la aprueba el dueño desde GitHub;
-   a Claude no se le permite escribir en `main` directamente).
-2. En GitHub: Settings → Pages → Source: **GitHub Actions** (paso manual, una vez).
-3. Ejecutar "Publicar app" y comprobar el enlace https://haroldgg.github.io/radar-subastas/
-4. Visto bueno de la Fase 1 → Fase 2 y Fase 3 (ver el pedido original).
+1. Visto bueno del dueño a la Fase 1 → luego Fase 2 y Fase 3 (ver el pedido original).
+
+## Publicación (2026-12-04)
+- App en línea: https://haroldgg.github.io/radar-subastas/ (GitHub Pages, origen "GitHub Actions").
+- A Claude no se le permite escribir en `main`: cada cambio va en una solicitud de
+  cambios (pull request) que el dueño aprueba desde el celular ("Merge pull request").
+- La primera publicación falló con versiones viejas de las acciones; se actualizó a
+  checkout v7, setup-python v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5.
 
 ## Decisiones
 - Datos en `docs/data/*.json` dentro del repositorio (público). Nada personal ahí.
