@@ -2,7 +2,7 @@
 
 > Leer este archivo al empezar cada sesión.
 
-## Estado actual: Fase 1 construida — falta publicarla (ver "Pendiente")
+## Estado actual: Fase 1 construida y probada en GitHub — falta publicarla
 
 ## Hecho
 - **Prueba de acceso a El Martillo (2026-12-03)**
@@ -12,8 +12,8 @@
   - robots.txt de El Martillo: `Disallow:` vacío → permite todo.
   - No se encontraron términos que prohíban la consulta automatizada (revisadas
     "Cómo funciona", "Cómo participar" y condiciones de un lote).
-  - Desde GitHub Actions: **pendiente** (no se pudo subir el código, ver abajo). El
-    flujo `robot.yml` ya incluye un paso de "Prueba de acceso" que lo comprueba.
+  - Desde GitHub Actions (2026-12-04): **funciona**. El robot corrió en la rama de
+    trabajo, El Martillo respondió bien y se obtuvieron 234 lotes.
 - **Conector El Martillo** (`fuentes/el_martillo.py`)
   - El sitio pide los lotes a un servicio interno que responde JSON (POST al portlet
     `ZonaPublicaPublicacionLotes`). Lo usamos directamente: no hace falta Playwright.
@@ -35,14 +35,11 @@
   "Mis datos" con exportar/importar respaldo. Funciona sin conexión (service worker).
 
 ## Pendiente
-1. **Acceso de Claude al repositorio en GitHub** (el push fue rechazado: falta
-   instalar la app de Claude en GitHub). Sin esto no se puede subir nada.
-2. Llevar el trabajo a la rama `main` (los horarios automáticos de GitHub solo
-   corren en `main`) — requiere el visto bueno del dueño.
-3. En GitHub: Settings → Pages → Source: **GitHub Actions** (paso manual, una vez).
-4. Ejecutar el robot una vez desde Actions y confirmar que El Martillo no bloquea a
-   GitHub (regla 4).
-5. Fase 2 y Fase 3 (ver el pedido original).
+1. Fusionar la solicitud de cambios #1 a `main` (la aprueba el dueño desde GitHub;
+   a Claude no se le permite escribir en `main` directamente).
+2. En GitHub: Settings → Pages → Source: **GitHub Actions** (paso manual, una vez).
+3. Ejecutar "Publicar app" y comprobar el enlace https://haroldgg.github.io/radar-subastas/
+4. Visto bueno de la Fase 1 → Fase 2 y Fase 3 (ver el pedido original).
 
 ## Decisiones
 - Datos en `docs/data/*.json` dentro del repositorio (público). Nada personal ahí.
