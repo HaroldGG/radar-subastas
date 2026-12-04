@@ -1,7 +1,7 @@
 /* Service worker: guarda la app para abrirla rápido y sin conexión.
    Los datos (data/*.json) se piden primero a internet y, si no hay red,
    se usa la última copia guardada. */
-const VERSION = 'radar-v1';
+const VERSION = 'radar-v2';
 const APP = ['./', 'index.html', 'estilos.css', 'app.js', 'manifest.webmanifest',
   'iconos/icono-192.png', 'iconos/icono-512.png', 'iconos/favicon.png', 'iconos/apple-touch-icon.png'];
 

@@ -36,6 +36,7 @@ class MiFuente(Fuente):
     modos = ("aprender", "normal")      # en qué modos de la app aparece
     descripcion = "Una frase que explique qué vende y cómo funciona."
     pausa_segundos = 2.0
+    plazo_saldo = ""                    # ej. "4 días hábiles" (plazo para pagar si ganas)
 
     def obtener_lotes(self) -> list[Lote]:
         lotes = []
@@ -60,6 +61,9 @@ class MiFuente(Fuente):
                     fecha_apertura=fecha_co(item.get("inicio")),   # "AAAA-MM-DD HH:MM:SS" hora Colombia
                     fecha_cierre=fecha_co(item.get("cierre")),
                     foto=item.get("foto_url"),                     # URL de la foto, si existe
+                    # Porcentajes que se suman al valor adjudicado (None si la fuente no lo dice)
+                    recargos={"comision_pct": None, "iva_comision_pct": None,
+                              "iva_venta_pct": None, "impuesto_remate_pct": None},
                 ))
             if not datos.get("hay_mas"):
                 break

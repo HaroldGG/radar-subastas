@@ -152,6 +152,8 @@ def main() -> int:
             continue
 
         print(f"   ✓ {len(lotes)} lotes recibidos")
+        for a in fuente.advertencias:
+            print(f"   ⚠ {a}")
         if args.sin_guardar:
             for l in lotes[:: max(1, len(lotes) // 6)][:6]:
                 print(f"   · [{l.categoria}] {l.titulo} | {l.entidad} | {l.ciudad} | base {formato_pesos(l.precio_base)}"
@@ -180,7 +182,8 @@ def main() -> int:
                 l["estado"] = "cerrado" if ya_cerro(l, ahora) or not l.get("fecha_cierre") else "retirado"
                 salieron.append(l)
 
-        info.update(ok=True, error=None, ultima_ok=ahora.isoformat(), cantidad=len(actuales))
+        info.update(ok=True, error=None, ultima_ok=ahora.isoformat(), cantidad=len(actuales),
+                    advertencia=" ".join(fuente.advertencias) or None)
         info_fuentes.append(info)
         resumen.append(f"- ✅ {fuente.nombre}: {len(actuales)} lotes abiertos, "
                        f"{sum(1 for l in nuevos_lotes if l['fuente'] == fuente.id and l.get('nuevo'))} nuevos")
