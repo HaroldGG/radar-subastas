@@ -60,6 +60,9 @@ class Lote:
     descripcion: str = ""
     tipo_venta: str = ""        # ej. "Subasta virtual", "Venta directa"
     comision_pct: float | None = None
+    # Cobros que se suman al valor adjudicado (porcentajes). None = la fuente no lo dice.
+    # Llaves: comision_pct, iva_comision_pct, iva_venta_pct, impuesto_remate_pct, segun_descripcion
+    recargos: dict = field(default_factory=dict)
     estado: str = "abierto"     # abierto / cerrado / retirado
     visto_primera_vez: str | None = None  # lo llena el robot
     extra: dict = field(default_factory=dict)
@@ -82,11 +85,14 @@ class Fuente:
     modos: tuple = ("aprender", "normal")
     descripcion: str = ""
     pausa_segundos: float = 2.0  # pausa respetuosa entre páginas
+    plazo_saldo: str = ""        # plazo para pagar el saldo si ganas, ej. "4 días hábiles"
 
     def __init__(self) -> None:
         self.sesion = requests.Session()
         self.sesion.headers["User-Agent"] = USER_AGENT
         self.sesion.headers["Accept-Language"] = "es-CO,es;q=0.9"
+        # Avisos no graves de la última consulta (se muestran en la pantalla Fuentes)
+        self.advertencias: list[str] = []
 
     def pausa(self) -> None:
         time.sleep(self.pausa_segundos)
@@ -104,6 +110,7 @@ class Fuente:
             "tipo": self.tipo,
             "modos": list(self.modos),
             "descripcion": self.descripcion,
+            "plazo_saldo": self.plazo_saldo,
         }
 
 

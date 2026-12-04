@@ -2,7 +2,7 @@
 
 > Leer este archivo al empezar cada sesión.
 
-## Estado actual: Fase 1 publicada — esperando visto bueno
+## Estado actual: Fase 1 publicada + costo real y comparador de mercado (adelantados por pedido del dueño)
 
 ## Hecho
 - **Prueba de acceso a El Martillo (2026-12-03)**
@@ -36,6 +36,25 @@
 
 ## Pendiente
 1. Visto bueno del dueño a la Fase 1 → luego Fase 2 y Fase 3 (ver el pedido original).
+
+## Cambios del 2026-12-04 (comentarios del dueño)
+- **Enlaces oficiales rotos:** El Martillo ahora exige el parámetro `auctionTypeName`
+  en el enlace del detalle (sin él muestra "Se ha producido un error"). Corregido en el
+  conector y, para los datos ya guardados, también en la app. El robot ahora abre un
+  enlace por tipo de venta en cada consulta y avisa en "Fuentes" si dejan de abrir.
+- **Costo real (adelanto de la Fase 2):** el conector lee de la descripción oficial de
+  cada lote los recargos: comisión, IVA sobre la comisión, IVA sobre el valor adjudicado
+  e impuesto de remate. Ejemplo real: lotes de la DIAN = +5 % remate + 19 % IVA +
+  2,4 % comisión + 19 % IVA de la comisión ≈ **+26,86 %** sobre lo adjudicado.
+  La app muestra el costo real en cada tarjeta y una calculadora con tu oferta, gastos
+  extra editables, depósito, saldo y alerta contra "Mi capital disponible".
+  La descripción guardada se amplió a 2.500 caracteres (antes 600) para no perder recargos.
+- **Comparador de mercado (adelanto de la Fase 3):** escribes el precio de algo similar y
+  la app calcula el margen en verde (≥ 15 %), amarillo (0–15 %) o rojo (pérdida). Trae
+  enlaces de búsqueda a Mercado Libre, Fasecolda (vehículos) y Finca Raíz (inmuebles).
+  No se buscan precios automáticamente: serían adivinanzas y podrían engañar.
+- Los datos con recargos llegan en la consulta automática del día siguiente (6:00 a. m.);
+  no se consultó el sitio una tercera vez el mismo día.
 
 ## Publicación (2026-12-04)
 - App en línea: https://haroldgg.github.io/radar-subastas/ (GitHub Pages, origen "GitHub Actions").
