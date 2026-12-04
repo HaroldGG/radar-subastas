@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T09:09:38-05:00",
+ "generado": "2026-12-04T09:20:16-05:00",
  "lotes": [
   {
    "fuente": "el_martillo",
@@ -831,13 +831,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-04T09:09:38-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 40,
     "familia": "*Inmuebles",
     "subcategoria": "Hotel",
     "direccion_exhibicion": "Carrera 2A y 3A No. 2-58/60/56",
     "horario_exhibicion": "Cita Previa: Bryan Rojas Cel. 3104429652"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -921,7 +921,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 65,
     "familia": "Chatarra al Peso",
     "subcategoria": "Tubería",
     "direccion_exhibicion": "Tarotaro / Tauramena",
@@ -1850,7 +1850,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 67,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cll 2 Este No. 2E-104 Barrio El Tejar",
@@ -2390,7 +2390,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 14,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2420,7 +2420,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 14,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2450,7 +2450,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 14,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2480,7 +2480,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2510,7 +2510,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2540,7 +2540,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2570,7 +2570,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 16,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2600,7 +2600,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 15,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2630,7 +2630,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 14,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2660,7 +2660,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2690,7 +2690,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2720,7 +2720,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2750,7 +2750,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2780,7 +2780,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2810,7 +2810,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2840,7 +2840,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2870,7 +2870,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2900,7 +2900,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 11,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2930,7 +2930,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 13,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2960,7 +2960,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 12,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2990,7 +2990,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 11,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3020,7 +3020,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 11,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3050,7 +3050,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 11,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3080,7 +3080,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 9,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3110,7 +3110,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 10,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3140,7 +3140,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 9,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3170,7 +3170,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 9,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3200,7 +3200,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3230,7 +3230,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3260,7 +3260,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 6,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3290,7 +3290,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3320,7 +3320,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3350,7 +3350,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3380,7 +3380,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 8,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3410,7 +3410,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 7,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3440,7 +3440,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 6,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3470,7 +3470,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3500,7 +3500,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3530,7 +3530,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 6,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3560,7 +3560,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3590,7 +3590,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3620,7 +3620,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3650,7 +3650,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3680,7 +3680,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 4,
+    "visitas": 5,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3710,7 +3710,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 6,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
