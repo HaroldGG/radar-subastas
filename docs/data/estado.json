@@ -1,8 +1,9 @@
 {
- "actualizado": "2026-12-04T09:20:16-05:00",
+ "actualizado": "2026-12-05T06:44:31-05:00",
  "ejecuciones": {
   "2026-12-03": 1,
-  "2026-12-04": 2
+  "2026-12-04": 2,
+  "2026-12-05": 1
  },
  "max_ejecuciones_dia": 2,
  "fuentes": [
@@ -15,12 +16,14 @@
     "aprender",
     "normal"
    ],
-   "descripcion": "Martillo del Banco Popular. Vende bienes de la DIAN, SAE, Banco Popular, entidades públicas y empresas: joyas, vehículos, chatarra, inmuebles y más. El saldo se paga en 4 días hábiles; comisión usual 2,5 % + IVA sobre la adjudicación.",
-   "ultima_ok": "2026-12-04T09:20:16-05:00",
-   "cantidad": 234,
-   "ultimo_intento": "2026-12-04T09:20:16-05:00",
+   "descripcion": "Martillo del Banco Popular. Vende bienes de la DIAN, SAE, Banco Popular, entidades públicas y empresas: joyas, vehículos, chatarra, inmuebles y más. El saldo se paga en 4 días hábiles; comisión usual 2,5 % + IVA. Algunos lotes (p. ej. DIAN) suman impuesto de remate e IVA sobre el valor.",
+   "plazo_saldo": "4 días hábiles",
+   "ultima_ok": "2026-12-05T06:44:31-05:00",
+   "cantidad": 264,
+   "ultimo_intento": "2026-12-05T06:44:31-05:00",
    "ok": true,
-   "error": null
+   "error": null,
+   "advertencia": null
   }
  ],
  "proximamente": [
