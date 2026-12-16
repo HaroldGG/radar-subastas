@@ -1,710 +1,6 @@
 {
- "generado": "2026-12-15T07:20:30-05:00",
+ "generado": "2026-12-16T06:37:15-05:00",
  "lotes": [
-  {
-   "fuente": "el_martillo",
-   "id": "914-224399",
-   "entidad": "Gecelca S A ESP",
-   "numero_lote": "0001",
-   "titulo": "Aceite: DESCRIPCIÓN. Un lote compuesto por aproximadamente 2.030 galones de Residuos de Aceites…",
-   "categoria": "mercancia",
-   "ciudad": "Riohacha",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224399&auctionTypeName=Venta%20Virtual",
-   "precio_base": 1039500.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 207900.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224399.jpg",
-   "departamento": "Guajira",
-   "descripcion": "DESCRIPCIÓN. Un lote compuesto por aproximadamente 2.030 galones de Residuos de Aceites Usados de Maquinaria Amarilla, ubicado en la central Termoguajira, Dibulla-Guajira, propiedad de GECELCA S.A. E.S.P., En caso de presentarse mayor cantidad de galones, el adjudicatario se compromete a realizar el pago del excedente correspondiente. GECELCA S.A. E.S.P. informará al Martillo la cantidad adicional, para notificar al adjudicatario el valor a cancelar. Realizado el pago, se podrá realizar el retiro del excedente. CONDICIONES DE PARTICIPACIÓN. Podrán participar las personas jurídicas catalogadas como Gestores Ambientales que cuenten con Licencia Ambiental otorgada por la autoridad ambiental competente para el manejo de Aceites Lubricantes Usados, cuyo objeto contenga: almacenamiento, aprovechamiento, valorización, tratamiento o disposición final de residuos peligrosos y que además realicen el proceso de preinscripción. PREINSCRIPCIÓN PARA PARTICIPAR. Documentos a entregar: a) Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio correspondiente con una vigencia no superior a un (1) mes a la fecha de presentación; b) Resolución de la Licencia Ambiental con los Permisos y Autorizaciones ambientales que le apliquen (emisiones, vertimiento, captación, etc) vigentes; c) Suministrar el Plan de Contingencia actualizado para la atención de derrames de residuos peligrosos, que se presenten durante transporte, manipulación, aprovechamiento y disposición de los residuos peligrosos. El plan debe estar radicado en las autoridades ambientales competentes de todos los departamentos por donde transite la carga. d) Suministrar la certificación o soporte de registro en el listado de gestores RESPEL y en la sábana de gestores generada en el IDEAM e) Registro Único Tributario-RUT; f) Fotocopia de Cedula del Representante Legal o Apoderado; g) Documento escrito y firmado por el Representante legal o apoderado manifestando interés en la participación de la subasta, indicando el número del lote, fecha de la subasta y la aceptación de las condiciones; h) el ANEXO CONDICIONES ACEITES USADOS GECELCA S.A.S E.S.P debidamente firmado. La información debe ser remitida por correo electrónico a elmartillo@bancopopular.com.co, con copia a cristian_castro@bancopopular.com.co. GECELCA S.A. E.S.P. podrá solicitar documentos adicionales que permitan certificar la idoneidad del Gestor Ambiental. \nPLAZOS DE ENTREGA",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 111,
-    "familia": "Chatarra al Peso",
-    "subcategoria": "Aceite",
-    "direccion_exhibicion": "Mingueo Dibulla - Termoguajira Gecelca (Via Sta Ma",
-    "horario_exhibicion": "CITA PREVIA 3168300964"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224400",
-   "entidad": "Gecelca S A ESP",
-   "numero_lote": "0002",
-   "titulo": "Aceite: Aproximadamente 825 galones de ACPM contaminado (Residuos Solidos), ubicado en la central…",
-   "categoria": "mercancia",
-   "ciudad": "Riohacha",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224400&auctionTypeName=Venta%20Virtual",
-   "precio_base": 247500.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 49500.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224400.jpg",
-   "departamento": "Guajira",
-   "descripcion": "Un lote compuesto por aproximadamente 825 galones de ACPM contaminado (Residuos Solidos), ubicado en la central Termoguajira, Dibulla-Guajira, propiedad de GECELCA S.A. E.S.P., En caso de presentarse mayor cantidad de galones, el adjudicatario se compromete a realizar el pago del excedente correspondiente. GECELCA S.A. E.S.P. informará al Martillo la cantidad adicional, para notificar al adjudicatario el valor a cancelar. Realizado el pago, se podrá realizar el retiro del excedente. \nCONDICIONES DE PARTICIPACIÓN. Podrán participar las personas jurídicas catalogadas como Gestores Ambientales que cuenten con Licencia Ambiental otorgada por la autoridad ambiental competente para el manejo de ACPM contaminado, cuyo objeto contenga: almacenamiento, \naprovechamiento, valorización, tratamiento o disposición final de residuos peligrosos y que además realicen el proceso de preinscripción. PREINSCRIPCIÓN PARA PARTICIPAR. Documentos a entregar: a) Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio correspondiente con una vigencia no superior a un (1) mes a la fecha de presentación; b) Resolución de la Licencia Ambiental con los Permisos y Autorizaciones ambientales que le apliquen (emisiones, vertimiento, captación, etc) vigentes; c) Suministrar el Plan de Contingencia actualizado para la atención de derrames de residuos peligrosos, que se presenten durante transporte, manipulación, aprovechamiento y disposición de los residuos peligrosos. El plan debe estar radicado en las autoridades ambientales competentes de todos los departamentos por donde transite la carga. d) Suministrar la certificación o soporte de registro en el listado de gestores RESPEL y en la sábana de gestores generada en el IDEAM e) Registro Único Tributario-RUT; f) Fotocopia de Cedula del Representante Legal o Apoderado; g) Documento escrito y firmado por el Representante legal o apoderado manifestando interés en la participación de la subasta, indicando el número del lote, fecha de la subasta y la aceptación de las condiciones; h) el ANEXO CONDICIONES ACPM CONTAMINADO GECELCA S.A.S E.S.P debidamente firmado. La información debe ser remitida por correo electrónico a elmartillo@bancopopular.com.co, con copia a cristian_castro@bancopopular.com.co. GECELCA S.A. E.S.P. podrá solicitar documentos adicionales que permitan certificar la idoneidad del Gestor Ambiental. \nPLAZOS DE ENTREGA. Se recibirá la preinscripción par",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 70,
-    "familia": "Chatarra al Peso",
-    "subcategoria": "Aceite",
-    "direccion_exhibicion": "Mingueo Dibulla - Termoguajira Gecelca (Via Sta Ma",
-    "horario_exhibicion": "CITA PREVIA 3168300964"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224401",
-   "entidad": "Geopark Colombia SAS",
-   "numero_lote": "0003",
-   "titulo": "Tubería: Lote compuesto por aproximadamente 44.488 kg de tubería de acero, de 6, 10 y 12 pulgadas…",
-   "categoria": "mercancia",
-   "ciudad": "Tauramena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224401&auctionTypeName=Venta%20Virtual",
-   "precio_base": 18000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 3600000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224401.jpg",
-   "departamento": "Casanare",
-   "descripcion": "Lote compuesto por aproximadamente 44.488 kg de tubería de acero, de 6, 10 y 12 pulgadas de diámetro nominal, con una longitud total aproximada de 1.059 metros, distribuida en tramos de aproximadamente 6 y 9 metros. Cualquier elemento diferente a los expresamente identificados durante la exhibición no hará parte del lote. GEOPARK COLOMBIA S.A.S. señalizará los elementos que lo conforman. \nESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora. \n1. CONDICIONES DE PARTICIPACIÓN: Podrán participar personas jurídicas nacionales legalmente constituidas, de naturaleza pública, mixta o privada, individualmente o mediante consorcio. No se permitirá la participación mediante uniones temporales. Los interesados deberán acreditar ser Comercializadoras Internacionales (C.I.) o desarrollar como actividad económica el comercio al por mayor de chatarra, recuperación o aprovechamiento de materiales, con experiencia o idoneidad en clasificación, segregación, aprovechamiento, almacenamiento, transformación o disposición de excedentes industriales. Asimismo, deberán contar con capacidad financiera, técnica, logística, ambiental y de seguridad para atender las condiciones del proceso. \n2. PREINSCRIPCIÓN: Los interesados deberán presentar: certificado de existencia y representación lega",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 124,
-    "familia": "Chatarra al Peso",
-    "subcategoria": "Tubería",
-    "direccion_exhibicion": "Tarotaro / Tauramena",
-    "horario_exhibicion": "Cita previa: correo: CO_BODEGA_TUA@geo-park.com"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224402",
-   "entidad": "Geopark Colombia SAS",
-   "numero_lote": "0004",
-   "titulo": "Ferrosa: Chatarra ferrosa compuesto por: aproximadamente 30.000 Kg de recortes de tubería…",
-   "categoria": "mercancia",
-   "ciudad": "Tauramena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224402&auctionTypeName=Venta%20Virtual",
-   "precio_base": 12000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 2400000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224402.jpg",
-   "departamento": "Casanare",
-   "descripcion": "Un lote de chatarra ferrosa compuesto por: aproximadamente 30.000 Kg de recortes de tubería, accesorios, bridas, perfiles, barandas, láminas, varillas, carcasas y estructuras desmontadas, de dimensiones y formas variadas cuyo destino final del lote en su totalidad será para fundición. \nCualquier elemento diferente a los expresamente identificados durante la exhibición no hará parte del lote. GEOPARK COLOMBIA S.A.S. señalizará los elementos que lo conforman. \nESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora. \n1. CONDICIONES DE PARTICIPACIÓN: Podrán participar personas jurídicas nacionales legalmente constituidas, de naturaleza pública, mixta o privada, individualmente o mediante consorcio. No se permitirá la participación mediante uniones temporales. Los interesados deberán acreditar ser Comercializadoras Internacionales (C.I.) o desarrollar como actividad económica el comercio al por mayor de chatarra, recuperación o aprovechamiento de materiales, con experiencia o idoneidad en clasificación, segregación, aprovechamiento, almacenamiento, transformación o disposición de excedentes industriales. Asimismo, deberán contar con capacidad financiera, técnica, logística, ambiental y de seguridad para atender las condiciones del proceso. \n2. PREINSCRIPCIÓN: Los interes",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 99,
-    "familia": "Chatarra al Peso",
-    "subcategoria": "Ferrosa",
-    "direccion_exhibicion": "Tarotaro / Tauramena",
-    "horario_exhibicion": "Cita previa: correo: CO_BODEGA_TUA@geo-park.com"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224403",
-   "entidad": "Geopark Colombia SAS",
-   "numero_lote": "0005",
-   "titulo": "Ferrosa: Chatarra compuesto por aproximadamente 10.000 kg de bandejas portacables tipo escalera…",
-   "categoria": "mercancia",
-   "ciudad": "Tauramena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224403&auctionTypeName=Venta%20Virtual",
-   "precio_base": 4000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 800000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224403.jpg",
-   "departamento": "Casanare",
-   "descripcion": "Lote de chatarra compuesto por aproximadamente 10.000 kg de bandejas portacables tipo escalera, tramos rectos, curvas, derivaciones, tapas, láminas, perfiles, soportes y marcos, destinados exclusivamente a fundición. No harán parte elementos distintos de los identificados durante la exhibición. GEOPARK COLOMBIA S.A.S. señalizará los bienes incluidos. \n \nSUBASTA CON PRECIO BASE DE RESERVA. La mayor oferta será remitida a GEOPARK para aprobación o rechazo dentro de los tres (3) días hábiles siguientes. El Martillo notificará la decisión al cuarto día hábil. La oferta no implica aceptación ni genera reconocimiento de perjuicios o intereses. Si se aprueba, el adjudicatario tendrá cuatro (4) días hábiles desde el día siguiente a la notificación para pagar el saldo. Si se rechaza, el depósito se devolverá aproximadamente dentro de cinco (5) días hábiles. \n \nPodrán participar personas jurídicas nacionales, públicas, mixtas o privadas, individualmente o mediante consorcio; no se aceptan uniones temporales. Deben acreditar ser Comercializadoras Internacionales o desarrollar actividades de comercio mayorista de chatarra, recuperación, reciclaje o aprovechamiento, y contar con capacidad financiera, técnica, logística, ambiental y de seguridad. \n \nPara preinscribirse deberán remitir: certificado de existencia y representación legal expedido máximo 30 días antes; cédula del representante legal; RUT; procedimiento de aprovechamiento o disposición final; soportes del gestor, si aplica; carta de intención; Anexo de Condiciones Especiales y Carta de Compromiso de Disposición Final firmados. Enviar a elmartillo@bancopopular.com.co, con copia a efren_gonzalez@bancopopular.com.co, hasta las 4:00 p. m. del 9 de diciembre de 2026. \n \nVENTA AL PESO. El peso es aproximado y la liquidación se hará con el peso real certificado por la báscula seleccionada por GEOPARK. Los excedentes se pagarán al valor adjudicado por kilogramo y los faltantes se devolverán con certificación de GEOPARK. No se permite escoger, separar ni reclasificar material. El retiro será total y al barrer. La visita se solicitará a CO_Bodega_TUA@geo-park.com. El ingreso será en transporte autorizado por GEOPARK y los costos serán del interesado. Los bienes se venden en el estado, cantidad y lugar en que se encuentran, sin garantía; las fotografías y los videos son informativos. \nEl adjudicatario constituirá garantía de cumplimiento por $10.000.000 COP para respaldar el retiro integral y los daños a instalaciones, ",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 139,
-    "familia": "Chatarra al Peso",
-    "subcategoria": "Ferrosa",
-    "direccion_exhibicion": "Tarotaro / Tauramena",
-    "horario_exhibicion": "Cita previa: correo: CO_BODEGA_TUA@geo-park.com"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224630",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0001",
-   "titulo": "Bodega: Cuota parte correspondiente al 2,05% de una bodega ubicada en la CL 8 31 59 PENSILVANIA…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224630&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224630.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Cuota parte correspondiente al 2,05% de una bodega ubicada en la CL 8 31 59 PENSILVANIA, en la ciudad de Bogota, el cual a su vez se ubica sobre el costado sur de la Calle 8 entre carreras 31 y 31A. No sometida a régimen de P.H. Área de Terreno: 840,96 m² Área Construida: 1080,86 m². Matricula Inmobiliaria 50C-59944.    Condición Especial:  El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a lasubasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del dos coma cero cinco por ciento (2,05 %) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES ¿ COLPENSIONES sobre el inmuebleidentificado con matrícula inmobiliaria 50C-59944.En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no esvinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones desu decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obligación exclusiva del interesado y/o comprador consultar ante las autoridades competentes los ",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 79,
-    "familia": "*Inmuebles",
-    "subcategoria": "Bodega",
-    "direccion_exhibicion": "Bogotá (CL 8 31 59)",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224631",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0002",
-   "titulo": "Garaje sometido al régimen de propiedad horizontal, identificado como Garaje S2-72…",
-   "categoria": "inmueble",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224631&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224631.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Garaje sometido al régimen de propiedad horizontal, identificado como Garaje S2-72, ubicado en el sótano dos (2) de la Torre A del Edificio World Trade Center, situado en la Calle 76 No. 54-11, barrio Villa Country, ciudad de Barranquilla, en la intersección noroccidental de la Calle 76 con Carrera 54; cuenta con un área de 10,35 m² y está registrado bajo la matrícula inmobiliaria No. 040-317705.  Condición Especial:  El comprador declara bajo juramento, que se entiende prestado con la firma delacta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:   -La presente operación corresponde a una enajenación del derecho de dominio, respecto del uno coma cien por ciento (100%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 040-317705.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obligación exclusiva del interesado y/o comprador consultar ante las autoridades competentes los usos del suelo, restricciones y reglamentación urbanística aplicables al inmueble objeto de venta. No obstante, el biense",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 61,
-    "familia": "*Inmuebles",
-    "subcategoria": "Garaje",
-    "direccion_exhibicion": "CALLE 76 #54-11 EDIFICIO WORLD TRADE CENTER BARRAN",
-    "horario_exhibicion": "(601) 2170100 Johanna Maryory",
-    "numero_ofertas": 1
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224632",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0003",
-   "titulo": "Garaje, ubicado en la TV 60 115 58 GJ 219 PUENTE LARGO, en la ciudad de Bogotá. El…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224632&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224632.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Garaje, ubicado en la TV 60 115 58 GJ 219 PUENTE LARGO, en la ciudad de Bogotá. El inmueble cuenta con un área construida de 11,87 M2 y matrícula inmobiliaria No. 50N-20267942. El inmueble se encuentra sometido al régimen de propiedad horizontal.   El inmueble se encuentra ubicado en el sótano dos (2) del Centro Ilarco P.H., el cual se desarrolla sobre la Avenida Suba (Transversal 60) entre calle 115 y Avenida Calle 116.  Condición Especial:  El comprador declara bajo juramento, que se entiendeprestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del 7,88% de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES  COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria No. 50N-20267942. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividadseñalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obligación exclusi",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 57,
-    "familia": "*Inmuebles",
-    "subcategoria": "Garaje",
-    "direccion_exhibicion": "TV 60 115 58 GJ 219 PUENTE LARGO",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224633",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0004",
-   "titulo": "Local: Un Local, ubicado en la CL 72 10 34 LC 243 CENTRO COMERCIAL AVENIDA CHILE LC 243, en la…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224633&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224633.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un Local, ubicado en la CL 72 10 34 LC 243 CENTRO COMERCIAL AVENIDA CHILE LC 243, en la ciudad de Bogotá D.C. El inmueble cuenta con un área construida de 38,18 m² y matrícula inmobiliaria No. 50C-675259, y se encuentra sometido al régimen de propiedad horizontal  El predio se encuentra ubicado en el segundo piso (2) del Centro Comercial Avenida Chile, el cual se desarrolla sobre la Calle 72 entre carreras 10 y 11.  El avalúo comercial de diciembre de 2025 se encuentra desactualizado en su apartado de   afectaciones, porque presenta como vigente el gravamen de valorización de la anotación 20. La   consulta VUR del 8 de agosto de 2026 demuestra que dicha anotación fue cancelada mediante   la anotación 29 del 10 de febrero de 2026.El gravamen de valorización no se encuentra vigente.  Condición Especial: El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:  - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del trece coma cero uno cuarenta por ciento (13,0140%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 50C-675259. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.- Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que el",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 66,
-    "familia": "*Inmuebles",
-    "subcategoria": "Local",
-    "direccion_exhibicion": "CL 72 10 34 LC 243 CENTRO COMERCIAL AVENIDA CHILE",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224634",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0005",
-   "titulo": "Local: Un Local, ubicado en la Cll 60 Sur 73H 16 LC GALICIA , en la ciudad de Bogota. El…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224634&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224634.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un Local, ubicado en la Cll 60 Sur 73H 16 LC GALICIA , en la ciudad de Bogota. El inmueble cuenta con un área de terreno 8,63 m² y area construida de 18,60 m² y matrícula inmobiliaria No. 50S-40257584, y se encuentra sometido al régimen de propiedad horizontal.   El predio se encuentra sobre el costado oriental de la calle 60 sur entre carrera 73 H y 73 B.  El avalúo comercial fue expedido el 19 de noviembre de 2025 y establece una vigencia de un  año; La consulta de la Ventanilla Única de Registro fue expedida el 19 de octubre de 2026.   El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del cien por ciento (100%)de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 50S-40257584.ubicado en la Calle 60 Sur No. 73H-16, local, de Bogotá, D. C. La consulta registral  identifica a Colpensiones como única propietaria inscrita.  Colpensiones adquirió el inmueble mediante la entrega efectuada por el Patrimonio Autónomo  de Remanentes del Instituto de Seguros Sociales en Liquidación, registrada en la anotación No.  8 del folio de matrícula inmobiliaria el 29 de julio de 2015.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuiciospo",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 78,
-    "familia": "*Inmuebles",
-    "subcategoria": "Local",
-    "direccion_exhibicion": "CL 60 SUR 73H 16 LC GALICIA",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224635",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0006",
-   "titulo": "Oficina: Una oficina, ubicada en la TV 60 115 58 TO B OF 603 PUENTE LARGO, en la ciudad de Bogotá…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224635&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224635.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Una oficina, ubicada en la TV 60 115 58 TO B OF 603 PUENTE LARGO, en la ciudad de Bogotá D.C. El inmueble cuenta con un área construida de 39,3 m², identificado con matrícula inmobiliaria No. 50N-20418516, y se encuentra sometido al régimen de propiedad horizontal.   Urbano. El inmueble en estudio se encuentra ubicado en el piso 6 de la Torre B del Centro Ilarco P.H., el cual se desarrolla sobre la Avenida Suba (Transversal 60) entre la calle 115 y la Avenida Calle 116.  Condición Especial: El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:  La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del siete coma ochenta y ocho por ciento (7,88 %) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 50N-20418516. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y pa",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 76,
-    "familia": "*Inmuebles",
-    "subcategoria": "Oficina",
-    "direccion_exhibicion": "TV 60 115 58",
-    "horario_exhibicion": "Cita previa: Cel. (601) 2170100 Johanna Fierro"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224636",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0007",
-   "titulo": "Edificio: Un Edificio, ubicado en la Cr 94 8A 23 - Coregimiento de Juanchito. Candelaria (Valle del…",
-   "categoria": "inmueble",
-   "ciudad": "Candelaria",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224636&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224636.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Un Edificio, ubicado en la Cr 94 8A 23 - Coregimiento de Juanchito. Candelaria (Valle del Cauca)matrícula inmobiliaria No. 378-33798 El inmueble cuenta conEdificio Comercial ubicado en la intersección sur oriental de la Carrera 8A con Calle 94.  El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada unode los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del uno coma tres seis cuatro por ciento (1,364%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 378-33798.En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Anotacion 28 que no recae sobre una cuota distinta a la de COLPENSIONES.  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, porcuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión ysin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obligación exclusiva del interesado y/o comprador consultar ante las autoridades competentes los usos del suelo,",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 47,
-    "familia": "*Inmuebles",
-    "subcategoria": "Edificio",
-    "direccion_exhibicion": "C 94 8A 23 - CORREGIMIENTO JUANCHITO (Candelaria -",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224637",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0008",
-   "titulo": "Lote de Terreno: Un Lote Urbano, ubicado en la sc Albornoz lt (ctl) k 49 2 44 (midas) Barrio Albornoz, en…",
-   "categoria": "lote_terreno",
-   "ciudad": "Cartagena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224637&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224637.jpg",
-   "departamento": "Bolivar",
-   "descripcion": "Un Lote Urbano, ubicado en la sc Albornoz lt (ctl) k 49 2 44 (midas) Barrio Albornoz, en la ciudad de Cartagena (Bolivar). El inmueble cuenta con un área de terreno 1062 m² y matrícula inmobiliaria No. 060-24504 y se encuentra sometido al régimen de propiedad horizontal. Lote Urbano, El predio se encuentra sobre el costado occidental de la Cra 49 entre Calle 2 y Calle 3.  El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del cero coma tres uno uno cero cinco por ciento (0,31105%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 060-24504.En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.   - Las afectaciones de las anotaciones 35, 40 graban las cuotas de otros comuneros  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio ju",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 52,
-    "familia": "*Inmuebles",
-    "subcategoria": "Lote de Terreno",
-    "direccion_exhibicion": "SC ALBORNOZ LT (CTL) K 49 2 44 (MIDAS) Barrio Albo",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224638",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0009",
-   "titulo": "Casa: Una Casa, ubicada la Trinidad, vereda Fonqueta, municipio de Chía. El inmueble cuenta con…",
-   "categoria": "inmueble",
-   "ciudad": "Chia",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224638&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224638.jpg",
-   "departamento": "Cundinamarca",
-   "descripcion": "Una Casa, ubicada la Trinidad, vereda Fonqueta, municipio de Chía. El inmueble cuenta con un área de terreno 3233 m² y area construida de 3233 m² y matrícula inmobiliaria No. 50N-363220, predio Rural. Casa campestre NO sometida a regimen de propiedad horizontal. El predio se encuentra sobre el costado oriental de la vía Fonqueta en proximidad de Dos Hemisferios Chia y frente al predio Los Potrillos.  El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del cero coma tres nueve nueve ocho por ciento (0,3998%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 50N-363220.En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obligación exclusiv",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 97,
-    "familia": "*Inmuebles",
-    "subcategoria": "Casa",
-    "direccion_exhibicion": "LA TRINIDAD VEREDA FONQUETA (frente al predio Los",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224639",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0010",
-   "titulo": "Apartamento: Un Apartamento, ubicado en la CL 74 15 60 SU 404,Edificio Hotel Chile Inn P.H…",
-   "categoria": "inmueble",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224639&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224639.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un Apartamento, ubicado en la CL 74 15 60 SU 404,Edificio Hotel Chile Inn P.H., Apartasuite 404  en la ciudad de Bogota. El inmueble cuenta con un área privada de 34,45 m² y coeficiente de copropiedad del 1,040 %. y área construida de 34,45 m² y matrícula inmobiliaria No. 50C-1474496 y se encuentra sometido al régimen de propiedad horizontal.se encuentra ubicado en el piso 4 del edificio, antes denominado Hotel Chile Inn, hoy GHL Comfort Hotel Los Héroes, el cual se encuentra sobre la Calle 74 entre la Avenida Caracas y la Avenida Carrera 15.: El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:  - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del doce coma cinco cinco tres cuatro por ciento (12,5534 %) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES  -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 50C-1474496. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facu",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 84,
-    "familia": "*Inmuebles",
-    "subcategoria": "Apartamento",
-    "direccion_exhibicion": "CL 74 # 15  60 SU 404 PORCIÚNCULA",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224640",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0011",
-   "titulo": "Finca: Una Finca, ubicada en la vereda El Cerro, a 10 km aproximadamente del casco urbano, 45…",
-   "categoria": "inmueble",
-   "ciudad": "Frontino",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224640&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224640.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Una Finca, ubicada en la vereda El Cerro, a 10 km aproximadamente del casco urbano, 45 minutos, sobre vía carreteable en regular - mal estado de conservación. Ingresa motocicleta únicamente, en el municiupio de Frontino(Antioquia). El inmueble cuenta con un área de terreno 12 hectareas y matrícula inmobiliaria No. 011-415,   El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del uno nueve coma seis cinco cero cero por ciento (19,6500 %) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES -COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 011-415.El % se extrae del Acto  de Adjudicación efectuado por la Superintendencia de Sociedades. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con lanormatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebrar el negocio jurídico correspondiente.    - Que es obli",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 51,
-    "familia": "*Inmuebles",
-    "subcategoria": "Finca",
-    "direccion_exhibicion": "VEREDA EL CERRO a 10 km aproximadamente del casco",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224641",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0012",
-   "titulo": "Lote de Terreno: Un Lote urbano ubicado en CM LAGOS DEL PEÑON AREA DE RESERVA E - EL PEÑON, en la ciudad…",
-   "categoria": "lote_terreno",
-   "ciudad": "Girardot",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224641&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224641.jpg",
-   "departamento": "Cundinamarca",
-   "descripcion": "Un Lote urbano ubicado en CM LAGOS DEL PEÑON AREA DE RESERVA E - EL PEÑON, en la ciudad de Girardot. El inmueble cuenta con un área de terreno 6838,78 m² y área construida de 0 m² y matrícula inmobiliaria No. 307-40432, y se encuentra sometido al régimen de propiedad horizontal ,el inmueble se encuentra ubicado en el Condominio Campestre Lagos del Peñón, el cual se desarrolla sobre la Avenida Portachuelo. Colinda con uno de los lagos de la agrupación.  Condición Especial: El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:  - La presente operación corresponde a una enajenación parcial del derecho de dominio, respecto del trece coma nueve seis nueve cinco por ciento (13,9695 %) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 307-40432. En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular, quien asu vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones para participar en la subasta y para celebra",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 60,
-    "familia": "*Inmuebles",
-    "subcategoria": "Lote de Terreno",
-    "direccion_exhibicion": "CM LAGOS DEL PEÑON AREA DE RESERVA E  - EL PEÑON",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224642",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0013",
-   "titulo": "Finca El Silencio, ubicada en el sector Hacienda El Silencio (CTL) / Caribaní 1 (IGAC)…",
-   "categoria": "inmueble",
-   "ciudad": "San Etanislao",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224642&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224642.jpg",
-   "departamento": "Bolivar",
-   "descripcion": "Finca El Silencio, ubicada en el sector Hacienda El Silencio (CTL) / Caribaní 1 (IGAC), en el municipio de San Estanislao de Kostka, departamento de Bolívar, con una extensión aproximada de 100 hectáreas según información jurídica y matrícula inmobiliaria No. 060-7911. Este inmueble de carácter rural se encuentra estratégicamente localizado a tan solo 3,5 kilómetros de la cabecera municipal, con acceso por la vía que comunica a San Estanislao de Kostka con el municipio de Arjona.   Condición Especial:  El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:     - La presente operación corresponde a una enajenación parcial del derecho de dominio, por una participación de cero coma cero uno cinco cuatro (0,01542581071%) de propiedad que ostenta la ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES sobre el inmueble identificado con matrícula inmobiliaria 060-7911.En consecuencia, el comprador adquirirá la calidad de copropietario sobre una cosa común, con múltiples titulares, siendo su derecho equivalente al de los socios sobre el haber social.    - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de 2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisiónal Martillo del Banco Popular, quien a su vez notificará a los oferentes. La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin que esté obligada a exponer las razones de su decisión y sin que ello dé lugar a reclamaciones, indemnizaciones o reconocimiento de perjuicios por parte de los participantes.    - Que las ofertas no podrán estar sujetas a condiciones, requisitos o hechos futuros. El oferente deberá acreditar que cuenta con plenas facultades, permisos y autorizaciones parapa",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 47,
-    "familia": "*Inmuebles",
-    "subcategoria": "Finca",
-    "direccion_exhibicion": "HACIENDA EL SILENCIO- CARIBANI 1- FINCA EL SILENCI",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224643",
-   "entidad": "Administradora de Pensiones - Colpensiones",
-   "numero_lote": "0014",
-   "titulo": "Local: Un local, ubicado en modulo A-32 local 22 centro de mercadeo minorista de alimentos…",
-   "categoria": "inmueble",
-   "ciudad": "Villavicencio",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224643&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 100000000.0,
-   "deposito_valor": 5000000.0,
-   "fecha_apertura": "2026-12-14T12:00:00-05:00",
-   "fecha_cierre": "2026-12-15T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224643.jpg",
-   "departamento": "Meta",
-   "descripcion": "un local, ubicado en modulo A-32 local 22 centro de mercadeo minorista de alimentos segunda etapa propiedad horizontal (CTL) C 1 18 17 L 22 modulo A 32 central (predial) Central de Abastos, en el municipio de Villavicencio. El inmueble cuenta con un área de terreno 4 m² y área construida de 2,2 m² y matrícula inmobiliaria No. 230-102776, y se encuentra sometido al régimen de propiedad horizontal. La copropiedad se encuentra sobre el costado sur oriental de la intersección de la Calle 1 con la vía a Puerto López.  Local sometido a regimen de Propiedad Horizontal. La copropiedad se encuentra sobre el costado sur oriental de la intersección de la Calle 1 con la via a Puerto López.  El avalúo fue expedido el 9 de enero de 2026 y establece una vigencia de un año desde su  expedición, siempre que no se presenten cambios significativos en las condiciones físicas,  normativas o del mercado inmobiliario. Por tanto, conforme al propio informe, su vigencia se  extiende hasta el 9 de enero de 2027, bajo dichas condiciones.  Condición Especial: El comprador declara bajo juramento, que se entiende prestado con la firma del acta de adjudicación, que conoce el bien inmueble y lo visitó previamente a la subasta y que acepta de manera expresa e integral las condiciones anunciadas en todos y cada uno de los documentos relacionados con el proceso, en especial las siguientes:  El objeto de la subasta corresponde a la totalidad del derecho de dominio, equivalente al 100 %, de titularidad de la Administradora Colombiana de Pensiones  Colpensiones, sobre el inmueble identificado con matrícula inmobiliaria No. 230-102776. El coeficiente de copropiedad del 0,02 % corresponde a la participación del local dentro de la propiedad horizontal y no al porcentaje de propiedad de Colpensiones sobre el inmueble.  - Que el inmueble fue recibido por Colpensiones en dación en pago, y que para su venta le resulta aplicable el Decreto Ley 352 de 2017, así como las Resoluciones No. 479 de 2017 y No. 139 de2018 expedidas por Colpensiones.    - Que, de conformidad con la normatividad señalada, la subasta se realiza con base en reserva, y que su resultado no es vinculante, por cuanto queda sujeto al estudio de conveniencia económica y a los demás análisis jurídicos y técnicos que adelante Colpensiones respecto de las ofertas presentadas.    - Que la Entidad Vendedora evaluará las ofertas recibidas y contará con un plazo de tres (3) días hábiles para comunicar su decisión al Martillo del Banco Popular",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-10T07:28:20-05:00",
-   "extra": {
-    "visitas": 39,
-    "familia": "*Inmuebles",
-    "subcategoria": "Local",
-    "direccion_exhibicion": "C 1 18 17 L 22 MODULO A32 CENTRAL (PREDIAL) CENTRA",
-    "horario_exhibicion": "Cita previa: Johanna Maryory Fierro Tel: (601) 217"
-   },
-   "nuevo": false
-  },
   {
    "fuente": "el_martillo",
    "id": "914-224405",
@@ -734,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 122,
+    "visitas": 132,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 36 No. 7-47 - Dirección General",
@@ -771,7 +67,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 71,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Cl. 31 Sur #4-174 Barrio San Nicolas",
@@ -808,7 +104,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 89,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "CL 33 25 36, Centro Girón",
@@ -845,7 +141,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 107,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -882,7 +178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 102,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -919,7 +215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 94,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Cr 5 Av Ferrocarril Cl 44 Esquina",
@@ -956,7 +252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 87,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Diagonal 23  12-64",
@@ -993,7 +289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 92,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 9 #32A-04",
@@ -1030,7 +326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 78,
+    "visitas": 83,
     "familia": "Chatarra Otros",
     "subcategoria": "Equipo Biomédico",
     "direccion_exhibicion": "Calle 1 Nro 9-85",
@@ -1067,7 +363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 68,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 1 Nro 9-85",
@@ -1104,7 +400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 56,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 30 #30-13",
@@ -1141,7 +437,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 71,
+    "visitas": 73,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle de los estudiantes No. 9-82, sótano edificio",
@@ -1178,7 +474,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 91,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Km 13 Anillo Vial via Barranquilla",
@@ -1215,7 +511,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 61,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Carrera 48 No 20-114, Centro empresarial ciudad de",
@@ -1252,7 +548,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 52,
+    "visitas": 54,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 15 a # 127-70 Fontibon",
@@ -1289,7 +585,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 60,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -1326,7 +622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 59,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -1363,7 +659,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 101,
+    "visitas": 106,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -1621,7 +917,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 66,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
@@ -1658,7 +954,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 50,
+    "visitas": 51,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
@@ -1695,7 +991,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 67,
     "familia": "Chatarra Otros",
     "subcategoria": "RAEE",
     "direccion_exhibicion": "CARRERA 8  No. 10-36",
@@ -1769,7 +1065,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 64,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1806,7 +1102,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 57,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 48 # 17 -109 AV. LAS VEGAS",
@@ -1843,7 +1139,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 100,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1880,7 +1176,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 41,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1917,7 +1213,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 33,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1954,7 +1250,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 40,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
@@ -1991,7 +1287,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 48,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2028,7 +1324,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 60,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2065,7 +1361,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 25,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2102,7 +1398,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 23,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2139,7 +1435,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 21,
+    "visitas": 23,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2176,7 +1472,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 29,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2213,7 +1509,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 48,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2250,7 +1546,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 64,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2287,7 +1583,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 29,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2324,7 +1620,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 32,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2361,7 +1657,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 29,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2398,7 +1694,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 19,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2435,7 +1731,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2472,7 +1768,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 32,
+    "visitas": 37,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2509,7 +1805,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 30,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2546,7 +1842,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 49,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2583,7 +1879,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 33,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2620,7 +1916,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 27,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2657,7 +1953,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 31,
+    "visitas": 34,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2694,7 +1990,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2731,7 +2027,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 31,
+    "visitas": 34,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2768,7 +2064,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 35,
+    "visitas": 37,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2805,7 +2101,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 39,
+    "visitas": 41,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2842,7 +2138,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 48,
     "familia": "Vehículos",
     "subcategoria": "Tractocamión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2879,7 +2175,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 468,
+    "visitas": 487,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cll 2 Este No. 2E-104 Barrio El Tejar",
@@ -2916,7 +2212,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 138,
+    "visitas": 156,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2953,7 +2249,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 143,
+    "visitas": 159,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2990,7 +2286,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 146,
+    "visitas": 254,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3027,7 +2323,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 206,
+    "visitas": 297,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3064,7 +2360,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 128,
+    "visitas": 154,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3101,7 +2397,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 135,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3138,7 +2434,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 112,
+    "visitas": 137,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3175,7 +2471,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 121,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3212,7 +2508,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 122,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3249,7 +2545,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 133,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3286,7 +2582,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 129,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3323,7 +2619,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 115,
+    "visitas": 137,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3360,7 +2656,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 136,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3397,7 +2693,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 116,
+    "visitas": 139,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3434,7 +2730,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 129,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3471,7 +2767,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 114,
+    "visitas": 136,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3508,7 +2804,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 104,
+    "visitas": 126,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3545,7 +2841,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 130,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3582,7 +2878,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 103,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3619,7 +2915,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 127,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3656,7 +2952,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 102,
+    "visitas": 119,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3693,7 +2989,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 95,
+    "visitas": 111,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3730,7 +3026,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3767,7 +3063,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 102,
+    "visitas": 119,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3804,7 +3100,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3841,7 +3137,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3878,7 +3174,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3915,7 +3211,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 106,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3952,7 +3248,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 105,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3989,7 +3285,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 106,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4026,7 +3322,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4063,7 +3359,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 95,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4100,7 +3396,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 105,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4137,7 +3433,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4174,7 +3470,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 108,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4211,7 +3507,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4248,7 +3544,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4285,7 +3581,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 94,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4322,7 +3618,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 76,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4359,7 +3655,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 77,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4396,7 +3692,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4433,7 +3729,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 71,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4470,7 +3766,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4507,7 +3803,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4544,7 +3840,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4581,7 +3877,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4618,7 +3914,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 77,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4655,7 +3951,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 78,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4692,7 +3988,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 80,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4729,7 +4025,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4766,7 +4062,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 76,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4803,7 +4099,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4840,7 +4136,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 74,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4877,7 +4173,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 74,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4914,7 +4210,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4951,7 +4247,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4988,7 +4284,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5025,7 +4321,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5062,7 +4358,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5099,7 +4395,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5136,7 +4432,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5173,7 +4469,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5210,7 +4506,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5247,7 +4543,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 80,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5284,7 +4580,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5321,7 +4617,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5358,7 +4654,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5395,7 +4691,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 78,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5432,7 +4728,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5469,7 +4765,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 101,
+    "visitas": 176,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5506,7 +4802,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5543,7 +4839,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 229,
+    "visitas": 275,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -5580,7 +4876,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -5617,7 +4913,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 104,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5654,7 +4950,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 78,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5691,7 +4987,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5728,7 +5024,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 528,
+    "visitas": 620,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5765,7 +5061,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 132,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5802,7 +5098,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 104,
+    "visitas": 118,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5839,7 +5135,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 122,
+    "visitas": 181,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5876,7 +5172,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 106,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5913,7 +5209,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5950,7 +5246,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 149,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5987,7 +5283,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 220,
+    "visitas": 270,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6024,7 +5320,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6061,7 +5357,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 108,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6098,7 +5394,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 104,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6135,7 +5431,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 106,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6172,7 +5468,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 90,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6209,7 +5505,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 95,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6246,7 +5542,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6283,7 +5579,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 86,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6320,7 +5616,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 86,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6357,7 +5653,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6394,7 +5690,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6431,7 +5727,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6468,7 +5764,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 71,
+    "visitas": 83,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6505,7 +5801,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 83,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6542,7 +5838,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6579,7 +5875,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 77,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6616,7 +5912,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 80,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6653,7 +5949,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6690,7 +5986,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6727,7 +6023,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6764,7 +6060,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 86,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6801,7 +6097,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 103,
+    "visitas": 119,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6838,7 +6134,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 80,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6875,7 +6171,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 267,
+    "visitas": 316,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6912,7 +6208,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 174,
+    "visitas": 205,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6949,7 +6245,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 210,
+    "visitas": 242,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6986,7 +6282,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7023,7 +6319,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7060,7 +6356,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 75,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7097,7 +6393,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 73,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7134,7 +6430,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 73,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7171,7 +6467,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 72,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7208,7 +6504,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7245,7 +6541,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 74,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7282,7 +6578,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7319,7 +6615,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7356,7 +6652,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7393,7 +6689,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7430,7 +6726,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 64,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7467,7 +6763,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 59,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7504,7 +6800,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7541,7 +6837,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 51,
+    "visitas": 57,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7578,7 +6874,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7615,7 +6911,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 50,
+    "visitas": 56,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7652,7 +6948,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 53,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7689,7 +6985,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 54,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7726,7 +7022,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 51,
+    "visitas": 58,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7763,7 +7059,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 56,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7800,7 +7096,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 54,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7837,7 +7133,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 57,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7874,7 +7170,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 56,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7911,7 +7207,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 54,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7948,7 +7244,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 52,
+    "visitas": 59,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7985,7 +7281,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 53,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8022,7 +7318,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8059,7 +7355,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 56,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8096,7 +7392,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8133,7 +7429,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 50,
+    "visitas": 57,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8170,7 +7466,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8207,7 +7503,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 52,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8244,7 +7540,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 52,
+    "visitas": 58,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8281,7 +7577,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 50,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8318,7 +7614,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8355,7 +7651,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 53,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8392,7 +7688,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 54,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8429,7 +7725,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 54,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8466,7 +7762,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8503,7 +7799,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 55,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8540,7 +7836,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 52,
+    "visitas": 59,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8577,7 +7873,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8614,7 +7910,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 60,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8651,7 +7947,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8688,7 +7984,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 217,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8725,7 +8021,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8762,7 +8058,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8799,7 +8095,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8836,7 +8132,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 94,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8873,7 +8169,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 257,
+    "visitas": 285,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8910,7 +8206,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 132,
+    "visitas": 144,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8947,7 +8243,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 158,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8984,7 +8280,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 142,
+    "visitas": 151,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -9021,7 +8317,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 69,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -9058,7 +8354,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 168,
+    "visitas": 210,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -9095,7 +8391,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 118,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -9132,7 +8428,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 42,
+    "visitas": 45,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "CL 33 25 36, Centro Girón",
@@ -9169,7 +8465,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 112,
     "familia": "Vehículos",
     "subcategoria": "Bus",
     "direccion_exhibicion": "CL 7 3 02",
@@ -9206,7 +8502,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 64,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -9243,7 +8539,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 54,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -9280,7 +8576,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 51,
+    "visitas": 63,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -9317,7 +8613,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 66,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Planta Eléctrica",
     "direccion_exhibicion": "Kilometro 5 Vía Apartado - Carepa",
@@ -9354,7 +8650,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 44,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9390,7 +8686,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 44,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9426,7 +8722,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 43,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9462,7 +8758,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 44,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9498,7 +8794,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 47,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9534,7 +8830,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 47,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9570,7 +8866,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9606,7 +8902,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 48,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -9642,7 +8938,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 41,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 9 #32A-04",
@@ -9679,7 +8975,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 46,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 48 Nro 73 - 10 (Bajos del Estadio Atanasio G",
@@ -9716,7 +9012,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 47,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "Calle 30 #30-13",
@@ -9753,7 +9049,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 32,
+    "visitas": 37,
     "familia": "Elementos Varios",
     "subcategoria": "Artículos Eléctricos",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -9790,7 +9086,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 39,
+    "visitas": 45,
     "familia": "Muebles",
     "subcategoria": "Sillas",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -9827,7 +9123,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 45,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "CALLE 35 NO. 19-65, PISO 7. ED. BANCO POPULAR. BUC",
@@ -9864,7 +9160,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 43,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
@@ -9901,7 +9197,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 33,
+    "visitas": 40,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CALLE 82 No. 55-55 PISO 4 / BARRANQUILLA",
@@ -9938,7 +9234,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 35,
+    "visitas": 40,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
@@ -9975,7 +9271,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 33,
+    "visitas": 38,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA BARRANQUILLA - CARRERA 44  No. 38-11  Barr",
@@ -10012,7 +9308,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 42,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 72  no. 48-  76  local 1 Barranquilla",
@@ -10049,7 +9345,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 43,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
@@ -10086,7 +9382,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "GOBERNACIÓN DEL ATLÁNTICO CALLE 40 NO 45-46, PISO"
@@ -10122,7 +9418,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 36,
+    "visitas": 41,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "BARRIO PIE DEL CERRO ENTRE CALLE 30 CARTAGENA",
@@ -10159,7 +9455,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 40,
+    "visitas": 45,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -10196,7 +9492,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 41,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CLL 2 No. 4 - 31",
@@ -10233,7 +9529,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "CLL. 3 No. 2 - 05 (ATRIO DE LA PARROQUIA)",
@@ -10270,7 +9566,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 51,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cr. 13 #27-47 Ed. Centro Internacional",
@@ -10307,7 +9603,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 68,
+    "visitas": 78,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "Calle 7 No.4-116 Tanque de Distribución de Empocab",
@@ -10344,7 +9640,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 46,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cra 7 Nro 1A-52",
@@ -10382,7 +9678,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Cll 59B 18C Sur Planta Colaceites",
-    "visits": 3580
+    "visits": 3585
    },
    "nuevo": false
   },
@@ -10416,7 +9712,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Km 31 La Mina Via San Roque",
-    "visits": 2266
+    "visits": 2273
    },
    "nuevo": false
   },
@@ -10451,7 +9747,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 8974
+    "visits": 8994
    },
    "nuevo": false
   }
