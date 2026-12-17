@@ -1,1041 +1,6 @@
 {
- "generado": "2026-12-16T06:37:15-05:00",
+ "generado": "2026-12-17T06:28:14-05:00",
  "lotes": [
-  {
-   "fuente": "el_martillo",
-   "id": "914-224405",
-   "entidad": "Banco de Bogotá",
-   "numero_lote": "0001",
-   "titulo": "RAEE: <a href=\"https://youtu.be/JgoH6MEPsGM\"> <span style=\"color: #F99B35;\">Para ver el video…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224405&auctionTypeName=Venta%20Virtual",
-   "precio_base": 10000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 2000000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224405.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "<a href=\"https://youtu.be/JgoH6MEPsGM\">\n  <span style=\"color: #F99B35;\">Para ver el video haga clic aquí</span>\n</a>\nLote de residuos de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por: cajas futurex, dataswitch dell, enclousure bladesystem, nodos rack datadomain bc13, pantalla dell 4u132, rack datadomain bd13, rack datadomain bc13, servidores  LOTE QUE REQUIERE LICENCIA AMBIENTAL  El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad de certificar a la Entidad Vendedora, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad quese derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo.  LOTE QUE REQUIERE PREINSCRIPCIÓN  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.    2. DOCUMENTOS A ENTREGAR: a. Copia de la licencia ambiental vigente; b. Documento de identificación; c. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; d. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co Para tal efecto deberán hacer entrega de una comunicación manifestando su interés en participar, indicando el número del lote y fecha en que se realizará la subasta en la cual desean participar.   3. PROCESO DE PREINSCRIPCIÓN: En cada nueva comunicación enviada para preinscribirse, los interesados deberán manifestar expresamente que conocen y aceptan las condiciones específicas de la nueva subasta en la que pretenden participar, anotando además el número del lote y fecha de la misma, su correo electrónico, y teléfonos donde puedan ser ubicados para cualquier observación.  4. PLAZOS DE ENTREGA: Se recibirá la pre-inscripción para participar, junto con l",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 132,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 36 No. 7-47 - Dirección General",
-    "horario_exhibicion": "Cita Previa: Rolando Mora Cel. 3176667789 RMORA2@b"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224406",
-   "entidad": "Banco de Bogotá",
-   "numero_lote": "0002",
-   "titulo": "RAEE: Residuos de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por…",
-   "categoria": "mercancia",
-   "ciudad": "Soacha",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224406&auctionTypeName=Venta%20Virtual",
-   "precio_base": 12000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 2400000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224406.jpg",
-   "departamento": "Cundinamarca",
-   "descripcion": "Lote de residuos de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por: aproximadamente 48 cajeros automáticos.  LOTE QUE REQUIERE LICENCIA AMBIENTAL  El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad de certificar a la Entidad Vendedora, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad Vendedoracomo al Martillo.  LOTE QUE REQUIERE PREINSCRIPCIÓN  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.    2. DOCUMENTOS A ENTREGAR: a. Copia de la licencia ambiental vigente; b. Documento de identificación; c. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; d. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co Para tal efecto deberán hacer entrega de una comunicación manifestando su interés en participar, indicando el número del lote y fecha en que se realizará la subasta en la cual desean participar.  3. PROCESO DE PREINSCRIPCIÓN: En cada nueva comunicación enviada para preinscribirse, los interesados deberán manifestar expresamente que conocen y aceptan las condiciones específicas de la nueva subasta en la que pretenden participar, anotando además el número del lote y fecha de la misma, su correo electrónico, y teléfonos donde puedan ser ubicados para cualquier observación.  4. PLAZOS DE ENTREGA: Se recibirá la pre-inscripción para participar, junto con las copias de las licencias ambientales vigentes, los documentos de identificación y los certificados de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, máximo hasta las 03:00 p.m. del 07 de diciembr",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 71,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Cl. 31 Sur #4-174 Barrio San Nicolas",
-    "horario_exhibicion": "Cita previa: lgonzalez@bancodebogota.com.co"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224407",
-   "entidad": "Clinica Girón ESE",
-   "numero_lote": "0003",
-   "titulo": "RAEE: Lote compuesto por Residuo de Aparatos Eléctricos y Electrónicos de Equipos biomédicos y…",
-   "categoria": "mercancia",
-   "ciudad": "Giron",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224407&auctionTypeName=Venta%20Virtual",
-   "precio_base": 1000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 200000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224407.jpg",
-   "departamento": "Santander",
-   "descripcion": "Lote compuesto por Residuo de Aparatos Eléctricos y Electrónicos de Equipos biomédicos y tecnológicos, incluyendo succionadores, báscula, nebulizadores, Doppler fetal, tallímetro, pulsioxímetro, CPU, computadores todo en uno, pantallas, UPS, estabilizadores, aires acondicionados, micrófonos y demás equipos relacionados.LOTE QUE REQUIERE PREINSCRIPCIÓN    1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de preinscripción.    2.DOCUMENTOS A ENTREGAR: a. Copia de la licencia ambiental vigente; b. Documento de identificación; c. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes; d. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co Para tal efecto deberán hacer entrega de una comunicación manifestando su interés en participar, indicando el número del lote y fecha en que se realizará la subasta en la cual desean participar.    3. PROCESO DE PREINSCRIPCIÓN: En cada nueva comunicación enviada para preinscribirse, los interesados deberán manifestar expresamente que conocen y aceptan las condiciones específicas de la nueva subasta en la que pretenden participar, anotando además el número del lote y fecha de la misma, su correo electrónico, y teléfonos donde puedan ser ubicados para cualquier observación.    4. PLAZOS DE ENTREGA: Se recibirá lapreinscripción para participar, junto con las copias de las licencias ambientales vigentes, los documentos de identificación y los certificados de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, máximo hasta las 03:00 p.m. del 7 de diciembre de 2026. Cualquier solicitud recibida después de esta fecha y hora se tendrá como no recibida.5.- LICENCIAS YA ENTREGADAS AL MARTILLO: Aquellas personas que hayan entregado estos documentos en subastas anteriores, no requieren aportarlos nuevamente, pero es su responsabilidad verificar la existencia de estos documentos en el Martillo y realizar el proceso de pre-inscripción para cada nueva subasta.    Se aclara a los interesados que las licencias ambientales son aprobadas por las autoridades respectivas teniendo en cuenta la calidad de las personas a quienes son otorgadas y la naturaleza de las actividades que realizan, es decir, solo se aprueban a quienes acrediten la idoneidad en sus procesos, en sus instalac",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 89,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CL 33 25 36, Centro Girón",
-    "horario_exhibicion": "Cita Previa 3168300964"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224408",
-   "entidad": "COMFAMA Caja de Compensacion Familiar de Antioquia",
-   "numero_lote": "0004",
-   "titulo": "RAEE: Lote conformado por residuos de aparatos eléctricos y electrónicos (RAEE), equipos de…",
-   "categoria": "mercancia",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224408&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2500000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 500000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224408.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Lote conformado por residuos de aparatos eléctricos y electrónicos (RAEE), equipos de cómputo, monitores, portátiles, impresoras, cabinas, ventiladores, componentes informáticos, básculas, tallímetros, equipos de ventilación, elementos eléctricos y diversos accesorios tecnológicos. Los bienes se comercializan como cuerpo cierto, en el estado físico, técnico, electrónico y de conservación en que se encuentran, sin garantía de funcionamiento, integridad de componentes o disponibilidad de accesorios. Se recomienda realizar visita previa de inspección.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El presente lote se vende como cuerpo cierto, exclusivamente para el aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos (RAEE). Únicamente podrán adquirirlo personas naturales o jurídicas que cuenten con licencia ambiental vigente, otorgada por la autoridad competente, y que dicha licencia los faculte expresamente para el manejo y disposición de los elementos relacionados, conforme al Decreto 1076 de 2015 y demás normatividad aplicable.  2. OBLIGACIONES DEL ADQUIRENTE  El adquirente deberá: A) Certificar a la Entidad vendedora que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requisitos legales para la recolección, transporte, desensamble, aprovechamiento y disposición final de RAEE. B) Asumir ante las autoridades competentes cualquier responsabilidad derivada del incumplimiento de las normas ambientales, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo del Banco Popular.  3. REQUISITOS PARA PARTICIPAR EN LA SUBASTA  Para participar en la subasta, los gestores interesados deberán: A) Encontrarse previamente habilitados por el Martillo como gestores ambientales. Si aún nose encuentra habilitado y con el fin de participar en otros eventos deberá enviar un correo al elmartillo@bancopopular.com.co, manifestando su interés y anexando los documentos que se encuentran en nuestra página web. B) Preinscribirse enviando la documentación requerida al correo elmartillo@bancopopular.com.co. C) Allegar certificado de existencia y representación legal expedido por la Cámara de Comercio (vigencia no mayor a 30 días a la fecha de la subasta). D) En cada nueva comunicación envia",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 107,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
-    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224409",
-   "entidad": "COMFAMA Caja de Compensacion Familiar de Antioquia",
-   "numero_lote": "0005",
-   "titulo": "RAEE: Lote conformado por residuos de aparatos eléctricos y electrónicos (RAEE), equipos de…",
-   "categoria": "mercancia",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224409&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 400000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224409.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Lote conformado por residuos de aparatos eléctricos y electrónicos (RAEE), equipos de compresión de aire, Equipos odontológicos, aires acondicionados, elementos eléctricos y diversos accesorios tecnológicos e industriales. Los bienes se comercializan como cuerpo cierto, en el estado físico, técnico, electrónico y de conservación en que se encuentran, sin garantía de funcionamiento, integridad de componentes o disponibilidad de accesorios. Se recomienda realizar visita previa de inspección.  LOTECON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El presente lote se vende como cuerpo cierto, exclusivamente para el aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos (RAEE). Únicamente podrán adquirirlo personas naturales o jurídicas que cuenten con licencia ambiental vigente, otorgada por la autoridad competente, y que dicha licencia los faculte expresamente para el manejo y disposición de los elementos relacionados, conforme al Decreto 1076 de 2015 y demás normatividad aplicable.  2. OBLIGACIONES DEL ADQUIRENTE  El adquirente deberá: A) Certificar a la Entidad vendedora que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requisitos legales para la recolección, transporte, desensamble, aprovechamiento y disposición final de RAEE. B) Asumir ante las autoridades competentes cualquier responsabilidad derivada del incumplimiento de las normas ambientales, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo del Banco Popular.  3. REQUISITOS PARA PARTICIPAR EN LA SUBASTA  Para participar en la subasta, los gestores interesados deberán: A) Encontrarse previamente habilitados por el Martillo como gestores ambientales. Si aún no se encuentra habilitado y con el fin de participar en otroseventos deberá enviar un correo al elmartillo@bancopopular.com.co, manifestando su interés y anexando los documentos que se encuentran en nuestra página web. B) Preinscribirse enviando la documentación requerida al correo elmartillo@bancopopular.com.co. C) Allegar certificado de existencia y representación legal expedido por la Cámara de Comercio (vigencia no mayor a 30 días a la fecha de la subasta). D) En cada nueva comunicación enviada para preinscribirse, los interesados deberán manifestarexp",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 102,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
-    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224410",
-   "entidad": "Corporación Autónoma Regional del Tolima Cortolima",
-   "numero_lote": "0006",
-   "titulo": "RAEE: Residuos de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por…",
-   "categoria": "mercancia",
-   "ciudad": "Ibague",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224410&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2450000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 490000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224410.jpg",
-   "departamento": "Tolima",
-   "descripcion": "Lote de residuos de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por: 36 computadores, 7 CPU, 13 radios, 104 mouse, 9 UPS, 9 monitores, 2 sistemas de acceso, 14 switch, 9 escáner, 10 discos, 8 impresoras, 48 g.p.s., 2 lectores, 1 grabadora, 6 cámaras, 11 Tablet, 6 videoproyectores, 7 ventiladores, 15 teléfonos, 2 telefax, 81 teclados, 5 neveras, 1 horno microondas, 8 micrófonos, 4 altoparlante, 2 televisores, 1 cabina de sonido, 1 caudalímetro, 1 medidor de caudal ultrasónico, 4 hélices, 2 fonendoscopios, 6 guillotinas, 8 equipos de aire acondicionado, 1 cable conexión para barra, 1 empuñadura para varilla, 1 caja del instrumento, 1 analizador de gases y humo computarizado, 1 estereoscopio, 1 prisma con porta prisma, 1 enrutador y balanceador de carga, 1 gancho para manejo de serpientes, 1 bascula,1 contador, 2 cafeteras, 1 mezclador, 1 soporte para monitor, 1 base para altavoz, 1 batería, 1 regulador solar, 1 impermeable de tres piezas, 1 chaleco naranja conreflectivo, 2 unidades de cd-room o DVD-rom, 1 vhs.  Este lote se encuentra en Avenida Ferrocarril Calle 44 Esquina (Ibagué)  LOTE QUE REQUIERE LICENCIA AMBIENTAL  El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad decertificar a la Entidad Vendedora, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo.  LOTE QUE REQUIERE PREINSCRIPCIÓN  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.    2. DOCUMENTOS A ENTREGAR: a. Copia de la licencia ambiental vigente; b. Documento de identificación; c. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; d. Envi",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 94,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Cr 5 Av Ferrocarril Cl 44 Esquina",
-    "horario_exhibicion": "Cita Previa: 316 4656322 o  311 2026319 Nubia Mart"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224411",
-   "entidad": "ESE Hospital San Rafael de Fusagasugá",
-   "numero_lote": "0007",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos (RAEE) y/o parte de los mismos, compuesto…",
-   "categoria": "mercancia",
-   "ciudad": "Fusagasuga",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224411&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 1000000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224411.jpg",
-   "departamento": "Cundinamarca",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos (RAEE) y/o parte de los mismos, compuesto por computadores de escritorio, computadores todo en uno, computadores portátiles, impresoras, impresoras láser multifuncionales, UPS, tablets, teléfonos celulares, radioteléfonos móviles, sistemas de control de ingreso, unidades externas DVDRW, monitores de signos vitales, electrocardiógrafos, electrobisturíes, videolaringoscopios, succionadores, microtomos rotatorios, incubadoras de vapor dental, equipos de órganos de los sentidos, básculas pesa adulto, termómetros infrarrojos, termómetros digitales, termómetros electrónicos digitales, termohigrómetros, infantómetros, infantómetros en plexiglás, kits para odontología, reguladores de oxígeno, licuadoras industriales y demás equipos eléctricos, electrónicos, biomédicos y de comunicaciones.El lote descrito se adjudica como cuerpo cierto, Ninguno de los elementos que conforman el lote arriba mencionado se podrá utilizar como dispositivo médico ni equipo biomédico para uso humano, pues no cuentan con los registros sanitarios ni con los permisos de comercialización de que trata el Decreto 4725 de 2005. El Instituto Nacional de Vigilancia de Medicamentos y Alimentos - Invima, podrá ordenar el decomiso de los productos que no cuenten con el respectivo registro sanitario, que violen las disposiciones vigentes o que representen un peligro para la salud y podrá imponer las sanciones legales de acuerdo con la gravedad de la falta, de conformidad con lo establecido en el Artículo 576 de la Ley 09 de 1979; en consecuencia, El Martillo del Banco Popular se exonera de toda responsabilidad por el uso indebido que se haga de los elementos que se venden bajo esta condición, los cuales se venden únicamente para ser utilizados para destinación final.  LOTES QUE REQUIEREN LICENCIA AMBIENTAL  1.- PREINSCRIPCIÓN: Para poder participar  en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre- inscripción. 2.- DOCUMENTOS A ENTREGAR: a.- Copia de la licencia ambiental vigente; b.- Documento de identificación; c.- Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; c.- Enviar esta documentación únicamente a la dirección de correo electrónico: elmartillo@bancopopular.com.co; e.  Para tal efecto deberán hacer entrega de una comunicación manifestando su int",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 87,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Diagonal 23  12-64",
-    "horario_exhibicion": "CITA PREVIA Nancy Gutierrez 3143141869"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224412",
-   "entidad": "INDERVALLE Inst Del Deporte La Educacion Fisica y",
-   "numero_lote": "0008",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos compuesto por: equipos de cómputo…",
-   "categoria": "mercancia",
-   "ciudad": "Cali",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224412&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2500000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 500000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224412.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos compuesto por: equipos de cómputo, impresoras, monitores, equipos eléctricos y electrónicos y partes de los mismos, entre otros.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE)  El presente lote se vende como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por personas naturales o jurídicas que tengan vigente la licenciaambiental para tal efecto.  El adquirente deberá certificar a la Entidad Vendedora que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos. Asimismo, asumirá ante las autoridades competentes cualquier responsabilidad derivada del incumplimiento de las normas, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo.1. PREINSCRIPCIÓN  Para participar en esta subasta, las personas naturales o jurídicas deberán realizar un proceso de preinscripción.  2. DOCUMENTOS A ENTREGAR  Copia de la licencia ambiental vigente; documento de identificación; certificado de existencia y representación legal de la persona jurídica o establecimiento de comercio, expedido por la Cámara de Comercio con vigencia no superior a un (1) mes a la fecha de la subasta; y comunicación manifestando su interés en participar, indicando el número del lote y la fecha de la subasta. La documentación deberá enviarse al correo electrónico elmartillo@bancopopular.com.co.  3. PROCESO DE PREINSCRIPCIÓN  En cada nueva comunicación enviada para preinscribirse, los interesados deberán manifestar expresamente que conocen y aceptan las condiciones específicas de la subasta en la que pretenden participar. Además, deberán indicar el número del lote, la fecha de la subasta, su correo electrónico y los teléfonos donde puedan ser ubicados.  4. PLAZO DE ENTREGA  La preinscripción y los documentos requeridos se recibirán máximo hasta las 3:00 p. m. del 07 de diciembre de 2026. Cualquier solicitud recibida después de esta fecha y hora se tendrá como no recibida.  5. LICENCIAS YA ENTREGADAS AL MARTILLO  Las personas que hayan entregado estos documentos en subastas anteriores no requieren aportarlos nuevamente, pero será su responsabilidad verificar su existencia en el Martillo y realizar el proceso de",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 92,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 9 #32A-04",
-    "horario_exhibicion": "Cita Previa 3186898652 Carmen Mesa"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224413",
-   "entidad": "Instituto Nacional de Cancerología ESE",
-   "numero_lote": "0009",
-   "titulo": "Equipo Biomédico: Chatarra de elementos biomédicos y/o parte de los mismos compuestos por: analizador de…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224413&auctionTypeName=Venta%20Virtual",
-   "precio_base": 1800000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 360000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224413.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de chatarra de elementos biomédicos y/o parte de los mismos compuestos por:  analizador de imágenes, angiógrafo, autoclave, balanzas, basculas, camilla, carro de transporte, centrifuga, compresores cardiovasculares, contador de células, desfibrilador, desionizador, detector de radiación, electrobisturí, electrocardiógrafo, equipo de electromiografía, flujómetros, fonendoscopio, fuente de luz, impresora, infusores, laringoscopio, mamógrafo, micropipeta, microscopios, monitores, neveras, pulsioxímetro, reguladores, succionador, tableteadora, termohigrómetros, termómetros, video procesador, camas hospitalarias.  El lote descrito se adjudica como cuerpo cierto, Ninguno de los elementos que conforman el lote arriba mencionado se podrá utilizar como dispositivo médico ni equipo biomédico para uso humano, pues no cuentan con los registros sanitarios ni con los permisos de comercialización de que trata el Decreto 4725 de 2005. El Instituto Nacional de Vigilancia de Medicamentos y Alimentos - Invima, podrá ordenar el decomiso de los productos que no cuenten con el respectivo registro sanitario, que violen las disposiciones vigentes o que representen un peligro para la salud y podrá imponer las sanciones legales de acuerdo con la gravedad de la falta, de conformidad con lo establecido en el Artículo 576 de la Ley 09 de 1979; en consecuencia, El Martillo del Banco Popular se exonera de toda responsabilidad por el uso indebido que se haga de los elementos que se venden bajo estacondición, los cuales se venden únicamente para ser utilizados para destinación final.  LOTE QUE REQUIEREN LICENCIA AMBIENTAL  1.PREINSCRIPCIÓN: Para poder participar  en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre- inscripción.  2. DOCUMENTOS A ENTREGAR: a.- Copia de la licencia ambiental vigente; b.- Documento de identificación; c.- Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámarade Comercio con una vigencia no superior a un (1) mes; c.- Enviar esta documentación únicamente a la dirección de correo electrónico: elmartillo@bancopopular.com.co; e.  Para tal efecto deberán hacer entrega de una comunicación manifestando su interés en participar, indicando el número del lote y fecha en que se realizará la subasta en la cual desean participar.  3. PROCESO DE PREINSCRIPCIÓN: En cada nueva comunicación enviada para pre- inscribirse, los interesados deberán manifestar expresamente",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 83,
-    "familia": "Chatarra Otros",
-    "subcategoria": "Equipo Biomédico",
-    "direccion_exhibicion": "Calle 1 Nro 9-85",
-    "horario_exhibicion": "Cita Previa: Victor Torres Cel. 312 4519216"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224414",
-   "entidad": "Instituto Nacional de Cancerología ESE",
-   "numero_lote": "0010",
-   "titulo": "RAEE: Chatarra de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224414&auctionTypeName=Venta%20Virtual",
-   "precio_base": 1500000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 300000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224414.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de chatarra de elementos eléctricos y electrónicos y/o parte de los mismos compuestos por: biométrico, cable de poder, cámaras de seguridad, cámaras de video, cámara web, cintoteca, control remoto, convertidor de medio, lector de código de barras, pantalla interactiva, servidor, sistema de pulso, software, switch, teléfonos, televisor, ups, zip drive.  El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos yelectrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto. El adjudicatario se compromete a retirar la totalidad del lote y dejar el lugar en buenas condiciones de orden y aseo, además debe cumplir con las normas de seguridad industrial y salud ocupacional - HSE, que le sean aplicables.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  LOTE QUE REQUIEREN LICENCIA AMBIENTAL  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de preinscripción.   2. DOCUMENTOS A ENTREGAR: a.- Copiad",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 68,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 1 Nro 9-85",
-    "horario_exhibicion": "Cita Previa: Victor Torres Cel. 312 4519216"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224415",
-   "entidad": "Municipio de Marinilla",
-   "numero_lote": "0011",
-   "titulo": "RAEE: Residuos de Aparatos Eléctricos y Electrónicos - RAEE conformado por Computadores de…",
-   "categoria": "mercancia",
-   "ciudad": "Marinilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224415&auctionTypeName=Venta%20Virtual",
-   "precio_base": 999999.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 200000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": null,
-   "departamento": "Antioquia",
-   "descripcion": "Lote de Residuos de Aparatos Eléctricos y Electrónicos - RAEE conformado por Computadores de escritorio, computadores todo en uno (All-in-One), portátiles, monitores y tabletas (tablets). Impresoras, escáneres y calculadoras. Teléfonos celulares y diademas. Equipos de Audio, Video y Comunicaciones. Televisores, video beam, reproductores VHS y DVD. Planta de sonido, bafles y grabadoras. Cámaras fotográficas y equipo GPS. Plantas telefónicas, antenas y puntos de internet. Plantas eléctricas, UPS yreguladores..Aires acondicionados, neveras y refrigeradores. Desperdicios y residuos electrónicos varios.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El presente lote se vende como cuerpo cierto, exclusivamente para el aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos (RAEE). Únicamente podrán adquirirlo personas naturales o jurídicas que cuenten con licencia ambiental vigente, otorgada por la autoridad competente, y que dicha licencia los faculte expresamente para el manejo y disposición de los elementos relacionados, conforme al Decreto 1076 de 2015 y demás normatividad aplicable.  2. OBLIGACIONES DEL ADQUIRENTE  El adquirente deberá: A) Certificar a la Entidad vendedora que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requisitos legales para la recolección, transporte, desensamble, aprovechamiento y disposición final de RAEE. B) Asumir ante las autoridades competentes cualquier responsabilidad derivada del incumplimiento de las normas ambientales, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo del Banco Popular.  3. REQUISITOS PARA PARTICIPAR EN LA SUBASTA  Para participar en la subasta, los gestores interesados deberán: A) Encontrarse previamente habilitadospor el Martillo como gestores ambientales. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá enviar un correo al elmartillo@bancopopular.com.co, manifestando su interés y anexando los documentos que se encuentran en nuestra página web. B) Preinscribirse enviando la documentación requerida al correo elmartillo@bancopopular.com.co. C) Allegar certificado de existencia y representación legal expedido por la Cámara de Comercio (vigencia no mayor a 30 días a la fecha ",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 56,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 30 #30-13",
-    "horario_exhibicion": "CITA PREVIA"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224416",
-   "entidad": "Unidades Tecnologicas de Santander",
-   "numero_lote": "0012",
-   "titulo": "RAEE: El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o…",
-   "categoria": "mercancia",
-   "ciudad": "Bucaramanga",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224416&auctionTypeName=Venta%20Virtual",
-   "precio_base": 1000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 200000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224416.jpg",
-   "departamento": "Santander",
-   "descripcion": "El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.   Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún nose encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.   1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.    2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; b. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co. Para tal efecto deberán hacer entrega de una comunicación manifestando su interés en participar, indicando el número del lote y fecha en que se realizará la subasta en la cual desean participar.     3. PROCESO DE PREINSCRIPCIÓN: En cada nueva comunicación enviada para pre-inscribirse, los interesados deberán manifestar expresam",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 73,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle de los estudiantes No. 9-82, sótano edificio",
-    "horario_exhibicion": "Cita Previa - Cristian Castro Cel. 316-8300964"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224417",
-   "entidad": "Universidad Jorge Tadeo Lozano",
-   "numero_lote": "0013",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos (RAEE) y muebles y enseres, compuesto…",
-   "categoria": "mercancia",
-   "ciudad": "Cartagena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224417&auctionTypeName=Venta%20Virtual",
-   "precio_base": 7140000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 1428000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224417.jpg",
-   "departamento": "Bolivar",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos (RAEE) y muebles y enseres, compuesto principalmente por computadores, monitores, impresoras, equipos eléctricos y electrónicos, pupitres, mesas, escritorios, archivadores y estanterías, entre otros.  El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigentela licencia ambiental para tal efecto.     Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.             *****LOTE QUE REQUIERE LICENCIA AMBIENTAL RAEE*****   El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 91,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Km 13 Anillo Vial via Barranquilla",
-    "horario_exhibicion": "CITA PREVIA CIRO CASTELAR CEL: 3205718557"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224418",
-   "entidad": "ESU Empresa para la Seguridad Urbana",
-   "numero_lote": "0014",
-   "titulo": "RAEE: Lote conformado por bienes tecnológicos dados de baja, destinados para aprovechamiento…",
-   "categoria": "mercancia",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224418&auctionTypeName=Venta%20Virtual",
-   "precio_base": 3800000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 760000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224418.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Lote conformado por bienes tecnológicos dados de baja, destinados para aprovechamiento, recuperación de partes, reacondicionamiento, reciclaje o disposición final. Incluye aproximadamente 16 portátiles HP y Lenovo, 5 computadores de escritorio HP, 44 equipos Thin Client HP, 65 teléfonos IP Cisco, 17 Switches y equipos de red, 18 teléfonos celulares de diferentes marcas, monitores, impresora, teclados, mouses, bases para portátil, bolsos y demás accesorios tecnológicos. Los bienes se ofrecen en el estado físico y funcional en que se encuentran, pudiendo presentar faltantes, daños, obsolescencia tecnológica o requerir reparación para su puesta en funcionamiento.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El presente lote se vende como cuerpo cierto, exclusivamente para el aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos (RAEE). Únicamente podrán adquirirlo personas naturales o jurídicas que cuenten con licencia ambiental vigente, otorgada por la autoridad competente, y que dicha licencia los faculte expresamente para el manejo y disposición de los elementos relacionados, conforme al Decreto 1076 de 2015 y demás normatividad aplicable.  2. OBLIGACIONES DEL ADQUIRENTE  El adquirente deberá: A) Certificar a la Entidad vendedora que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requisitos legales para la recolección, transporte, desensamble, aprovechamiento y disposición final de RAEE. B) Asumir ante las autoridades competentes cualquier responsabilidad derivada del incumplimiento de las normas ambientales, exonerando de toda responsabilidad tanto a la Entidad Vendedora como al Martillo del Banco Popular.  3. REQUISITOS PARA PARTICIPAR EN LA SUBASTA  Para participar en la subasta, los gestores interesados deberán: A) Encontrarse previamente habilitados por el Martillo como gestores ambientales. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá enviar un correo al elmartillo@bancopopular.com.co, manifestando su interés y anexando los documentos que se encuentran en nuestra página web. B) Preinscribirse enviando la documentación requerida al correo elmartillo@bancopopular.com.co. C) Allegar certificado de existencia y representación legal expedido po",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 61,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Carrera 48 No 20-114, Centro empresarial ciudad de",
-    "horario_exhibicion": "No se efectuará exhibición presencial"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224419",
-   "entidad": "Banco Popular",
-   "numero_lote": "0015",
-   "titulo": "RAEE: Lote compuesto aproximadamente por: nueve (9) aires acondicionados, una (1) aspiradora…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224419&auctionTypeName=Venta%20Virtual",
-   "precio_base": 17000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 3400000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224419.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Lote compuesto aproximadamente por: nueve (9) aires acondicionados, una (1) aspiradora, unos (1) audifonos amarillos, una (1) bandeja de impresora, once (11) baterías, una (1) bolsa con cables, dos (2) botones de panico, dos (2) cables, una (1) caja metalica panel electrico, tres (3) cajones de rack, diez (10) calculadoras, cuarenta y cinco (45) camaras cctv, un (1) cargador, unos (1) cartuchos impresora fargo, una (1) cinta y cintas, un (1) concentrador comunicaciones, nueve (9) contadoras, dos(2) cosedoras, veintiséis (26) cpu, dos (2) detectores, ocho (8) diademas, dos (2) discos duros, cinco (5) dvd, cinco (5) dvr, un (1) elemento seguridad, un (1) enrutador de red, un (1) esqueleto rack, siete (7) estabilizadores, un (1) expansor de alarma, un (1) extractor de cocina, un (1) fax, una (1) fuente de poder, un (1) gato hidráulico, una (1) grapadora industrial, ocho (8) grecas, unas (1) guayas, una (1) guillotina, trece (13) hornos microondas, un (1) housing para camara, ciento dos (102) impresoras, un (1) inversor cargador, un (1) kit de rack, dos (2) kits impresora, cuarenta y seis (46) lámparas, treinta y tres (33) lectores codigo de barras, treinta y dos (32) lectores de cheques, más de cien (100+) lectores de huellas, cinco (5) líneas verdes, unas (1) linternas, unas (1) llaves, tres (3) máquinas de escribir, una (1) máscara plástica, cuatro (4) módem, ochenta y cuatro (84) monitores, una (1) multitoma, cuatro (4) neveras, ocho (8) paneles de alarma, un (1) papel paracalculadora, un (1) sistema digiturno (partes), cuatro (4) perforadoras, veintinueve (29) pin pad, tres (3) plantas celulares, una (1) planta eléctrica, cinco (5) plantas telefónicas, dos (2) protectores de cheques, cinco (5) relojes, tres (3) repuestos impresora, veintinueve (29) scanner, dos (2) sellos, seis (6) sensores, cinco (5) servidores, tres (3) sistemas digiturno, un (1) soporte dvd, diecisiete (17) switch, tres (3) tableros, un (1) tajalápiz metálico, cuarenta y dos (42) tarjetas pegasus, dos (2) teclados alfanuméricos de alarma, un (1) teclado de alarma, tres (3) teclados, diecisiete (17) teléfonos, dos (2) televisores, un (1) termómetro, cuatro (4) tóner, dos (2) transformadores, cuatro (4) tulas, veinte (20) ups, cincuenta y una (51) validadoras, una (1) zunchadora.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE con alcance BUPA) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 54,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 15 a # 127-70 Fontibon",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224420",
-   "entidad": "Banco Popular",
-   "numero_lote": "0016",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto por: sistemas detector de…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224420&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 2000000.0,
-   "deposito_valor": 100000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224420.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto por: sistemas detector de incendios. El comprador debe realizar el respectivo desmonte de todo el sistema de control de incendios.  Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión.   ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada,el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora.   LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"   El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos,y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 60,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 17 No. 7 - 35",
-    "horario_exhibicion": "Únicamente por FotografíasCel: 315-3552560"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224421",
-   "entidad": "Banco Popular",
-   "numero_lote": "0017",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto por: concentrador…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224421&auctionTypeName=Venta%20Virtual",
-   "precio_base": 19275000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 3855000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224421.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto por: concentrador comunicaciones (inactivo), máquina de escribir (inactivo), accesorios, access iii, agenda electrónica, alarma para cajero, antena de alta ganancia, appliance, base para camara fija, baterias, batria, boton de salida, caja accesorios seguridad, caja cables, caja de emergencia, caja de seguridad, caja fuerte, caja para reloj triple cronométrico, cajon dvr, calculadora electrónica, camara c.c.t.v., camara debala varifocal, camara de seguridad, camara fija, camara fotografica, camara mini domo, camara tipo domo, camara videograbadora, camara web, celular motorola, celular samsung, computador portatil, cpu, destructor de documentos, diadema, dial, diales caja fuerte digital, disco duro, dvd, dvr, electro iman, fuente auxiliar, fuente de poder 12vol, impresora, infrarrojo, infrarrojo 360, lamparas ultravioleta, lector biometrico, lector codigo de barras, lector de cheques, lector de huellas, lectora tajeta proximidad, lectora tajeta prx-25, magnetico liviano, master de ingresos, modem, modulo de relevos, modulo expansor, monitor, monitor de video, mouse, panel digital de alarma, panel vista 50, panico fijo, pegasus nxii, percoladora, pin pad, rack, rack de comunicaciones, receptor inalambrico, roseta de empalme red, scanner, scriminador de audio, sensor de humo, sensor humo, servidor, silla, sirena, sistema de alarma, switch, tablet, tarjeta bosch c-900, tarjeta pegasus, teclado, teclado alfanumerico, teclados, televisor, teléfono, temperatura, tonner, transformador, transformador de 16 voltios, transformasor, transformasor para dvr, validadora, vibrosensor, video beam, video-balum. En el mismo sitio se encuentran unos elementos que no entran en subasta. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección,t",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 59,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 17 No. 7 - 35",
-    "horario_exhibicion": "Únicamente por FotografíasCel: 315-3552560"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224422",
-   "entidad": "Banco Popular",
-   "numero_lote": "0018",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto de: portátiles. Nota: Este…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224422&auctionTypeName=Venta%20Virtual",
-   "precio_base": 3000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 600000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224422.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto de: portátiles. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicasque tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  1. PREINSCRIPCIÓN: Para poderparticipar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; b. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co. Para tal efecto deberán hacer entrega de una comunicaciónma",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 106,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 17 No. 7 - 35",
-    "horario_exhibicion": "Únicamente por FotografíasCel: 315-3552560"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224423",
-   "entidad": "Banco Popular",
-   "numero_lote": "0019",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto de: aires acondicionados y…",
-   "categoria": "mercancia",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224423&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2400000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 480000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224423.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto de: aires acondicionados y cajeros automáticos. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por laspersonas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; b. Enviar esta documentación a la dirección de correo electrónico: elmartillo@bancopopular.com.co. Para tal efecto deberán ha",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 57,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Calle 15 a # 127-70 Fontibón",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224424",
-   "entidad": "Banco Popular",
-   "numero_lote": "0020",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto de: Aires acondicionados…",
-   "categoria": "mercancia",
-   "ciudad": "Bucaramanga",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224424&auctionTypeName=Venta%20Virtual",
-   "precio_base": 900000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 180000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224424.jpg",
-   "departamento": "Santander",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto de: Aires acondicionados, cámaras C.C.T.V., cámaras CCTV, cámaras fotográficas, cámaras web, contadoras de billetes, CPUs, grecas, impresoras, lectores de código de barras, lectores de cheques, lectores de huellas, monitores, neveras, paneles digitales de alarma, PIN Pads, relojes de correspondencia, scanner, switches, tarjetas Pegasus y UPS.  Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto decomisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en lassubastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de losresiduos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y represe",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 60,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
-    "horario_exhibicion": "únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224425",
-   "entidad": "Banco Popular",
-   "numero_lote": "0021",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto: aires acondicionados…",
-   "categoria": "mercancia",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224425&auctionTypeName=Venta%20Virtual",
-   "precio_base": 2000000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 400000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224425.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto: aires acondicionados, cámara de bala varifocal, cámaras c.c.t.v., cámara de seguridad, cámaras web, contadora de billetes, cpus, dvds, dvrs, grecas, horno microondas, impresoras, lámpara luz ultravioleta, lectores biometricos, lectores codigo de barras, lector de cheques, lectores de huellas, monitor de video, monitores, moden, paneles digitales de alarma, pin pads, plantas celulares, plantas telefónicas, scanner, sistemasdigiturno, switches, tarjeta pegasus, teléfonos, televisor, unidad acondicionadora aire central, ups, validadoras. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquierresponsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  1.PR",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 46,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CRA 50 # 50-02",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224426",
-   "entidad": "Banco Popular",
-   "numero_lote": "0022",
-   "titulo": "RAEE: Lote compuesto aproximadamente por: una (1) batería, una (1) calculadora electrónica…",
-   "categoria": "mercancia",
-   "ciudad": "Bello",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224426&auctionTypeName=Venta%20Virtual",
-   "precio_base": 800000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 160000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224426.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Lote compuesto aproximadamente por: una (1) batería, una (1) calculadora electrónica, catorce (14) cámaras c.c.t.v., una (1) cámara polaroid, dos (2) cámaras web, dos (2) hornos microondas, una (1) impresora, una (1) lámpara de luz ultravioleta, un (1) lector biométrico, dos (2) lectores de cheques, doce (12) lectores de huellas, dos (2) linternas, siete (7) monitores, un (1) monitor de video, un (1) panel digital de alarma, cinco (5) pin pad, un (1) protector de cheques, un (1) switch, dos (2)tarjetas pegasus, dos (2) teléfonos, dos (2) ups y cuatro (4) validadoras. Ubicado en Oficina Bello Antioquia CARRERA  49  No. 47-28 .  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE con alcance BUPA) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El presente lote se vende como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos odesechos peligrosos provenientes de baterías usadas plomo-acido (BUPA) y solo podrá ser adquirido por personas naturales o jurídicas que tengan vigente la licencia ambiental para el manejo de estos elementos. Igualmente el adquiriente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para los planes de gestión de devolución de productos posconsumo y de contingencia para las actividades de transporte por carretera y aprovechamiento de baterías de desecho (Ley 99/93, Ley 1252 de 2008, Decretos: 1868 de 2021, 1609/2002, 1076/2015, 1079, 4741/05 y ley 1333/09 modificada y reglamentada por normas posteriores como la Ley 2387 de 2024 y el Código Nacional de Policía (Ley 1801 de 2016), Ley 2041 de 2020  y la Resolución 0799 de 2025, mediante la cual  se reglamentan los Sistemas de Recolección y gestión de baterías usadas  Plomo Acido (BUPA), para lo cual asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad Vendedora como el Martillo del Banco Popular.   La certificación de disposición final la deben presentar en un plazo máximo de 30 días. La certificación de disposición final se entenderá prestada bajo la gravedad de juramento de acuerdo con lo dispuesto por la Resolución No. 799 de 2025.   2. ",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 69,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "OFICINA BELLO , CARRERA  49  No. 47-28  Bello",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224427",
-   "entidad": "Banco Popular",
-   "numero_lote": "0023",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto aproximadamente por: doce…",
-   "categoria": "mercancia",
-   "ciudad": "Manizales",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224427&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 2000000.0,
-   "deposito_valor": 100000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224427.jpg",
-   "departamento": "Caldas",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto aproximadamente por: doce (12) baterías ups con plomo ácido, dieciséis (16) lámparas luz ultravioleta, tres (3) alarmas para cajero, una (1) caja teclados, cuatro (4) calculadoras, veinte (20) cámaras c.c.t.v., tres (3) cámaras web, dos (2) circuitos cerrados de tv, cinco (5) cpu, dos (2) dvd, un (1) dvr, un (1) estabilizador, un (1) horno microondas, seis (6) impresoras, un (1) intercomunicador de ventana, ocho (8) lectores biométricos, siete (7) lectores código de barras, tres (3) lectores de huellas, una (1) máquina realzadora, ocho (8) monitor, un (1) monitor de video, dos (2) pin pad, un (1) reloj correspondencia, tres (3) scanner, un (1) switch, una (1) tarjeta pegasus, dos (2) teléfonos, tres (3) ups, cinco (5) validadoras y un (1) ventilador.  Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión.   ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora.   LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE con alcance BUPA) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"  El pre",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 57,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224428",
-   "entidad": "Banco Popular",
-   "numero_lote": "0024",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto aproximadamente por: dos…",
-   "categoria": "mercancia",
-   "ciudad": "Pereira",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224428&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 2000000.0,
-   "deposito_valor": 100000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224428.jpg",
-   "departamento": "Risaralda",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto aproximadamente por: dos (2) planta celular inactiva, una (1) inactivo transferencia electrónica, dos (2) calculadoras electrónicas, cuatro (4) cámaras c.c.t.v., dos (2) cámaras mini domo, una (1) cámara web, una (1) contadora de billetes, un (1) dvd, diez (10) lectores biométricos, cuatro (4) lectores código de barras, dos (2) lectores de cheques, seis (6) lectores de huellas, un (1) microauricular/diademas, cuatro (4) monitores, un (1) monitor de video, dos (2) switch, una (1) tarjeta pegasus, un (1) televisor, dos (2) ups y dos (2) validadoras. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión.   ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora.  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"   El presente lote se vende como cuerpo cierto, exclusivamente para el aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos (RAEE). Únicamente podrán adquirirlo personas naturales o jurídicas que cu",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 58,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CARRERA  7  No. 19-54 - PEREIRA",
-    "horario_exhibicion": "únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224429",
-   "entidad": "Banco Popular",
-   "numero_lote": "0025",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto: aires acondicionados…",
-   "categoria": "mercancia",
-   "ciudad": "Monteria",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224429&auctionTypeName=Venta%20Virtual",
-   "precio_base": 400000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 80000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224429.jpg",
-   "departamento": "Cordoba",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto: aires acondicionados, aspiradora, cámaras CCTV, contadora de monedas, CPU, impresoras, lector biometrico, monitores, monitor de video, percoladora, pin pad, teléfono y UPS´s. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente paraaprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generar riesgos para la salud o el medio ambiente.  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subast",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 66,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
-    "horario_exhibicion": "únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224430",
-   "entidad": "Banco Popular",
-   "numero_lote": "0026",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto de: aire acondicionado…",
-   "categoria": "mercancia",
-   "ciudad": "Cartagena",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224430&auctionTypeName=Venta%20Virtual",
-   "precio_base": 300000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 60000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224430.jpg",
-   "departamento": "Bolivar",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto de: aire acondicionado, cámara CCTV, paneles de alarma, tarjeta pegasus, televisor y UPS. Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión. *****LOTES QUE REQUIEREN LICENCIA AMBIENTAL RAEE*****El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.  Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recolección, transporte, desmantelamiento y disposición final de residuos de aparatos eléctricos y electrónicos y asumirá ante las autoridades competentes, cualquier responsabilidad que se derive del incumplimiento de las mencionadas normas, exonerando de toda responsabilidad tanto a la Entidad como al Martillo del Banco Popular.   Para poder participar en las subastas, de manera previa a las mismas, los gestores interesados deben encontrase habilitados. Si aún no se encuentra habilitado y con el fin de participar en otros eventos deberá allegar la siguiente información: Copia de la licencia ambiental para el aprovechamiento y/o disposición final, la recolección, transporte y desmantelamiento de residuos de aparatos eléctricos y electrónicos; Información detallada sobre las metodologías de aprovechamiento, procesamiento y la disposición final de los residuos electrónicos; copia de las certificaciones (como por ejemplo si tiene ISO) que tengan las empresas y otros respaldos que certifican que la empresa realiza un aprovechamiento y una disposición final adecuada de los residuos electrónicos sin generarriesgos para la salud o el medio ambiente.  1. PREINSCRIPCIÓN: Para poder participar en esta subasta, las personas naturales o jurídicas deben realizar un proceso de pre-inscripción.2. DOCUMENTOS A ENTREGAR: a. Certificado de existencia y representación legal de la Persona Jurídica o Establecimiento de Comercio, expedido por la Cámara de Comercio con una vigencia no superior a un (1) mes a la fecha de la subasta; b. Enviar esta documentación a la dirección de correo electrónico: elmartillo@banco",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 51,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
-    "horario_exhibicion": "Únicamente por fotografías"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224431",
-   "entidad": "Banco Popular",
-   "numero_lote": "0027",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto por: cámara de seguridad…",
-   "categoria": "mercancia",
-   "ciudad": "Leticia",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224431&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 2000000.0,
-   "deposito_valor": 100000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224431.jpg",
-   "departamento": "Amazonas",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto por: cámara de seguridad, Cisco comunicación, condensador de aire, diadema jabra, lector de cheque, lector de huella, nevera, numerador automático, reloj analógico programador, teléfonos línea verde, unidad de medida (planta celular) validadoras..  Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión.   ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para preadjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"   El presente lote se vende, como cuerpocierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambiental competente y que cumple con todos los requerimientos legales establecidos para la recole",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 67,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CARRERA 8  No. 10-36",
-    "horario_exhibicion": "EXHIBICION POR FOTOGRAFIAS"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224432",
-   "entidad": "Banco Popular",
-   "numero_lote": "0028",
-   "titulo": "RAEE: Residuos de aparatos eléctricos y electrónicos RAEE compuesto por: Calculadora Casio…",
-   "categoria": "mercancia",
-   "ciudad": "Cartago",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224432&auctionTypeName=Venta%20Virtual",
-   "precio_base": 5.0,
-   "deposito_pct": 2000000.0,
-   "deposito_valor": 100000.0,
-   "fecha_apertura": "2026-12-15T12:00:00-05:00",
-   "fecha_cierre": "2026-12-16T10:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224432.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Un lote de residuos de aparatos eléctricos y electrónicos RAEE compuesto por: Calculadora Casio, cámara de seguridad, y web, diales, impresoras tarjeta FARGO, impresora HP, lector barras, lectores de cheques, lectores huella rojo, lector huella FUTRONIK, maquina escribir OLIVETTI, monitores, mouse, neveras, pin pads, protectografo, switch cisco, tablero digiturno, tarjeteros, teclados, teléfonos, validadora .Nota: Este lote tiene un recargo del 6% sobre el valor adjudicado por concepto de comisión al Martillo y 19% de IVA sobre la comisión.   ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para preadjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la Entidad Vendedora para su estudio y posterior notificación al Martillo de la decisión adoptada. La Entidad Vendedora contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por la Entidad Vendedora, el Martillo notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta. En caso de que la oferta haya sido aprobada, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles contados a partir del día siguiente a la notificación por parte del Martillo para el pago del saldo restante. El presentar la oferta no implica aceptación de la misma y el Martillo ni la Entidad Vendedora reconocerán valor económico alguno por perjuicios y/o intereses, además se reserva el derecho de justificar la decisión adoptada por la Entidad Vendedora. En caso de no ser aceptada la oferta, la devolución del dinero se realizará en un plazo aproximado de 5 días hábiles después de la notificación por parte de la Entidad Vendedora  LOTE CON PREINSCRIPCIÓN QUE REQUIERE LICENCIA AMBIENTAL (RAEE) El Anexo con las condiciones ambientales que se deben cumplir y los datos de la preinscripción está publicado para su conocimiento el botón \"ver condiciones especiales\"   El presente lote se vende, como cuerpo cierto, únicamente para aprovechamiento y/o disposición final de residuos de aparatos eléctricos y electrónicos, y solamente podrá ser adquirido por las personas naturales o jurídicas que tengan vigente la licencia ambiental para tal efecto.    Igualmente el adquirente debe estar en capacidad de certificar a la Entidad que vende estos bienes, que se encuentra debidamente autorizado por la autoridad ambient",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 6.0,
-   "recargos": {
-    "comision_pct": 6.0,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-03T16:15:51-05:00",
-   "extra": {
-    "visitas": 61,
-    "familia": "Chatarra Otros",
-    "subcategoria": "RAEE",
-    "direccion_exhibicion": "CALLE 11  No. 4-83",
-    "horario_exhibicion": "Unicamente por fotografias"
-   },
-   "nuevo": false
-  },
   {
    "fuente": "el_martillo",
    "id": "914-224599",
@@ -1065,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 77,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1102,7 +67,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 67,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 48 # 17 -109 AV. LAS VEGAS",
@@ -1139,7 +104,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 100,
+    "visitas": 112,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1176,7 +141,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 41,
+    "visitas": 47,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1213,7 +178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 33,
+    "visitas": 39,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1250,7 +215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 40,
+    "visitas": 47,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
@@ -1287,7 +252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 55,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1324,7 +289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 65,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1361,7 +326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 25,
+    "visitas": 29,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1398,7 +363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1435,7 +400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 27,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1472,7 +437,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 32,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1509,7 +474,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 50,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1546,7 +511,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 68,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1583,7 +548,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 32,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1620,7 +585,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 32,
+    "visitas": 36,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1657,7 +622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 33,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1694,7 +659,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 21,
+    "visitas": 23,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1731,7 +696,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 28,
+    "visitas": 34,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1768,7 +733,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 45,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1805,7 +770,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 38,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1842,7 +807,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 57,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1879,7 +844,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 33,
+    "visitas": 39,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1916,7 +881,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 27,
+    "visitas": 31,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1953,7 +918,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 38,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1990,7 +955,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 28,
+    "visitas": 34,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2027,7 +992,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 39,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2064,7 +1029,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 43,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2101,7 +1066,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 41,
+    "visitas": 46,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2138,7 +1103,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-05T06:44:31-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 53,
     "familia": "Vehículos",
     "subcategoria": "Tractocamión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2175,7 +1140,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 487,
+    "visitas": 523,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cll 2 Este No. 2E-104 Barrio El Tejar",
@@ -2212,7 +1177,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 156,
+    "visitas": 165,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2249,7 +1214,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 159,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2286,7 +1251,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 254,
+    "visitas": 226,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2323,7 +1288,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 297,
+    "visitas": 354,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2360,7 +1325,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 154,
+    "visitas": 168,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2397,7 +1362,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 135,
+    "visitas": 147,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2434,7 +1399,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 137,
+    "visitas": 149,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2471,7 +1436,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 121,
+    "visitas": 132,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2508,7 +1473,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 122,
+    "visitas": 133,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2545,11 +1510,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 133,
+    "visitas": 146,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2582,11 +1548,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 129,
+    "visitas": 140,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2619,7 +1586,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 137,
+    "visitas": 149,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2656,7 +1623,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 136,
+    "visitas": 148,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2693,11 +1660,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 139,
+    "visitas": 150,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2730,7 +1698,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 129,
+    "visitas": 137,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2767,7 +1735,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 136,
+    "visitas": 145,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2804,7 +1772,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 126,
+    "visitas": 133,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2841,7 +1809,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 130,
+    "visitas": 136,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2878,7 +1846,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 131,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2915,11 +1883,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 127,
+    "visitas": 133,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2952,7 +1921,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 119,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2989,7 +1958,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 111,
+    "visitas": 117,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3026,7 +1995,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 115,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3063,11 +2032,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 119,
+    "visitas": 124,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -3100,7 +2070,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 115,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3137,7 +2107,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 118,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3174,7 +2144,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3211,7 +2181,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 111,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3248,7 +2218,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 105,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3285,11 +2255,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -3322,7 +2293,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 97,
+    "visitas": 101,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3359,7 +2330,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 95,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3396,7 +2367,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 105,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3433,7 +2404,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 96,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3470,7 +2441,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 108,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3507,7 +2478,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 102,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3544,7 +2515,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 97,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3581,7 +2552,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3618,7 +2589,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3655,7 +2626,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3692,7 +2663,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3729,7 +2700,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3766,7 +2737,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3803,7 +2774,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3840,7 +2811,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3877,7 +2848,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3914,7 +2885,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 77,
+    "visitas": 83,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3951,7 +2922,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 78,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3988,7 +2959,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 80,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4025,7 +2996,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4062,7 +3033,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 76,
+    "visitas": 83,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4099,7 +3070,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 80,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4136,7 +3107,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4173,7 +3144,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4210,7 +3181,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 68,
+    "visitas": 73,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4247,7 +3218,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 71,
+    "visitas": 76,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4284,7 +3255,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4321,7 +3292,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4358,7 +3329,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4395,7 +3366,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4432,7 +3403,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4469,7 +3440,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4506,7 +3477,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4543,7 +3514,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4580,7 +3551,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 95,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4617,7 +3588,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 93,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4654,7 +3625,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4691,7 +3662,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 78,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4728,7 +3699,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4765,7 +3736,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 176,
+    "visitas": 257,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4802,7 +3773,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 94,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4839,7 +3810,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 275,
+    "visitas": 355,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -4876,7 +3847,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 136,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -4913,7 +3884,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 104,
+    "visitas": 114,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4950,7 +3921,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 96,
+    "visitas": 106,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4987,7 +3958,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 117,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5024,7 +3995,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 620,
+    "visitas": 748,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5061,7 +4032,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 132,
+    "visitas": 149,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5098,7 +4069,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 132,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5135,7 +4106,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 181,
+    "visitas": 253,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5172,7 +4143,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5209,7 +4180,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 100,
+    "visitas": 115,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5246,7 +4217,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 149,
+    "visitas": 192,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5283,7 +4254,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 270,
+    "visitas": 317,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5320,7 +4291,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5357,7 +4328,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 108,
+    "visitas": 123,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5394,7 +4365,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 104,
+    "visitas": 117,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5431,7 +4402,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 120,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5468,7 +4439,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 120,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5505,7 +4476,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 95,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5542,7 +4513,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5579,7 +4550,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 98,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5616,7 +4587,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5653,7 +4624,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5690,7 +4661,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 93,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5727,7 +4698,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5764,7 +4735,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 93,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5801,7 +4772,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5838,7 +4809,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5875,7 +4846,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5912,7 +4883,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 80,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5949,7 +4920,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5986,7 +4957,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 86,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6023,7 +4994,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 90,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6060,7 +5031,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6097,7 +5068,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 119,
+    "visitas": 130,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6134,7 +5105,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 160,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6171,7 +5142,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 316,
+    "visitas": 384,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6208,7 +5179,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 205,
+    "visitas": 244,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6245,7 +5216,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 242,
+    "visitas": 285,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6282,7 +5253,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 102,
+    "visitas": 114,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6319,7 +5290,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6356,7 +5327,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 75,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6393,7 +5364,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6430,7 +5401,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6467,7 +5438,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6504,7 +5475,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6541,7 +5512,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 86,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6578,7 +5549,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 77,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6615,7 +5586,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 77,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6652,7 +5623,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 74,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6689,7 +5660,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 73,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6726,7 +5697,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6763,7 +5734,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 67,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6800,7 +5771,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6837,7 +5808,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6874,7 +5845,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6911,7 +5882,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 64,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6948,7 +5919,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 60,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6985,7 +5956,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7022,7 +5993,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7059,7 +6030,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7096,7 +6067,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7133,7 +6104,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 64,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7170,7 +6141,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7207,7 +6178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7244,7 +6215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7281,7 +6252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 60,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7318,7 +6289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7355,7 +6326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7392,7 +6363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 64,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7429,7 +6400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7466,7 +6437,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7503,7 +6474,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 52,
+    "visitas": 62,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7540,7 +6511,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7577,7 +6548,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 50,
+    "visitas": 58,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7614,7 +6585,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 62,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7651,7 +6622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7688,7 +6659,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 61,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7725,7 +6696,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 62,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7762,7 +6733,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 64,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7799,7 +6770,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 63,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7836,7 +6807,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7873,7 +6844,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7910,7 +6881,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7947,7 +6918,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 83,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7984,7 +6955,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 217,
+    "visitas": 348,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8021,7 +6992,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8058,7 +7029,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8095,7 +7066,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8132,7 +7103,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8169,11 +7140,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 285,
+    "visitas": 335,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -8206,7 +7178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 144,
+    "visitas": 161,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8243,7 +7215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 169,
+    "visitas": 190,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8280,7 +7252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 151,
+    "visitas": 167,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -8317,7 +7289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 69,
+    "visitas": 109,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -8354,7 +7326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 210,
+    "visitas": 295,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -8391,7 +7363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 162,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -8428,7 +7400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 59,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "CL 33 25 36, Centro Girón",
@@ -8465,7 +7437,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 112,
+    "visitas": 128,
     "familia": "Vehículos",
     "subcategoria": "Bus",
     "direccion_exhibicion": "CL 7 3 02",
@@ -8502,7 +7474,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 91,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -8539,7 +7511,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 54,
+    "visitas": 74,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -8576,7 +7548,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 85,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -8613,7 +7585,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 84,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Planta Eléctrica",
     "direccion_exhibicion": "Kilometro 5 Vía Apartado - Carepa",
@@ -8650,7 +7622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8686,7 +7658,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8722,7 +7694,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 55,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8758,7 +7730,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 57,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8794,7 +7766,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 60,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8830,7 +7802,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8866,7 +7838,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 59,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8902,7 +7874,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 48,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -8938,7 +7910,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 41,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 9 #32A-04",
@@ -8975,7 +7947,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 60,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 48 Nro 73 - 10 (Bajos del Estadio Atanasio G",
@@ -9012,7 +7984,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 55,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "Calle 30 #30-13",
@@ -9049,7 +8021,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 43,
     "familia": "Elementos Varios",
     "subcategoria": "Artículos Eléctricos",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -9086,7 +8058,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Sillas",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -9123,7 +8095,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 50,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "CALLE 35 NO. 19-65, PISO 7. ED. BANCO POPULAR. BUC",
@@ -9160,7 +8132,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 46,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
@@ -9197,7 +8169,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 40,
+    "visitas": 43,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CALLE 82 No. 55-55 PISO 4 / BARRANQUILLA",
@@ -9234,7 +8206,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 40,
+    "visitas": 45,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
@@ -9271,7 +8243,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 38,
+    "visitas": 43,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA BARRANQUILLA - CARRERA 44  No. 38-11  Barr",
@@ -9308,7 +8280,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 42,
+    "visitas": 47,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 72  no. 48-  76  local 1 Barranquilla",
@@ -9345,7 +8317,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 47,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
@@ -9382,7 +8354,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 57,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "GOBERNACIÓN DEL ATLÁNTICO CALLE 40 NO 45-46, PISO"
@@ -9418,7 +8390,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 41,
+    "visitas": 46,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "BARRIO PIE DEL CERRO ENTRE CALLE 30 CARTAGENA",
@@ -9455,7 +8427,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 49,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -9492,7 +8464,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 41,
+    "visitas": 45,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CLL 2 No. 4 - 31",
@@ -9529,7 +8501,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 55,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "CLL. 3 No. 2 - 05 (ATRIO DE LA PARROQUIA)",
@@ -9566,7 +8538,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 67,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cr. 13 #27-47 Ed. Centro Internacional",
@@ -9603,7 +8575,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 78,
+    "visitas": 83,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "Calle 7 No.4-116 Tanque de Distribución de Empocab",
@@ -9640,7 +8612,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 53,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cra 7 Nro 1A-52",
@@ -9678,7 +8650,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Cll 59B 18C Sur Planta Colaceites",
-    "visits": 3585
+    "visits": 3592
    },
    "nuevo": false
   },
@@ -9712,7 +8684,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Km 31 La Mina Via San Roque",
-    "visits": 2273
+    "visits": 2279
    },
    "nuevo": false
   },
@@ -9747,7 +8719,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 8994
+    "visits": 9025
    },
    "nuevo": false
   }
