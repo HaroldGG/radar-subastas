@@ -1,1116 +1,6 @@
 {
- "generado": "2026-12-17T06:28:14-05:00",
+ "generado": "2026-12-18T06:29:31-05:00",
  "lotes": [
-  {
-   "fuente": "el_martillo",
-   "id": "914-224599",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0001",
-   "titulo": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2025, Color Gris Drago, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Caldas",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224599&auctionTypeName=Venta%20Virtual",
-   "precio_base": 44770000.0,
-   "deposito_pct": 6.7,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224599.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2025, Color Gris Drago, Serie No Suministrado, Chasis No. 9BGEB69K0SG297393, Motor No.  9BGEB69K0SG297393, Placa PRW676.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 29/08/2027,Revisión Tecnicomecánica 1/09/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósitoprevio de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Mar",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 77,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224600",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0002",
-   "titulo": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Blanco Niebla, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224600&auctionTypeName=Venta%20Virtual",
-   "precio_base": 49560000.0,
-   "deposito_pct": 6.1,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224600.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Blanco Niebla, Serie No Suministrado, Chasis No. 9BGEB69K0TG120332, Motor No.  9BGEB69K0TG120332, Placa PRX635.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 25/09/2027,Revisión Tecnicomecánica 26/09/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web de",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 67,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "CARRERA 48 # 17 -109 AV. LAS VEGAS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224601",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0003",
-   "titulo": "Automóvil, Marca Mazda 3, Tipo Sedan, Año 2022, Color Blanco Nieve Perlado, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224601&auctionTypeName=Venta%20Virtual",
-   "precio_base": 65083000.0,
-   "deposito_pct": 4.6,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224601.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Automóvil, Marca Mazda 3, Tipo Sedan, Año 2022, Color Blanco Nieve Perlado, Serie No Suministrado, Chasis No. 3MZBP2S7ANM105786, Motor No.  3MZBP2S7ANM105786, Placa KQS687.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 1/10/2027,Revisión Tecnicomecánica 3/11/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web delM",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 112,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224602",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0004",
-   "titulo": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Gris Drago, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224602&auctionTypeName=Venta%20Virtual",
-   "precio_base": 46934000.0,
-   "deposito_pct": 6.4,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224602.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Gris Drago, Serie No Suministrado, Chasis No. 9BGEB69K0TG118744, Motor No.  9BGEB69K0TG118744, Placa PWO855.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 30/10/2027,Revisión Tecnicomecánica 4/11/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósitoprevio de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Mar",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 47,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224603",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0005",
-   "titulo": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Gris Drago, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Cali",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224603&auctionTypeName=Venta%20Virtual",
-   "precio_base": 47504400.0,
-   "deposito_pct": 6.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224603.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Gris Drago, Serie No Suministrado, Chasis No. 9BGEB69K0TG118691, Motor No.  9BGEB69K0TG118691, Placa PWP446.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 6/11/2027,Revisión Tecnicomecánica 10/11/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósitoprevio de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Mar",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 39,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224604",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0006",
-   "titulo": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Plata Tiburón, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Medellin",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224604&auctionTypeName=Venta%20Virtual",
-   "precio_base": 51653600.0,
-   "deposito_pct": 5.8,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224604.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Automóvil, Marca Chevrolet Onix, Tipo Sedan, Año 2026, Color Plata Tiburón, Serie No Suministrado, Chasis No. 9BGEB69K0TG118175, Motor No.  9BGEB69K0TG118175, Placa QKN915.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 7/11/2027,Revisión Tecnicomecánica 10/11/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 47,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224605",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0007",
-   "titulo": "Camión, Marca Kia K 2500, Tipo Furgón, Año 2016, Color Blanco, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224605&auctionTypeName=Venta%20Virtual",
-   "precio_base": 37795000.0,
-   "deposito_pct": 7.9,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224605.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camión, Marca Kia K 2500, Tipo Furgón, Año 2016, Color Blanco, Serie No Suministrado, Chasis No. KNCSJY76AG7008333, Motor No.  KNCSJY76AG7008333, Placa JJR981.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 4/04/2027,Revisión Tecnicomecánica 16/06/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo deseriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistira la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo sonir",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 55,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224606",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0008",
-   "titulo": "Camión, Marca Renault Master, Tipo Furgón, Año 2017, Color Blanco Glacial, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224606&auctionTypeName=Venta%20Virtual",
-   "precio_base": 51337600.0,
-   "deposito_pct": 5.8,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224606.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camión, Marca Renault Master, Tipo Furgón, Año 2017, Color Blanco Glacial, Serie No Suministrado, Chasis No. 93YVBU4C1HJ531024, Motor No.  93YVBU4C1HJ531024, Placa EXX320.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 22/07/2027,Revisión Tecnicomecánica 27/02/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 65,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224607",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0009",
-   "titulo": "Camión, Marca Foton FHR, Tipo Furgón, Año 2023, Color Blanco, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224607&auctionTypeName=Venta%20Virtual",
-   "precio_base": 62059000.0,
-   "deposito_pct": 4.8,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224607.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camión, Marca Foton FHR, Tipo Furgón, Año 2023, Color Blanco, Serie No Suministrado, Chasis No. LVBV3ABB3PE001810, Motor No.  LVBV3ABB3PE001810, Placa LPR114.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 29/08/2027,Revisión Tecnicomecánica 21/09/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo deseriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistira la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo sonir",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 29,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224608",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0010",
-   "titulo": "Camión, Marca Hino Dutro, Tipo Furgón, Año 2022, Color Blanco, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224608&auctionTypeName=Venta%20Virtual",
-   "precio_base": 97141000.0,
-   "deposito_pct": 3.1,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224608.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camión, Marca Hino Dutro, Tipo Furgón, Año 2022, Color Blanco, Serie No Suministrado, Chasis No. 9F3MCP3H6N3105861, Motor No.  9F3MCP3H6N3105861, Placa KSO651.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 23/09/2027,Revisión Tecnicomecánica 5/11/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo deseriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistira la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo sonir",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 26,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224609",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0011",
-   "titulo": "Camión, Marca Chevrolet NPR, Tipo Furgón, Año 2022, Color Blanco Niebla, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Caldas",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224609&auctionTypeName=Venta%20Virtual",
-   "precio_base": 160600000.0,
-   "deposito_pct": 1.9,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224609.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Camión, Marca Chevrolet NPR, Tipo Furgón, Año 2022, Color Blanco Niebla, Serie No Suministrado, Chasis No. 9GDNPR759NB011921, Motor No.  9GDNPR759NB011921, Placa KVW173.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 30/11/2027,Revisión Tecnicomecánica 24/01/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósitoprevio de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Ma",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 27,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224610",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0012",
-   "titulo": "Camión, Marca Chevrolet NHR, Tipo Furgón, Año 2020, Color Blanco, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224610&auctionTypeName=Venta%20Virtual",
-   "precio_base": 91701200.0,
-   "deposito_pct": 3.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224610.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camión, Marca Chevrolet NHR, Tipo Furgón, Año 2020, Color Blanco, Serie No Suministrado, Chasis No. 9GDNLR774LB022397, Motor No.  9GDNLR774LB022397, Placa GUR820.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 20/12/2027,Revisión Tecnicomecánica 9/02/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previode seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martilloso",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 32,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224611",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0013",
-   "titulo": "Camioneta, Marca Volkswagen T-CROSS, Tipo Wagon, Año 2023, Color Gris Platino Metalico…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224611&auctionTypeName=Venta%20Virtual",
-   "precio_base": 47808000.0,
-   "deposito_pct": 6.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224611.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Volkswagen T-CROSS, Tipo Wagon, Año 2023, Color Gris Platino Metalico, Serie No Suministrado, Chasis No. 9BWBH6BF1P4009871, Motor No.  9BWBH6BF1P4009871, Placa LJK510.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 27/02/2027,Revisión Tecnicomecánica 2/03/2028  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato decompraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos(2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la pági",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 50,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224612",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0014",
-   "titulo": "Camioneta, Marca Renault Duster, Tipo Wagon, Año 2023, Color Blanco Glacial, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224612&auctionTypeName=Venta%20Virtual",
-   "precio_base": 41143000.0,
-   "deposito_pct": 7.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224612.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camioneta, Marca Renault Duster, Tipo Wagon, Año 2023, Color Blanco Glacial, Serie No Suministrado, Chasis No. 9FBHJD200PM493205, Motor No.  9FBHJD200PM493205, Placa LUL879.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 28/05/2027,Revisión Tecnicomecánica 17/11/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) díashábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web de",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 68,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224613",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0015",
-   "titulo": "Camioneta, Marca Chevrolet Tracker, Tipo Wagon, Año 2025, Color Blanco Niebla, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224613&auctionTypeName=Venta%20Virtual",
-   "precio_base": 56893000.0,
-   "deposito_pct": 5.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224613.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Chevrolet Tracker, Tipo Wagon, Año 2025, Color Blanco Niebla, Serie No Suministrado, Chasis No. 9BGEA76C0SB249537, Motor No.  9BGEA76C0SB249537, Placa POV071.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 24/06/2027,Revisión Tecnicomecánica 25/06/2030  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparacionesrequeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página webd",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 32,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224614",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0016",
-   "titulo": "Camioneta, Marca Mercedes Benz NO SUMINISTRADO, Tipo Wagon, Año 2022, Color Gris Selenita…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224614&auctionTypeName=Venta%20Virtual",
-   "precio_base": 205624800.0,
-   "deposito_pct": 1.5,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224614.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camioneta, Marca Mercedes Benz NO SUMINISTRADO, Tipo Wagon, Año 2022, Color Gris Selenita Metalizado, Serie No Suministrado, Chasis No. W1N1679591A431972, Motor No.  W1N1679591A431972, Placa KOV241.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 26/07/2027,Revisión Tecnicomecánica 17/07/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrarel contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas reali",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 36,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224615",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0017",
-   "titulo": "Camioneta, Marca Kia SELTOS, Tipo Wagon, Año 2025, Color Gris, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Cali",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224615&auctionTypeName=Venta%20Virtual",
-   "precio_base": 88294000.0,
-   "deposito_pct": 3.4,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224615.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Camioneta, Marca Kia SELTOS, Tipo Wagon, Año 2025, Color Gris, Serie No Suministrado, Chasis No. KNAER81AES7624690, Motor No.  KNAER81AES7624690, Placa NPX554.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 15/08/2027,Revisión Tecnicomecánica 20/08/2029  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo deseriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistira la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo son ",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 33,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224616",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0018",
-   "titulo": "Camioneta, Marca Nissan QASHQAI, Tipo Wagon, Año 2020, Color Gris, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224616&auctionTypeName=Venta%20Virtual",
-   "precio_base": 63526000.0,
-   "deposito_pct": 4.7,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224616.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Nissan QASHQAI, Tipo Wagon, Año 2020, Color Gris, Serie No Suministrado, Chasis No. SJNFBAJ11Z2633597, Motor No.  SJNFBAJ11Z2633597, Placa GVZ165.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 15/09/2027,Revisión Tecnicomecánica 15/10/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas ygestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 23,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224617",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0019",
-   "titulo": "Camioneta, Marca Kia Sonet, Tipo Wagon, Año 2025, Color Gris, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224617&auctionTypeName=Venta%20Virtual",
-   "precio_base": 60688000.0,
-   "deposito_pct": 4.9,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224617.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Kia Sonet, Tipo Wagon, Año 2025, Color Gris, Serie No Suministrado, Chasis No. LJD3BA1DES0025158, Motor No.  LJD3BA1DES0025158, Placa NPZ055.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 3/10/2027,Revisión Tecnicomecánica 4/10/2029  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir ala exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo son ir",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 34,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224618",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0020",
-   "titulo": "Camioneta, Marca Honda HR-V, Tipo Wagon, Año 2021, Color Rojo, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224618&auctionTypeName=Venta%20Virtual",
-   "precio_base": 50352000.0,
-   "deposito_pct": 6.0,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224618.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Honda HR-V, Tipo Wagon, Año 2021, Color Rojo, Serie No Suministrado, Chasis No. No Suministrado, Motor No.  No Suministrado, Placa GWM536.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 5/11/2027,Revisión Tecnicomecánica 30/07/2027.  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.  ***ESTE LOTE CORRESPONDE A UN VEHICULO BRP DE RENTING COLOMBIA S.A.S. PARA TRASPASO***   ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.   RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.   Para asistira la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.  En caso de que la oferta haya sido aprobada, RENTING COLOMBIA S.A.S. generará, entre 7 a 10 días hábiles a partir de la confirmación de la adjudicación, la cuenta de cobro para que el ADJUDICATARIO proceda a cancelar dentro de los dos (2) hábiles siguientes al envío de la cuenta de cobro a la entidad que RENTING COLOMBIA S.A.S. haya definido. La confirmación del recibo del dinero por parte de RENTING puede demorar de 2 a 3 días hábiles.  El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse lao",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 45,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224619",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0021",
-   "titulo": "Campero, Marca Subaru Forester, Tipo Wagon, Año 2021, Color Gris Magnetite Metallic…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224619&auctionTypeName=Venta%20Virtual",
-   "precio_base": 110469200.0,
-   "deposito_pct": 2.7,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224619.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Campero, Marca Subaru Forester, Tipo Wagon, Año 2021, Color Gris Magnetite Metallic, Serie No Suministrado, Chasis No. JF1SKELL5MG132056, Motor No.  JF1SKELL5MG132056, Placa KOV736.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 14/07/2027,Revisión Tecnicomecánica 17/11/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitucióndel depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la págin",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 38,
-    "familia": "Vehículos",
-    "subcategoria": "Campero",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224620",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0022",
-   "titulo": "Campero, Marca Toyota Fortuner Diesel, Tipo Wagon, Año 2021, Color Blanco Perlado, Serie…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224620&auctionTypeName=Venta%20Virtual",
-   "precio_base": 201010000.0,
-   "deposito_pct": 1.5,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224620.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Campero, Marca Toyota Fortuner Diesel, Tipo Wagon, Año 2021, Color Blanco Perlado, Serie No Suministrado, Chasis No. 8AJBA3FS5M0297948, Motor No.  8AJBA3FS5M0297948, Placa JUV537.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 6/08/2027,Revisión Tecnicomecánica 31/08/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución deldepósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2)días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la páginaweb",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 57,
-    "familia": "Vehículos",
-    "subcategoria": "Campero",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224621",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0023",
-   "titulo": "Camión, Marca Foton AUMAN, Tipo Furgón, Año 2023, Color Blanco, Serie No Suministrado…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224621&auctionTypeName=Venta%20Virtual",
-   "precio_base": 400000000.0,
-   "deposito_pct": 0.8,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224621.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camión, Marca Foton AUMAN, Tipo Furgón, Año 2023, Color Blanco, Serie No Suministrado, Chasis No. LVBV7PEC6PT501449, Motor No.  LVBV7PEC6PT501449, Placa LQL112.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 19/01/2027,Revisión Tecnicomecánica 29/07/2027.  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.  ***ESTE LOTE CORRESPONDE A UN VEHICULO BRP DE RENTING COLOMBIA S.A.S. PARA TRASPASO***   ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.   RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.   Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.  En caso de que la oferta haya sido aprobada, RENTING COLOMBIA S.A.S. generará, entre 7 a 10 días hábiles a partir dela confirmación de la adjudicación, la cuenta de cobro para que el ADJUDICATARIO proceda a cancelar dentro de los dos (2) hábiles siguientes al envío de la cuenta de cobro a la entidad que RENTING COLOMBIA S.A.S. haya definido. La confirmación del recibo del dinero por parte de RENTING puede demorar de 2 a 3 días hábiles.  El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptar",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 39,
-    "familia": "Vehículos",
-    "subcategoria": "Camión",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224622",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0024",
-   "titulo": "Camioneta, Marca Volkswagen Amarok, Tipo Doble Cabina, Año 2023, Color Blanco Candy…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224622&auctionTypeName=Venta%20Virtual",
-   "precio_base": 82966000.0,
-   "deposito_pct": 3.6,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224622.jpg",
-   "departamento": "Bogota D.C.",
-   "descripcion": "Camioneta, Marca Volkswagen Amarok, Tipo Doble Cabina, Año 2023, Color Blanco Candy, Serie No Suministrado, Chasis No. WV1ZZZ2HZPA004067, Motor No.  WV1ZZZ2HZPA004067, Placa LUX464.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 3/01/2027,Revisión Tecnicomecánica 4/01/2028  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2)días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la páginaw",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 31,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224623",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0025",
-   "titulo": "Camioneta, Marca Renault OROCH, Tipo Doble Cabina, Año 2024, Color Blanco Glacial, Serie…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224623&auctionTypeName=Venta%20Virtual",
-   "precio_base": 56803000.0,
-   "deposito_pct": 5.3,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224623.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Camioneta, Marca Renault OROCH, Tipo Doble Cabina, Año 2024, Color Blanco Glacial, Serie No Suministrado, Chasis No. 93Y9SR333RJ638852, Motor No.  93Y9SR333RJ638852, Placa KQO741.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 13/02/2027,Revisión Tecnicomecánica 28/02/2029  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2)días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la páginaw",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 38,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224624",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0026",
-   "titulo": "Camioneta, Marca Ford Ranger, Tipo Doble Cabina, Año 2023, Color Blanco Artico, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Caldas",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224624&auctionTypeName=Venta%20Virtual",
-   "precio_base": 100772400.0,
-   "deposito_pct": 3.0,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224624.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Camioneta, Marca Ford Ranger, Tipo Doble Cabina, Año 2023, Color Blanco Artico, Serie No Suministrado, Chasis No. 8AFAR23LXPJ311041, Motor No.  8AFAR23LXPJ311041, Placa LXS337.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 10/03/2027,Revisión Tecnicomecánica 21/09/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparacionesrequeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 34,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224625",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0027",
-   "titulo": "Camioneta, Marca Mitsubishi L-200, Tipo Doble Cabina, Año 2023, Color Blanco Solido…",
-   "categoria": "carro",
-   "ciudad": "Cali",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224625&auctionTypeName=Venta%20Virtual",
-   "precio_base": 102937000.0,
-   "deposito_pct": 2.9,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224625.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Camioneta, Marca Mitsubishi L-200, Tipo Doble Cabina, Año 2023, Color Blanco Solido, Serie No Suministrado, Chasis No. MMBJJKL10PH001814, Motor No.  MMBJJKL10PH001814, Placa KZT280.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 27/05/2027,Revisión Tecnicomecánica 31/05/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitucióndel depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la págin",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 39,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224626",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0028",
-   "titulo": "Camioneta, Marca Changan MINITRUCK, Tipo Estacas, Año 2020, Color Blanco, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Cali",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224626&auctionTypeName=Venta%20Virtual",
-   "precio_base": 24716000.0,
-   "deposito_pct": 12.1,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224626.jpg",
-   "departamento": "Valle Del Cauca",
-   "descripcion": "Camioneta, Marca Changan MINITRUCK, Tipo Estacas, Año 2020, Color Blanco, Serie No Suministrado, Chasis No. LSCABN2R6LG801380, Motor No.  LSCABN2R6LG801380, Placa JPO292.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 28/05/2027,Revisión Tecnicomecánica 3/08/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósitoprevio de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Ma",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 43,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224627",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0029",
-   "titulo": "Camioneta, Marca Ford Ranger, Tipo Doble Cabina, Año 2023, Color Blanco Artico, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Caldas",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224627&auctionTypeName=Venta%20Virtual",
-   "precio_base": 106487200.0,
-   "deposito_pct": 2.8,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224627.jpg",
-   "departamento": "Antioquia",
-   "descripcion": "Camioneta, Marca Ford Ranger, Tipo Doble Cabina, Año 2023, Color Blanco Artico, Serie No Suministrado, Chasis No. 8AFAR23YXPJ339143, Motor No.  8AFAR23YXPJ339143, Placa LVX727.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 12/07/2027,Revisión Tecnicomecánica 12/07/2028  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparacionesrequeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 46,
-    "familia": "Vehículos",
-    "subcategoria": "Camioneta",
-    "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
-   "id": "914-224628",
-   "entidad": "RENTING COLOMBIA SAS",
-   "numero_lote": "0030",
-   "titulo": "Tractocamión, Marca Kenworth T880, Tipo Tractocamión, Año 2022, Color Blanco, Serie No…",
-   "categoria": "carro",
-   "ciudad": "Barranquilla",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224628&auctionTypeName=Venta%20Virtual",
-   "precio_base": 462055000.0,
-   "deposito_pct": 0.6,
-   "deposito_valor": 3000000.0,
-   "fecha_apertura": "2026-12-04T16:00:00-05:00",
-   "fecha_cierre": "2026-12-17T14:30:00-05:00",
-   "foto": "data/fotos/el_martillo/914-224628.jpg",
-   "departamento": "Atlantico",
-   "descripcion": "Tractocamión, Marca Kenworth T880, Tipo Tractocamión, Año 2022, Color Blanco, Serie No Suministrado, Chasis No. 203704, Motor No.  203704, Placa KRZ937.Impuestos de tránsito a paz y salvo hasta No Suministrado,Fecha Vencimiento SOAT 6/09/2027,Revisión Tecnicomecánica 28/10/2027  La condición de asegurabilidad corresponde al resultado del peritaje aportado y puede variar según las políticas de cada aseguradora. Cuando proceda, el comprador deberá realizar las reparaciones requeridas y gestionar una nueva inspección, sin que el vendedor garantice la expedición de la póliza.   ***ESTE LOTE CORRESPONDE A UN VEHICULO DE RENTING COLOMBIA S.A.S. PARA TRASPASO***    ESTA ES UNA SUBASTA CON PRE-ADJUDICACIÓN. Al cierre de las ofertas, el interesado deberá remitir a) RUT, b) Cédula de ciudadanía o Certificado de existencia y Representación legal no mayor a 30 días de expedición. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mayor oferta se remitirá a la RENTING COLOMBIA S.A.S. para su estudio y posterior notificación al Martillo de la decisión adoptada.    RENTING COLOMBIA S.A.S. contará con un plazo no mayor a dos (2) días hábiles siguientes a la subasta para dar la respuesta correspondiente. La venta está sujeta a las validaciones que aplica RENTING COLOMBIA S.A.S., para determinar inhabilidades e incompatibilidades para celebrar el contrato de compraventa.Para asistir a la exhibición del vehículo, los interesados deberán estar registrados en la página del Martillo y enviar el formato de inscripción diligenciado (a más tardar 2 días hábiles antes del cierre la subasta), ingresando al Link Inscríbete aquí ubicado en la sección Horario de exhibición con el fin de agendar la visita de acuerdo con la disponibilidad de RENTING COLOMBIA S.A.S.   En caso de que la oferta haya sido aprobada, el ADJUDICATARIO dispondrá de un plazo máximo de dos (2) días hábiles siguientes a la notificación de la adjudicación para efectuar el pago, según la factura remitida y realizar el envío de la documentación solicitada en la notificación.   El presentar la oferta no implica aceptación de esta y EL MARTILLO del BANCO POPULAR ni RENTING COLOMBIA S.A.S. reconocerán valor económico alguno por perjuicios al no aceptarse la oferta, además se reserva el derecho de justificar la decisión adoptada por RENTING COLOMBIA S.A.S. Las ofertas realizadas en la página web del Martillo son irrevo",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": null,
-   "recargos": {
-    "comision_pct": null,
-    "iva_comision_pct": null,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": false
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-05T06:44:31-05:00",
-   "extra": {
-    "visitas": 53,
-    "familia": "Vehículos",
-    "subcategoria": "Tractocamión",
-    "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
-    "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
-   },
-   "nuevo": false
-  },
   {
    "fuente": "el_martillo",
    "id": "914-224433",
@@ -1140,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 523,
+    "visitas": 580,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cll 2 Este No. 2E-104 Barrio El Tejar",
@@ -1177,7 +67,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 165,
+    "visitas": 182,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1214,7 +104,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 169,
+    "visitas": 187,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1251,7 +141,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 226,
+    "visitas": 398,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1288,7 +178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 354,
+    "visitas": 477,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1325,7 +215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 168,
+    "visitas": 193,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1362,7 +252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 147,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1399,7 +289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 149,
+    "visitas": 170,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1436,7 +326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 132,
+    "visitas": 155,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1473,7 +363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 133,
+    "visitas": 155,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1510,7 +400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 146,
+    "visitas": 168,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1548,7 +438,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 140,
+    "visitas": 162,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1586,7 +476,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 149,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1623,11 +513,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 148,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1660,12 +551,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 150,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
     "horario_exhibicion": "Únicamente por fotografías",
-    "numero_ofertas": 1
+    "numero_ofertas": 2
    },
    "nuevo": false
   },
@@ -1698,11 +589,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 137,
+    "visitas": 152,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1735,11 +627,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 145,
+    "visitas": 162,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1772,7 +665,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 133,
+    "visitas": 150,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1809,11 +702,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 136,
+    "visitas": 152,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1846,11 +740,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 131,
+    "visitas": 148,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1883,7 +778,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 133,
+    "visitas": 153,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1921,7 +816,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 138,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1958,7 +853,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 117,
+    "visitas": 127,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -1995,7 +890,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 115,
+    "visitas": 126,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2032,7 +927,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 124,
+    "visitas": 138,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2070,7 +965,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 115,
+    "visitas": 128,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2107,11 +1002,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 132,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2144,7 +1040,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 128,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2181,7 +1077,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 111,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2218,7 +1114,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 121,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2255,7 +1151,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 126,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2293,7 +1189,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 101,
+    "visitas": 117,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2330,7 +1226,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 111,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2367,7 +1263,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 121,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2404,7 +1300,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 100,
+    "visitas": 114,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2441,7 +1337,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2478,7 +1374,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 107,
+    "visitas": 119,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2515,7 +1411,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 102,
+    "visitas": 114,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2552,11 +1448,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 112,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2589,7 +1486,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 96,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2626,11 +1523,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 97,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2663,7 +1561,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 98,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2700,11 +1598,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 101,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2737,7 +1636,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2774,7 +1673,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2811,7 +1710,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 95,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2848,7 +1747,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2885,11 +1784,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -2922,7 +1822,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 94,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2959,7 +1859,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -2996,7 +1896,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3033,7 +1933,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3070,7 +1970,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 80,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3107,7 +2007,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 88,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3144,11 +2044,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 87,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -3181,7 +2082,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3218,7 +2119,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 76,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3255,7 +2156,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 71,
+    "visitas": 81,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3292,7 +2193,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 78,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3329,7 +2230,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 72,
+    "visitas": 80,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3366,11 +2267,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 90,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 2
    },
    "nuevo": false
   },
@@ -3403,7 +2305,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3440,7 +2342,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3477,7 +2379,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3514,7 +2416,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3551,7 +2453,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 95,
+    "visitas": 104,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3588,7 +2490,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3625,7 +2527,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 97,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3662,7 +2564,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 92,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3699,7 +2601,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 90,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3736,7 +2638,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 257,
+    "visitas": 367,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3773,7 +2675,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 105,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3810,7 +2712,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 355,
+    "visitas": 463,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -3847,7 +2749,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 136,
+    "visitas": 148,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 13 No. 25A - 60 Arroyohondo",
@@ -3884,7 +2786,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 114,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3921,7 +2823,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 106,
+    "visitas": 117,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3958,7 +2860,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 117,
+    "visitas": 128,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -3995,7 +2897,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 748,
+    "visitas": 866,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4032,7 +2934,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 149,
+    "visitas": 169,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4069,7 +2971,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 132,
+    "visitas": 152,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4106,7 +3008,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 253,
+    "visitas": 329,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4143,7 +3045,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 145,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4180,7 +3082,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 115,
+    "visitas": 129,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4217,7 +3119,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 192,
+    "visitas": 255,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4254,7 +3156,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 317,
+    "visitas": 390,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4291,7 +3193,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 142,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4328,7 +3230,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 123,
+    "visitas": 142,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4365,7 +3267,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 117,
+    "visitas": 133,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4402,7 +3304,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 120,
+    "visitas": 136,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4439,7 +3341,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 120,
+    "visitas": 134,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4476,7 +3378,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 123,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4513,7 +3415,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 125,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4550,7 +3452,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 98,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4587,7 +3489,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 97,
+    "visitas": 109,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4624,7 +3526,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 104,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4661,7 +3563,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 104,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4698,7 +3600,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 101,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4735,7 +3637,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4772,7 +3674,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 102,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4809,7 +3711,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 100,
+    "visitas": 111,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4846,7 +3748,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 110,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4883,7 +3785,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4920,7 +3822,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4957,7 +3859,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 96,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -4994,7 +3896,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 90,
+    "visitas": 100,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5031,7 +3933,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 96,
+    "visitas": 107,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5068,7 +3970,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 130,
+    "visitas": 142,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5105,7 +4007,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 160,
+    "visitas": 208,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5142,7 +4044,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 384,
+    "visitas": 477,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5179,7 +4081,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 244,
+    "visitas": 298,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5216,7 +4118,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 285,
+    "visitas": 346,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5253,7 +4155,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 114,
+    "visitas": 124,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5290,7 +4192,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 98,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5327,7 +4229,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 91,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5364,7 +4266,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5401,7 +4303,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 82,
+    "visitas": 89,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5438,7 +4340,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 95,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5475,7 +4377,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 79,
+    "visitas": 85,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5512,7 +4414,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 94,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5549,7 +4451,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 77,
+    "visitas": 84,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5586,7 +4488,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 77,
+    "visitas": 82,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5623,7 +4525,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5660,7 +4562,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 78,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5697,7 +4599,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 72,
+    "visitas": 77,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5734,7 +4636,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5771,7 +4673,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 70,
+    "visitas": 77,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5808,7 +4710,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5845,11 +4747,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
-    "horario_exhibicion": "Únicamente por fotografías"
+    "horario_exhibicion": "Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -5882,7 +4785,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5919,7 +4822,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 65,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5956,7 +4859,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -5993,7 +4896,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6030,7 +4933,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6067,7 +4970,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 68,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6104,7 +5007,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6141,7 +5044,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6178,7 +5081,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 67,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6215,7 +5118,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 74,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6252,7 +5155,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6289,7 +5192,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6326,7 +5229,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6363,7 +5266,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6400,7 +5303,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 68,
+    "visitas": 76,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6437,7 +5340,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 65,
+    "visitas": 72,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6474,7 +5377,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6511,7 +5414,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 68,
+    "visitas": 76,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6548,7 +5451,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 66,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6585,7 +5488,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6622,7 +5525,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6659,7 +5562,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 61,
+    "visitas": 69,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6696,7 +5599,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 62,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6733,7 +5636,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 64,
+    "visitas": 71,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6770,7 +5673,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 63,
+    "visitas": 70,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6807,7 +5710,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 68,
+    "visitas": 76,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6844,7 +5747,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 72,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6881,7 +5784,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 72,
+    "visitas": 79,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6918,7 +5821,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 90,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6955,7 +5858,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 348,
+    "visitas": 498,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -6992,7 +5895,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 123,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7029,7 +5932,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 100,
+    "visitas": 113,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7066,7 +5969,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 99,
+    "visitas": 111,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7103,7 +6006,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 123,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7140,7 +6043,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 335,
+    "visitas": 398,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7178,7 +6081,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 161,
+    "visitas": 176,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7215,7 +6118,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 190,
+    "visitas": 208,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7252,7 +6155,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
-    "visitas": 167,
+    "visitas": 185,
     "familia": "Elementos Varios",
     "subcategoria": "Joyas",
     "direccion_exhibicion": "Únicamente por fotografías",
@@ -7289,7 +6192,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 109,
+    "visitas": 138,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -7326,7 +6229,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 295,
+    "visitas": 357,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -7363,7 +6266,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 162,
+    "visitas": 195,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -7400,7 +6303,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 71,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "CL 33 25 36, Centro Girón",
@@ -7437,7 +6340,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 128,
+    "visitas": 153,
     "familia": "Vehículos",
     "subcategoria": "Bus",
     "direccion_exhibicion": "CL 7 3 02",
@@ -7474,7 +6377,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 108,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -7511,7 +6414,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 74,
+    "visitas": 82,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -7548,7 +6451,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 100,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -7585,7 +6488,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 97,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Planta Eléctrica",
     "direccion_exhibicion": "Kilometro 5 Vía Apartado - Carepa",
@@ -7622,7 +6525,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 82,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7658,7 +6561,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 73,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7694,7 +6597,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 72,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7730,7 +6633,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 76,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7766,7 +6669,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 77,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7802,7 +6705,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 74,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7838,7 +6741,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 59,
+    "visitas": 75,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7874,7 +6777,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 58,
+    "visitas": 75,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -7910,7 +6813,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 62,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 9 #32A-04",
@@ -7947,7 +6850,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 60,
+    "visitas": 73,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 48 Nro 73 - 10 (Bajos del Estadio Atanasio G",
@@ -7984,7 +6887,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 70,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "Calle 30 #30-13",
@@ -8021,7 +6924,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 56,
     "familia": "Elementos Varios",
     "subcategoria": "Artículos Eléctricos",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -8058,7 +6961,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 61,
     "familia": "Muebles",
     "subcategoria": "Sillas",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -8095,7 +6998,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 50,
+    "visitas": 63,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "CALLE 35 NO. 19-65, PISO 7. ED. BANCO POPULAR. BUC",
@@ -8132,7 +7035,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
@@ -8169,7 +7072,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 57,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CALLE 82 No. 55-55 PISO 4 / BARRANQUILLA",
@@ -8206,7 +7109,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
@@ -8243,7 +7146,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 43,
+    "visitas": 54,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA BARRANQUILLA - CARRERA 44  No. 38-11  Barr",
@@ -8280,7 +7183,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 60,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 72  no. 48-  76  local 1 Barranquilla",
@@ -8317,7 +7220,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 47,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
@@ -8354,7 +7257,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 57,
+    "visitas": 69,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "GOBERNACIÓN DEL ATLÁNTICO CALLE 40 NO 45-46, PISO"
@@ -8390,7 +7293,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 46,
+    "visitas": 56,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "BARRIO PIE DEL CERRO ENTRE CALLE 30 CARTAGENA",
@@ -8427,7 +7330,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 49,
+    "visitas": 58,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -8464,7 +7367,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 45,
+    "visitas": 54,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CLL 2 No. 4 - 31",
@@ -8501,7 +7404,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 55,
+    "visitas": 65,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "CLL. 3 No. 2 - 05 (ATRIO DE LA PARROQUIA)",
@@ -8538,7 +7441,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 79,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cr. 13 #27-47 Ed. Centro Internacional",
@@ -8575,7 +7478,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 83,
+    "visitas": 92,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "Calle 7 No.4-116 Tanque de Distribución de Empocab",
@@ -8612,13 +7515,124 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 65,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cra 7 Nro 1A-52",
     "horario_exhibicion": "Cita Previa: Yolima Mendez Cel. 3508026536"
    },
    "nuevo": false
+  },
+  {
+   "fuente": "el_martillo",
+   "id": "914-224681",
+   "entidad": "Municipio de Venecia",
+   "numero_lote": "0001",
+   "titulo": "Maq Inds Construccion: Lote compuesto por: Recicladora de asfalto de ruedas neumáticas autopropulsada Marca…",
+   "categoria": "maquinaria",
+   "ciudad": "Venecia",
+   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224681&auctionTypeName=Venta%20Virtual",
+   "precio_base": 30000000.0,
+   "deposito_pct": 20.0,
+   "deposito_valor": 6000000.0,
+   "fecha_apertura": "2026-12-28T12:00:00-05:00",
+   "fecha_cierre": "2026-12-29T10:30:00-05:00",
+   "foto": "data/fotos/el_martillo/914-224681.jpg",
+   "departamento": "Antioquia",
+   "descripcion": "Lote compuesto por: Recicladora de asfalto de ruedas neumáticas autopropulsada Marca Caterpillar RR250, año 1993 Color Amarillo, No serie 6ED00323  Los municipios de Venecia y Pasca, Cundinamarca, en calidad de copropietarios, ofrecen conjuntamente mediante una única subasta virtual el 100 % de los derechos de propiedad de la recicladora de asfalto Caterpillar RR 250, correspondiendo a cada municipio una participación del 50 %. según informe de preliquidación de fecha 25 de noviembre de 2020 emitido por Carlos Alberto Marroquín Escobar Liquidador de la ASOCIACION DE MUNICIPIOS DEL SUMAPAZ ASOSUMAPAZ y cuya venta fue autorizada por el concejo municipal de Pasca según acuerdo No. 22 de 2025 del 17 de diciembre de 2025 y acuerdos del consejo municipal de Venecia No. 23 de 2025 del 1 de diciembre de 2025 y numero 13 del 3 de noviembre de 2026  La maquinaria se comercializará como un solo lote y será adjudicada a un único comprador, sin posibilidad de adquirir participaciones individuales.SITIO DE EXHIBICION: Calle 6 No. 3-26 /30/34 /38  Municipio de Venecia  Cundinamarca  ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para preadjudicación, previa constitución del depósito de seriedad correspondiente. La mayor oferta será remitida a las dos (2) Entidades Vendedoras para su estudio y aprobación. La adjudicación estará condicionada a la aceptación expresa de ambas Entidades Vendedoras; en caso de que alguna no apruebe la oferta, no habrá lugar a adjudicación.  Las Entidades Vendedoras dispondrán de un plazo máximo de tres (3) días hábiles siguientes a la subasta para comunicar su decisión. El Martillo notificará el resultado al ofertante por correo electrónico al cuarto día hábil siguiente a la subasta.  De aprobarse la oferta por ambas Entidades, el adjudicatario contará con cuatro (4) días hábiles, a partir del día siguiente a la notificación, para pagar el saldo restante.  La maquinaria se ofrece en el estado físico, mecánico, técnico y de conservación en que se encuentra, conocido y aceptado por el comprador, previa oportunidad de inspección.  PLAZO DE RETIRO. El plazo de retiro del lote será de 10 días hábiles siguientes a la fecha de entrega del acta de adjudicación al comprador.  Para el retiro de la maquinaria, el adjudicatario deberá presentar un pronunciamiento oficial del Ministerio de Transporte que determine si el equipo requiere registro en el RNMA.  En caso afirmativo, el adjudicatario deberá gestionar",
+   "tipo_venta": "Subasta virtual",
+   "comision_pct": 2.5,
+   "recargos": {
+    "comision_pct": 2.5,
+    "iva_comision_pct": 19.0,
+    "iva_venta_pct": null,
+    "impuesto_remate_pct": null,
+    "segun_descripcion": true
+   },
+   "estado": "abierto",
+   "visto_primera_vez": "2026-12-18T06:29:31-05:00",
+   "extra": {
+    "visitas": 26,
+    "familia": "Maquinaria Industrial",
+    "subcategoria": "Maq Inds Construccion",
+    "direccion_exhibicion": "Calle 6 No. 3-26 /30/34/38",
+    "horario_exhibicion": "Cita previa: Cel. 3144927250 Daniela Munar"
+   },
+   "nuevo": true
+  },
+  {
+   "fuente": "el_martillo",
+   "id": "914-224682",
+   "entidad": "Municipio de Pasca",
+   "numero_lote": "0002",
+   "titulo": "Lote de Terreno: Predio rural denominado EL PINO, ubicado en la Vereda Lázaro Fonte del Municipio de…",
+   "categoria": "lote_terreno",
+   "ciudad": "Pasca",
+   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224682&auctionTypeName=Venta%20Virtual",
+   "precio_base": 80000000.0,
+   "deposito_pct": 20.0,
+   "deposito_valor": 16000000.0,
+   "fecha_apertura": "2026-12-28T12:00:00-05:00",
+   "fecha_cierre": "2026-12-29T10:30:00-05:00",
+   "foto": "data/fotos/el_martillo/914-224682.jpg",
+   "departamento": "Cundinamarca",
+   "descripcion": "Predio rural denominado EL PINO, ubicado en la Vereda Lázaro Fonte del Municipio de Pasca, Departamento de Cundinamarca. El inmueble cuenta con un área de terreno de 3,3 hectáreas, equivalentes aproximadamente a 33.000 m², y un área construida correspondiente a vivienda de 24,50 m² y enramada de 12,25 m². Se identifica con la Matrícula Inmobiliaria No. 157-21661.   El predio se encuentra ubicado al oriente de la zona urbana principal del Municipio de Pasca, en un sector de vocación predominantemente agropecuaria, con acceso a través de vía veredal carreteable en regular estado de conservación. El sector cuenta con algunos servicios públicos veredales y dentro del inmueble se evidencian construcciones correspondientes a vivienda rural y enramada.   CONDICIONES DE PAGO: Depósito del veinte por ciento (20%) de seriedad de la oferta para participar en la subasta. PLAZO PARA LA CANCELACIÓN DEL SALDO: El saldo pendiente de pago deberá cancelarse dentro de los cuarenta y cinco (45) días calendario siguientes a la fecha de la adjudicación. ESCRITURACIÓN: La escritura pública de compraventa será suscrita una vez el adjudicatario haya cancelado la totalidad del valor de venta y cumpla los requisitos exigidos para la transferencia del dominio. ENTREGA DEL INMUEBLE: La entrega del inmueble se efectuará una vez se encuentre debidamente suscrita la escritura pública de compraventa y se aporte el Certificado de Tradición y Libertad donde se evidencie el registro del derecho de dominio a nombre del adjudicatario.   ESTA ES UNA SUBASTA CON PRECIO BASE EN RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado. La mejor oferta se remitirá a La Entidad para su estudio y posterior notificación a EL MARTILLO de la decisión adoptada. La Entidad contará con un plazo no mayor a tres (3) días hábiles siguientes a la subasta para dar la respuesta correspondiente. De la decisión adoptada por La Entidad, EL MARTILLO notificará al ofertante por correo electrónico, al cuarto día hábil de la subasta.     La Entidad Vendedora podrá abstenerse de adjudicar el inmueble, sin dar explicaciones a los participantes del motivo de su decisión y sin que los interesados u oferentes puedan reclamar ningún tipo de indemnización o perjuicios. Las ofertas de los oferentes no podrán estar sometidas a ningún tipo de condición o requisito por cumplir..   El oferente debe demostrar que tiene plenas atr",
+   "tipo_venta": "Subasta virtual",
+   "comision_pct": null,
+   "recargos": {
+    "comision_pct": null,
+    "iva_comision_pct": null,
+    "iva_venta_pct": null,
+    "impuesto_remate_pct": null,
+    "segun_descripcion": false
+   },
+   "estado": "abierto",
+   "visto_primera_vez": "2026-12-18T06:29:31-05:00",
+   "extra": {
+    "visitas": 54,
+    "familia": "*Inmuebles",
+    "subcategoria": "Lote de Terreno",
+    "direccion_exhibicion": "Carrera 1 No. 2 - 06",
+    "horario_exhibicion": "Cita Previa: 318-6940969"
+   },
+   "nuevo": true
+  },
+  {
+   "fuente": "el_martillo",
+   "id": "914-224683",
+   "entidad": "Gobernación del Tolima",
+   "numero_lote": "0001",
+   "titulo": "Hotel: Inmueble urbano denominado HOTEL AMBALÁ, de propiedad del Departamento del Tolima…",
+   "categoria": "inmueble",
+   "ciudad": "Ibague",
+   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224683&auctionTypeName=Venta%20Virtual",
+   "precio_base": 25000000000.0,
+   "deposito_pct": 20.0,
+   "deposito_valor": 5000000000.0,
+   "fecha_apertura": "2026-12-24T08:00:00-05:00",
+   "fecha_cierre": "2026-12-29T14:30:00-05:00",
+   "foto": "data/fotos/el_martillo/914-224683.jpg",
+   "departamento": "Tolima",
+   "descripcion": "Inmueble urbano denominado HOTEL AMBALÁ, de propiedad del Departamento del Tolima, ubicado en la Carrera 2A y 3A No. 2-58/60/56 en el centro de Ibagué, identificado con la Matrícula Inmobiliaria No. 350-22004 y ficha catastral No. 73-001-01-02-0031-0084-000.  El inmueble cuenta con un área de terreno de 1.394,00 m² y un área construida total de 12.237,40 m². Corresponde a una edificación hotelera con subsótano, sótano, zonas de acceso y recepción, salones de eventos, oficinas administrativas, restaurantes, cocinas, habitaciones con baños privados y balcones, áreas de servicio, parqueaderos con capacidad aproximada para veinte (20) vehículos y espacios recreativos y complementarios, entre ellos piscina, gimnasio, sauna y terraza.  CONDICIONES DE PAGO: Depósito previo de seriedad de la oferta equivalente al veinte por ciento (20%) del precio base para participar en la subasta. Dentro de los diez (10) días hábiles siguientes a la subasta, el adjudicatario deberá cancelar un diez por ciento (10%) adicional, liquidado sobre el valor de la adjudicación,  para completar el treinta por ciento (30%) y suscribir la promesa de compraventa, la cual estará a cargo del Departamento del Tolima. El saldo restante deberá cancelarse dentro de los cuarenta y cinco (45) días calendario contados a partir de la firma de la promesa de compraventa, en tres (3) pagos iguales y en los periodos que defina el Departamento del Tolima, en la promesa de compraventa.  ESCRITURACIÓN: La escritura pública decompraventa se suscribirá una vez el adjudicatario haya cancelado la totalidad del valor de venta, cumpla los requisitos exigidos para la transferencia del dominio y se haya culminado el saneamiento jurídico-registral descrito en este catálogo.  ENTREGA DEL INMUEBLE: La entrega se efectuará conforme a lo pactado en la promesa de compraventa, una vez cumplidas las condiciones de pago, escrituración y registro.  El inmueble se entregará en el estado material y jurídico informado en los documentosdel proceso, sujeto al saneamiento jurídico-registral a cargo del Departamento del Tolima.  CONDICIONES ESPECIALES Y JURÍDICAS  DECLARACIÓN DEL COMPRADOR: El comprador declara, bajo la gravedad de juramento, que se entiende prestado con la suscripción del acta de adjudicación, que conoce el inmueble, que tuvo la oportunidad de visitarlo previamente a la subasta y que conoce y acepta la información y las condiciones contenidas en los documentos del proceso.  SITUACIÓN JURÍDICO-REGISTRAL: En la anot",
+   "tipo_venta": "Subasta virtual",
+   "comision_pct": null,
+   "recargos": {
+    "comision_pct": null,
+    "iva_comision_pct": null,
+    "iva_venta_pct": null,
+    "impuesto_remate_pct": null,
+    "segun_descripcion": false
+   },
+   "estado": "abierto",
+   "visto_primera_vez": "2026-12-18T06:29:31-05:00",
+   "extra": {
+    "visitas": 21,
+    "familia": "*Inmuebles",
+    "subcategoria": "Hotel",
+    "direccion_exhibicion": "Carrera 2A y 3A No. 2-58/60/56",
+    "horario_exhibicion": "Cita Previa: Bryan Rojas Cel.310 4429652 almacen@t"
+   },
+   "nuevo": true
   },
   {
    "fuente": "el_martillo",
@@ -8650,7 +7664,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Cll 59B 18C Sur Planta Colaceites",
-    "visits": 3592
+    "visits": 3601
    },
    "nuevo": false
   },
@@ -8684,7 +7698,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Km 31 La Mina Via San Roque",
-    "visits": 2279
+    "visits": 2291
    },
    "nuevo": false
   },
@@ -8719,7 +7733,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 9025
+    "visits": 9062
    },
    "nuevo": false
   }
