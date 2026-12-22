@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T06:38:37-05:00",
+ "generado": "2026-12-22T06:34:03-05:00",
  "lotes": [
   {
    "fuente": "el_martillo",
@@ -30,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 267,
+    "visitas": 310,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
@@ -67,11 +67,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 616,
+    "visitas": 725,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
-    "horario_exhibicion": "Cita Previa: Cristian Castro 3168300964"
+    "horario_exhibicion": "Cita Previa: Cristian Castro 3168300964",
+    "numero_ofertas": 5
    },
    "nuevo": false
   },
@@ -104,11 +105,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 313,
+    "visitas": 354,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Calle 44 No. 10 -13",
-    "horario_exhibicion": "Cita Previa: Cristian Castro 3168300964"
+    "horario_exhibicion": "Cita Previa: Cristian Castro 3168300964",
+    "numero_ofertas": 2
    },
    "nuevo": false
   },
@@ -141,7 +143,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 129,
+    "visitas": 147,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "CL 33 25 36, Centro Girón",
@@ -178,7 +180,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 576,
+    "visitas": 709,
     "familia": "Vehículos",
     "subcategoria": "Bus",
     "direccion_exhibicion": "CL 7 3 02",
@@ -215,11 +217,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 179,
+    "visitas": 215,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
-    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641"
+    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -252,7 +255,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 131,
+    "visitas": 160,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
@@ -289,11 +292,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 161,
+    "visitas": 190,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "BODEGA AMERICA CALLE 45 #79A-26 - DETRAS DEL MERCA",
-    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641"
+    "horario_exhibicion": "Sebastian Lopez Ruiz, celular: 302-4448641",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -326,7 +330,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 154,
+    "visitas": 172,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Planta Eléctrica",
     "direccion_exhibicion": "Kilometro 5 Vía Apartado - Carepa",
@@ -363,10 +367,11 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 151,
+    "visitas": 188,
     "familia": "Muebles",
     "subcategoria": "Varios",
-    "horario_exhibicion": "Exhibición: Únicamente por fotografías"
+    "horario_exhibicion": "Exhibición: Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -399,7 +404,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 152,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -435,10 +440,11 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 121,
+    "visitas": 143,
     "familia": "Muebles",
     "subcategoria": "Varios",
-    "horario_exhibicion": "Exhibición: Únicamente por fotografías"
+    "horario_exhibicion": "Exhibición: Únicamente por fotografías",
+    "numero_ofertas": 2
    },
    "nuevo": false
   },
@@ -471,7 +477,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 120,
+    "visitas": 140,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -507,10 +513,11 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 125,
+    "visitas": 147,
     "familia": "Muebles",
     "subcategoria": "Varios",
-    "horario_exhibicion": "Exhibición: Únicamente por fotografías"
+    "horario_exhibicion": "Exhibición: Únicamente por fotografías",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -543,7 +550,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 139,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -579,7 +586,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 121,
+    "visitas": 144,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -615,7 +622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 118,
+    "visitas": 140,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "horario_exhibicion": "Exhibición: Únicamente por fotografías"
@@ -651,7 +658,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 98,
+    "visitas": 111,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 9 #32A-04",
@@ -688,7 +695,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 112,
+    "visitas": 129,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Calle 48 Nro 73 - 10 (Bajos del Estadio Atanasio G",
@@ -725,7 +732,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 113,
+    "visitas": 127,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "Calle 30 #30-13",
@@ -762,7 +769,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 99,
     "familia": "Elementos Varios",
     "subcategoria": "Artículos Eléctricos",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -799,7 +806,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 103,
     "familia": "Muebles",
     "subcategoria": "Sillas",
     "direccion_exhibicion": "Autopista Medellin Kilometro 14 El Cerezo - Madrid",
@@ -836,7 +843,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 94,
+    "visitas": 108,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "CALLE 35 NO. 19-65, PISO 7. ED. BANCO POPULAR. BUC",
@@ -873,7 +880,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 102,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
@@ -910,7 +917,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 92,
+    "visitas": 105,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CALLE 82 No. 55-55 PISO 4 / BARRANQUILLA",
@@ -947,7 +954,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 90,
+    "visitas": 101,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
@@ -984,7 +991,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 100,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA BARRANQUILLA - CARRERA 44  No. 38-11  Barr",
@@ -1021,7 +1028,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 88,
+    "visitas": 103,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 72  no. 48-  76  local 1 Barranquilla",
@@ -1058,7 +1065,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 101,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
@@ -1095,7 +1102,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 122,
+    "visitas": 142,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "GOBERNACIÓN DEL ATLÁNTICO CALLE 40 NO 45-46, PISO"
@@ -1131,7 +1138,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 85,
+    "visitas": 96,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "BARRIO PIE DEL CERRO ENTRE CALLE 30 CARTAGENA",
@@ -1168,7 +1175,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 89,
+    "visitas": 99,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
@@ -1205,7 +1212,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 84,
+    "visitas": 94,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CLL 2 No. 4 - 31",
@@ -1242,7 +1249,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 91,
+    "visitas": 100,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "CLL. 3 No. 2 - 05 (ATRIO DE LA PARROQUIA)",
@@ -1279,11 +1286,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 117,
+    "visitas": 126,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cr. 13 #27-47 Ed. Centro Internacional",
-    "horario_exhibicion": "Cita previa: Mario Alexander Torres Cel. 322441097"
+    "horario_exhibicion": "Cita previa: Mario Alexander Torres Cel. 322441097",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -1316,7 +1324,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 210,
+    "visitas": 259,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "Calle 7 No.4-116 Tanque de Distribución de Empocab",
@@ -1353,7 +1361,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-12T06:58:53-05:00",
    "extra": {
-    "visitas": 104,
+    "visitas": 115,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cra 7 Nro 1A-52",
@@ -1390,7 +1398,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 22,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
@@ -1427,7 +1435,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 22,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
@@ -1464,7 +1472,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 13,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1501,7 +1509,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 90,
+    "visitas": 117,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1538,7 +1546,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 15,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1575,7 +1583,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 34,
+    "visitas": 38,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1612,7 +1620,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 22,
+    "visitas": 25,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1649,7 +1657,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 74 # 76-50",
@@ -1686,7 +1694,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
@@ -1723,7 +1731,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1760,7 +1768,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 14,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1797,7 +1805,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1834,7 +1842,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1871,7 +1879,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 31,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1908,7 +1916,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 42,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1945,7 +1953,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1982,7 +1990,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2019,7 +2027,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 13,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2056,7 +2064,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2093,7 +2101,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2130,7 +2138,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2167,7 +2175,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2204,7 +2212,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2241,7 +2249,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -2278,7 +2286,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 25,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2315,7 +2323,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 14,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2352,7 +2360,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 15,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2389,7 +2397,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2426,7 +2434,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 16,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2463,7 +2471,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2500,7 +2508,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 19,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2537,7 +2545,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 19,
+    "visitas": 27,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2574,7 +2582,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 24,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2611,7 +2619,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 16,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2648,7 +2656,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 17,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -2685,7 +2693,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2722,7 +2730,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 18,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2759,7 +2767,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2796,7 +2804,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -2833,7 +2841,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2870,7 +2878,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 21,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CALLE 37 # 18-35",
@@ -2907,7 +2915,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2944,7 +2952,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -2981,7 +2989,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 17,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -3018,7 +3026,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -3055,7 +3063,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -3092,7 +3100,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 18,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -3129,7 +3137,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 35,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -3166,7 +3174,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 14,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -3203,7 +3211,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 183,
+    "visitas": 241,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Maq Inds Construccion",
     "direccion_exhibicion": "Calle 6 No. 3-26 /30/34/38",
@@ -3240,7 +3248,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 430,
+    "visitas": 506,
     "familia": "*Inmuebles",
     "subcategoria": "Lote de Terreno",
     "direccion_exhibicion": "Carrera 1 No. 2 - 06",
@@ -3277,7 +3285,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 143,
+    "visitas": 56,
     "familia": "*Inmuebles",
     "subcategoria": "Hotel",
     "direccion_exhibicion": "Carrera 2A y 3A No. 2-58/60/56",
@@ -3314,7 +3322,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 341,
+    "visitas": 423,
     "familia": "Inmuebles",
     "subcategoria": "Casa",
     "direccion_exhibicion": "CARRERA 20 CL 23 SUR 25 INT 170",
@@ -3352,7 +3360,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Cll 59B 18C Sur Planta Colaceites",
-    "visits": 3633
+    "visits": 3642
    },
    "nuevo": false
   },
@@ -3386,7 +3394,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Km 31 La Mina Via San Roque",
-    "visits": 2325
+    "visits": 2331
    },
    "nuevo": false
   },
@@ -3421,7 +3429,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 9141
+    "visits": 9155
    },
    "nuevo": false
   }
