@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T06:39:48-05:00",
+ "generado": "2026-12-29T06:38:54-05:00",
  "lotes": [
   {
    "fuente": "el_martillo",
@@ -30,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 481,
+    "visitas": 554,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Maq Inds Construccion",
     "direccion_exhibicion": "Calle 6 No. 3-26 /30/34/38",
@@ -67,11 +67,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 1062,
+    "visitas": 1224,
     "familia": "*Inmuebles",
     "subcategoria": "Lote de Terreno",
     "direccion_exhibicion": "Carrera 1 No. 2 - 06",
-    "horario_exhibicion": "Cita Previa: 318-6940969"
+    "horario_exhibicion": "Cita Previa: 318-6940969",
+    "numero_ofertas": 1
    },
    "nuevo": false
   },
@@ -104,7 +105,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-18T06:29:31-05:00",
    "extra": {
-    "visitas": 201,
+    "visitas": 250,
     "familia": "*Inmuebles",
     "subcategoria": "Hotel",
     "direccion_exhibicion": "Carrera 2A y 3A No. 2-58/60/56",
@@ -141,7 +142,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 66,
+    "visitas": 97,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "Calle 73 No. 11-66",
@@ -163,9 +164,46 @@
    "deposito_valor": 6040000.0,
    "fecha_apertura": "2026-12-28T12:00:00-05:00",
    "fecha_cierre": "2026-12-29T16:00:00-05:00",
-   "foto": null,
+   "foto": "data/fotos/el_martillo/914-224797.jpg",
    "departamento": "Bogota D.C.",
    "descripcion": "<a href=\"https://youtu.be/BW1ghA5sLsU\">\n  <span style=\"color: #F99B35;\">Para ver el video del  vehículo haga clic aquí</span>\n</a>\nAutomóvil, Marca Chevrolet Sonic, Tipo Sedan, Año 2014, Color Negro Carbono, Serie 3G1J85CC6ES507669, Chasis No. 3G1J85CC6ES507669, Motor No.  3G1J85CC6ES507669, Placa ODT006.***   VALIDO...UNICAMENTE...PARA...TRASPASO   ***  Impuestos de tránsito, Costos y trámites de traspaso, renovación del Seguro Obligatorio de Accidentes de Tránsito - SOAT, Certificado de Revisión Técnico Mecánica - RTM, cambio o reposición de placas (si fuese el caso) y cambio de servicio oficial a particular (según Decretos No. 2640 de Nov/14/2002 y No. 3178 de Dic/20/2002), a cargo del adjudicatario.   SOAT vencido 14/05/2024; Revisión técnico-mecánica vencida: 31/05/2024   En caso de presentarse deudas por vigencias de años anteriores por impuestos municipales o departamentales, derechos tránsito, movilización, semaforización, moras, sanciones, renovación del Certificado SOAT y/o Certificado de RTM a cargo de comprador. Costos y trámites de traspaso, cambio o reposición de placas (si fuese el caso) a cargo delComprador.  Serán a cargo del adjudicatario todos los trámites y costos que se originen, a saber: matrícula, impuesto de rodamiento, semaforización, derechos tránsito, movilización, Seguro Obligatorio de Accidentes de Tránsito SOAT, toma de improntas, gastos y cualquier otro tipo de obligación que se genere.   Por tratarse de un vehículo que para la fecha de la subasta no cuenta con la revisión técnico mecánica vigente, el adjudicatario deberá consignar junto con el saldo de la adjudicación a título de garantía, una suma de ocho millones de pesos ($8.000.000) de esta manera se hace entrega del vehículo para que el adjudicatario bajo su cuenta y costo realice las reparaciones mecánicas que requiere el vehículo para la obtención del certificado de RTM, el trámite del traspaso incluido las reparaciones mecánicas para la obtención de certificado de RTM debe ser en un término no mayor a 20 días hábiles. Una vez cumpla con el traspaso del vehículo a su nombre y previa entrega de los soportes correspondientes a La Entidad Vendedora, dicha Entidad Vendedora notificará al Martillo por escrito para que efectúe el reembolso del valor de la garantía a favor del adjudicatario.La devolución de esta garantía la autorizará por escrito al FONDO DE PASIVO SOCIAL FERROCARRILES NACIONALES DE COLOMBIA al MARTILLO del BANCO POPULAR siempre y cuando se haya establecido ",
+   "tipo_venta": "Subasta virtual",
+   "comision_pct": 2.5,
+   "recargos": {
+    "comision_pct": 2.5,
+    "iva_comision_pct": 19.0,
+    "iva_venta_pct": null,
+    "impuesto_remate_pct": null,
+    "segun_descripcion": true
+   },
+   "estado": "abierto",
+   "visto_primera_vez": "2026-12-24T06:37:44-05:00",
+   "extra": {
+    "visitas": 134,
+    "familia": "Vehículos",
+    "subcategoria": "Automóvil",
+    "direccion_exhibicion": "Carrera 62 No. 17 B 24",
+    "horario_exhibicion": "Cita previa: IlbaCorredor Cel. 313 2013259"
+   },
+   "nuevo": false
+  },
+  {
+   "fuente": "el_martillo",
+   "id": "914-224798",
+   "entidad": "Fondo De Pasivo Social De Ferrocarriles Nacionales",
+   "numero_lote": "0003",
+   "titulo": "Automóvil: <a href=\"https://youtu.be/n2XKGkJedyg\"> <span style=\"color: #F99B35;\">Para ver el video…",
+   "categoria": "carro",
+   "ciudad": "Bogota",
+   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224798&auctionTypeName=Venta%20Virtual",
+   "precio_base": 35300000.0,
+   "deposito_pct": 20.0,
+   "deposito_valor": 7060000.0,
+   "fecha_apertura": "2026-12-28T12:00:00-05:00",
+   "fecha_cierre": "2026-12-29T16:00:00-05:00",
+   "foto": "data/fotos/el_martillo/914-224798.jpg",
+   "departamento": "Bogota D.C.",
+   "descripcion": "<a href=\"https://youtu.be/n2XKGkJedyg\">\n  <span style=\"color: #F99B35;\">Para ver el video del  vehículo haga clic aquí</span>\n</a>\nAutomóvil, Marca Chevrolet Captiva Sport, Tipo Station Wagon, Año 2015, Color Blanco Ártico, Serie 3GNAL7EKOFS500182, Chasis No. 3GNAL7EKOFS500182, Motor No.  CFS500182, Placa ODT068.***   VALIDO...UNICAMENTE...PARA...TRASPASO   ***  Impuestos de tránsito, Costos y trámites de traspaso, renovación del Seguro Obligatorio de Accidentes de Tránsito - SOAT, Certificado de Revisión Técnico Mecánica - RTM, cambio o reposición de placas (si fuese el caso) y cambio de servicio oficial a particular (según Decretos No. 2640 de Nov/14/2002 y No. 3178 de Dic/20/2002), a cargo del adjudicatario.   SOAT vencido 02/09/2024; Revisión técnico-mecánica vencida: 03/10/2023.   En caso de presentarse deudas por vigencias de años anteriores por impuestos municipales o departamentales, derechos tránsito, movilización, semaforización, moras, sanciones, renovación del Certificado SOAT y/o Certificado de RTM a cargo de comprador. Costos y trámites de traspaso, cambio o reposición de placas (si fuese el caso) acargo del Comprador.  Serán a cargo del adjudicatario todos los trámites y costos que se originen, a saber: matrícula, impuesto de rodamiento, semaforización, derechos tránsito, movilización, Seguro Obligatorio de Accidentes de Tránsito SOAT, toma de improntas, gastos y cualquier otro tipo de obligación que se genere.   Por tratarse de un vehículo que para la fecha de la subasta no cuenta con la revisión técnico mecánica vigente, el adjudicatario deberá consignar junto con el saldo de la adjudicación a título de garantía, una suma de ocho millones de pesos ($8.000.000) de esta manera se hace entrega del vehículo para que el adjudicatario bajo su cuenta y costo realice las reparaciones mecánicas que requiere el vehículo para la obtención del certificado de RTM, el trámite del traspaso incluido las reparaciones mecánicas para la obtención de certificado de RTM debe ser en un término no mayor a 20 días hábiles. Una vez cumpla con el traspaso del vehículo a su nombre y previa entrega de los soportes correspondientes a La Entidad Vendedora, dicha Entidad Vendedora notificará al Martillo por escrito para que efectúe el reembolso del valor de la garantía a favor del adjudicatario.    La devolución de esta garantía la autorizará por escrito al FONDO DE PASIVO SOCIAL FERROCARRILES NACIONALES DE COLOMBIA al MARTILLO del BANCO POPULAR siempre y cuando se haya",
    "tipo_venta": "Subasta virtual",
    "comision_pct": 2.5,
    "recargos": {
@@ -188,43 +226,6 @@
   },
   {
    "fuente": "el_martillo",
-   "id": "914-224798",
-   "entidad": "Fondo De Pasivo Social De Ferrocarriles Nacionales",
-   "numero_lote": "0003",
-   "titulo": "Automóvil: <a href=\"https://youtu.be/n2XKGkJedyg\"> <span style=\"color: #F99B35;\">Para ver el video…",
-   "categoria": "carro",
-   "ciudad": "Bogota",
-   "enlace": "https://www.elmartillo.com.co/web/zona-comercial/detalle-virtuales?estateId=224798&auctionTypeName=Venta%20Virtual",
-   "precio_base": 35300000.0,
-   "deposito_pct": 20.0,
-   "deposito_valor": 7060000.0,
-   "fecha_apertura": "2026-12-28T12:00:00-05:00",
-   "fecha_cierre": "2026-12-29T16:00:00-05:00",
-   "foto": null,
-   "departamento": "Bogota D.C.",
-   "descripcion": "<a href=\"https://youtu.be/n2XKGkJedyg\">\n  <span style=\"color: #F99B35;\">Para ver el video del  vehículo haga clic aquí</span>\n</a>\nAutomóvil, Marca Chevrolet Captiva Sport, Tipo Station Wagon, Año 2015, Color Blanco Ártico, Serie 3GNAL7EKOFS500182, Chasis No. 3GNAL7EKOFS500182, Motor No.  CFS500182, Placa ODT068.***   VALIDO...UNICAMENTE...PARA...TRASPASO   ***  Impuestos de tránsito, Costos y trámites de traspaso, renovación del Seguro Obligatorio de Accidentes de Tránsito - SOAT, Certificado de Revisión Técnico Mecánica - RTM, cambio o reposición de placas (si fuese el caso) y cambio de servicio oficial a particular (según Decretos No. 2640 de Nov/14/2002 y No. 3178 de Dic/20/2002), a cargo del adjudicatario.   SOAT vencido 02/09/2024; Revisión técnico-mecánica vencida: 03/10/2023.   En caso de presentarse deudas por vigencias de años anteriores por impuestos municipales o departamentales, derechos tránsito, movilización, semaforización, moras, sanciones, renovación del Certificado SOAT y/o Certificado de RTM a cargo de comprador. Costos y trámites de traspaso, cambio o reposición de placas (si fuese el caso) acargo del Comprador.  Serán a cargo del adjudicatario todos los trámites y costos que se originen, a saber: matrícula, impuesto de rodamiento, semaforización, derechos tránsito, movilización, Seguro Obligatorio de Accidentes de Tránsito SOAT, toma de improntas, gastos y cualquier otro tipo de obligación que se genere.   Por tratarse de un vehículo que para la fecha de la subasta no cuenta con la revisión técnico mecánica vigente, el adjudicatario deberá consignar junto con el saldo de la adjudicación a título de garantía, una suma de ocho millones de pesos ($8.000.000) de esta manera se hace entrega del vehículo para que el adjudicatario bajo su cuenta y costo realice las reparaciones mecánicas que requiere el vehículo para la obtención del certificado de RTM, el trámite del traspaso incluido las reparaciones mecánicas para la obtención de certificado de RTM debe ser en un término no mayor a 20 días hábiles. Una vez cumpla con el traspaso del vehículo a su nombre y previa entrega de los soportes correspondientes a La Entidad Vendedora, dicha Entidad Vendedora notificará al Martillo por escrito para que efectúe el reembolso del valor de la garantía a favor del adjudicatario.    La devolución de esta garantía la autorizará por escrito al FONDO DE PASIVO SOCIAL FERROCARRILES NACIONALES DE COLOMBIA al MARTILLO del BANCO POPULAR siempre y cuando se haya",
-   "tipo_venta": "Subasta virtual",
-   "comision_pct": 2.5,
-   "recargos": {
-    "comision_pct": 2.5,
-    "iva_comision_pct": 19.0,
-    "iva_venta_pct": null,
-    "impuesto_remate_pct": null,
-    "segun_descripcion": true
-   },
-   "estado": "abierto",
-   "visto_primera_vez": "2026-12-24T06:37:44-05:00",
-   "extra": {
-    "visitas": 85,
-    "familia": "Vehículos",
-    "subcategoria": "Automóvil",
-    "direccion_exhibicion": "Carrera 62 No. 17 B 24",
-    "horario_exhibicion": "Cita previa: IlbaCorredor Cel. 313 2013259"
-   },
-   "nuevo": false
-  },
-  {
-   "fuente": "el_martillo",
    "id": "914-224799",
    "entidad": "Fondo De Pasivo Social De Ferrocarriles Nacionales",
    "numero_lote": "0004",
@@ -237,7 +238,7 @@
    "deposito_valor": 7060000.0,
    "fecha_apertura": "2026-12-28T12:00:00-05:00",
    "fecha_cierre": "2026-12-29T16:00:00-05:00",
-   "foto": null,
+   "foto": "data/fotos/el_martillo/914-224799.jpg",
    "departamento": "Bogota D.C.",
    "descripcion": "<a href=\"https://youtu.be/0aIM4A5_I5Q\">\n  <span style=\"color: #F99B35;\">Para ver el video del  vehículo haga clic aquí</span>\n</a>\nAutomóvil, Marca Chevrolet Captiva Sport, Tipo Station Wagon, Año 2015, Color Blanco Ártico, Serie 3GNAL7EK5FS504678, Chasis No. 3GNAL7EK5FS504678, Motor No.  CFS504678, Placa ODT069.***   VALIDO...UNICAMENTE...PARA...TRASPASO   ***  Impuestos de tránsito, Costos y trámites de traspaso, renovación del Seguro Obligatorio de Accidentes de Tránsito - SOAT, Certificado de Revisión Técnico Mecánica - RTM, cambio o reposición de placas (si fuese el caso) y cambio de servicio oficial a particular (según Decretos No. 2640 de Nov/14/2002 y No. 3178 de Dic/20/2002), a cargo del adjudicatario.   SOAT vencido 21/09/2024; Revisión técnico-mecánica vencida: 03/10/2023.   En caso de presentarse deudas por vigencias de años anteriores por impuestos municipales o departamentales, derechos tránsito, movilización, semaforización, moras, sanciones, renovación del Certificado SOAT y/o Certificado de RTM a cargo de comprador. Costos y trámites de traspaso, cambio o reposición de placas (si fuese el caso) acargo del Comprador.  Serán a cargo del adjudicatario todos los trámites y costos que se originen, a saber: matrícula, impuesto de rodamiento, semaforización, derechos tránsito, movilización, Seguro Obligatorio de Accidentes de Tránsito SOAT, toma de improntas, gastos y cualquier otro tipo de obligación que se genere.   Por tratarse de un vehículo que para la fecha de la subasta no cuenta con la revisión técnico mecánica vigente, el adjudicatario deberá consignar junto con el saldo de la adjudicación a título de garantía, una suma de ocho millones de pesos ($8.000.000) de esta manera se hace entrega del vehículo para que el adjudicatario bajo su cuenta y costo realice las reparaciones mecánicas que requiere el vehículo para la obtención del certificado de RTM, el trámite del traspaso incluido las reparaciones mecánicas para la obtención de certificado de RTM debe ser en un término no mayor a 20 días hábiles. Una vez cumpla con el traspaso del vehículo a su nombre y previa entrega de los soportes correspondientes a La Entidad Vendedora, dicha Entidad Vendedora notificará al Martillo por escrito para que efectúe el reembolso del valor de la garantía a favor del adjudicatario.La devolución de esta garantía la autorizará por escrito al FONDO DE PASIVO SOCIAL FERROCARRILES NACIONALES DE COLOMBIA al MARTILLO del BANCO POPULAR siempre y cuando se haya est",
    "tipo_venta": "Subasta virtual",
@@ -252,7 +253,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 81,
+    "visitas": 94,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "Carrera 62 No. 17 B 24",
@@ -289,7 +290,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 67,
+    "visitas": 87,
     "familia": "Repuestos",
     "subcategoria": "Maq Industrial",
     "direccion_exhibicion": "Talleres el Corzo en Facatativá / Cundinamarca",
@@ -326,7 +327,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 76,
+    "visitas": 98,
     "familia": "Repuestos",
     "subcategoria": "Maq Industrial",
     "direccion_exhibicion": "Talleres el Corzo en Facatativá / Cundinamarca",
@@ -363,7 +364,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 63,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -400,7 +401,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 46,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -437,7 +438,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 26,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -474,7 +475,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 40,
+    "visitas": 62,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -511,7 +512,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 37,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -548,7 +549,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 32,
+    "visitas": 58,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 48 # 20-01",
@@ -585,7 +586,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 24,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -622,7 +623,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 25,
+    "visitas": 45,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -659,7 +660,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 22,
+    "visitas": 39,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -696,7 +697,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 39,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -733,7 +734,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 29,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 48 # 20-01",
@@ -770,7 +771,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 37,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CALLE 37 # 18-35",
@@ -807,7 +808,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 38,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -844,7 +845,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -881,7 +882,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 20,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -918,7 +919,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 47,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -955,7 +956,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 18,
+    "visitas": 27,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -992,7 +993,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1029,7 +1030,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 12,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1066,7 +1067,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 17,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1103,7 +1104,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 30,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1140,7 +1141,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 17,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1177,7 +1178,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 13,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1214,7 +1215,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 23,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1251,7 +1252,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 53,
+    "visitas": 102,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1288,7 +1289,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 33,
+    "visitas": 44,
     "familia": "Vehículos",
     "subcategoria": "Camión",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1325,7 +1326,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 41,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1362,7 +1363,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 18,
+    "visitas": 25,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 48 # 17 -109 AV. LAS VEGAS",
@@ -1399,7 +1400,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 22,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
@@ -1436,7 +1437,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CALLE 37 # 18-35",
@@ -1473,7 +1474,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 25,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1510,7 +1511,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 15,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CALLE 37 # 18-35",
@@ -1547,7 +1548,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 17,
+    "visitas": 23,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
@@ -1584,7 +1585,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 21,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
@@ -1621,7 +1622,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
@@ -1658,7 +1659,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 640,
+    "visitas": 707,
     "familia": "Inmuebles",
     "subcategoria": "Casa",
     "direccion_exhibicion": "CARRERA 20 CL 23 SUR 25 INT 170",
@@ -1695,7 +1696,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 48,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Carrera 49B #90-73, Barrio La Pinuela",
@@ -1732,7 +1733,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 37,
+    "visitas": 71,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "LA CAMPIÑA - VEREDA EL CERRO",
@@ -1769,7 +1770,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 58,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "El Oasis Primer LT - Base Militar- Vereda La Herra",
@@ -1806,7 +1807,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 28,
+    "visitas": 57,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Lote 2 El Camning - Vereda Quebrada Seca",
@@ -1843,7 +1844,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 31,
+    "visitas": 63,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Carrera 7 #11-58",
@@ -1865,7 +1866,7 @@
    "deposito_valor": 600000.0,
    "fecha_apertura": "2027-01-05T12:00:00-05:00",
    "fecha_cierre": "2027-01-06T10:30:00-05:00",
-   "foto": null,
+   "foto": "data/fotos/el_martillo/914-224739.jpg",
    "departamento": "Bolivar",
    "descripcion": "Lote compuesto por un (1) aire acondicionado central tipo paquete (Rooftop), marca TRANE, modelo MTZH06013XXB0, con capacidad de refrigeración de 60.000 BTU/h (5 toneladas), alimentación eléctrica de 208-230 V, frecuencia de 60 Hz, refrigerante R410A, ductos de ventilación, conexiones, accesorios, estructura de soporte y carpa con su respectiva estructura de montaje. ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado.  La mejor oferta se remitirá a la ENTIDAD VENDEDORA para su estudio. Posteriormente, la ENTIDAD VENDEDORA Notificará a EL MARTILLO su decisión. la ENTIDAD VENDEDORA contará con un plazo máximo de tres (3) días hábiles siguientes a la subasta para comunicar su respuesta. Una vez recibida la decisión, EL MARTILLO notificará al ofertante por correo electrónico. En caso de aceptación de la oferta, el adjudicatario dispondrá de unplazo máximo de cuatro (4) días hábiles, contados a partir del día siguiente a la notificación realizada por EL MARTILLO, para realizar el pago del saldo restante. IMPORTANTE: La presentación de una oferta no implica su aceptación; Ni EL MARTILLO Banco Popular ni la ENTIDAD VENDEDORA reconocerán valor económico alguno por perjuicios derivados de la no aceptación de la oferta; la ENTIDAD VENDEDORA se reserva el derecho de aceptar o rechazar cualquier oferta, sin que exista obligación de justificar la decisión adoptada. El lote se vende como cuerpo cierto, el adjudicatario se compromete a retirar la totalidad de este al barrer; la Entidad Vendedora entregará el lote en el orden que considere conveniente y se reserva el derecho de entregar elementos que a su juicio no hagan parte del lote ofertado. Los interesados podrán hacer visitas previas al lote para hacer una idea clara de los elementos que componen el lote, la cual podrá ser coordinada con el funcionario encargado de la Entidad Vendedora.  Este lote se subasta en el estado y sitio en que se encuentra y en la forma como ha sido observado. No se ofrece garantía alguna (expresa ni implícita) sobre la calidad, buen funcionamiento, idoneidad, cualidad, aptitud, capacidad, o competencia de los bienes. Las proyecciones o fotografías de los bienes a enajenar publicadas en la subasta son exposiciones que no comprometen al Martillo ni a la Entidad Vendedora sobre el estado real del bien a subastar o los elementos que lo compongan,s",
    "tipo_venta": "Subasta virtual",
@@ -1880,7 +1881,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 44,
+    "visitas": 81,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Equipo Refrigeracion",
     "direccion_exhibicion": "Transversal 53 No. 21-65, Barrio El Bosque",
@@ -1902,7 +1903,7 @@
    "deposito_valor": 200000.0,
    "fecha_apertura": "2027-01-05T12:00:00-05:00",
    "fecha_cierre": "2027-01-06T10:30:00-05:00",
-   "foto": null,
+   "foto": "data/fotos/el_martillo/914-224740.jpg",
    "departamento": "Bolivar",
    "descripcion": "Lote compuesto por planta eléctrica, reflectores, paneles de iluminación, extensiones y accesorios eléctricos, sillas, mesas, butacos, camillas de emergencia, canecas para residuos, estructuras para puntos ecológicos, estación portátil de lavado de manos, tanques plásticos de almacenamiento, tanques IBC, recipientes metálicos, cilindros de gas de calibración, carretilla, mangueras de succión, elementos de protección personal, extintor, cámara de humo, recipientes para ensayos, cajas plásticas, baldes, materiales de embalaje, accesorios y demás elementos de uso industrial y operativo relacionados en el inventario.ESTA ES UNA SUBASTA CON PRECIO BASE DE RESERVA. Para este lote se recibirán ofertas virtuales para pre-adjudicación, previa constitución del depósito previo de seriedad requerido por el lote ofertado.  La mejor oferta se remitirá a la ENTIDAD VENDEDORA para su estudio. Posteriormente, la ENTIDAD VENDEDORA Notificará a EL MARTILLO su decisión. la ENTIDAD VENDEDORA contará con unplazo máximo de tres (3) días hábiles siguientes a la subasta para comunicar su respuesta. Una vez recibida la decisión, EL MARTILLO notificará al ofertante por correo electrónico. En caso de aceptación de la oferta, el adjudicatario dispondrá de un plazo máximo de cuatro (4) días hábiles, contados a partir del día siguiente a la notificación realizada por EL MARTILLO, para realizar el pago del saldo restante. IMPORTANTE: La presentación de una oferta no implica su aceptación; Ni EL MARTILLO Banco Popular ni la ENTIDAD VENDEDORA reconocerán valor económico alguno por perjuicios derivados de la no aceptación de la oferta; la ENTIDAD VENDEDORA se reserva el derecho de aceptar o rechazar cualquier oferta, sin que exista obligación de justificar la decisión adoptada. El lote se vende como cuerpo cierto, el adjudicatario se compromete a retirar la totalidad de este al barrer; la Entidad Vendedora entregará el lote en el orden que considere conveniente y se reserva el derecho de entregar elementos que a su juicio no hagan parte del lote ofertado. Los interesados podrán hacer visitas previas al lote para hacer una idea clara de los elementos que componen el lote, la cual podrá ser coordinada con el funcionario encargado de la Entidad Vendedora.  Este lote se subasta en el estado y sitio en que se encuentra y en la forma como ha sido observado. No se ofrece garantía alguna (expresa ni implícita) sobre la calidad, buen funcionamiento, idoneidad, cualidad, aptitud, capacidad, o compete",
    "tipo_venta": "Subasta virtual",
@@ -1917,7 +1918,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 73,
+    "visitas": 123,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Transversal 53 No. 21-65, Barrio El Bosque",
@@ -1954,7 +1955,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 101,
+    "visitas": 163,
     "familia": "Vehículos",
     "subcategoria": "Motocarro",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -1991,7 +1992,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 688,
+    "visitas": 927,
     "familia": "Vehículos",
     "subcategoria": "Microbus",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2028,7 +2029,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 595,
+    "visitas": 808,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2065,7 +2066,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 713,
+    "visitas": 966,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2102,7 +2103,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 714,
+    "visitas": 898,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2139,7 +2140,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 217,
+    "visitas": 297,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2176,7 +2177,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 252,
+    "visitas": 331,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2213,7 +2214,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 254,
+    "visitas": 344,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -2250,7 +2251,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 273,
+    "visitas": 391,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Comfenalco Lote Oriente, Vereda la Playa sector si",
@@ -2288,7 +2289,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Cll 59B 18C Sur Planta Colaceites",
-    "visits": 3672
+    "visits": 3678
    },
    "nuevo": false
   },
@@ -2322,7 +2323,7 @@
    "visto_primera_vez": "2026-12-03T16:15:51-05:00",
    "extra": {
     "address": "Km 31 La Mina Via San Roque",
-    "visits": 2356
+    "visits": 2360
    },
    "nuevo": false
   },
@@ -2357,7 +2358,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 9196
+    "visits": 9216
    },
    "nuevo": false
   }
