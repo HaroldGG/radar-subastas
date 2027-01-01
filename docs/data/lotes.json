@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T06:38:39-05:00",
+ "generado": "2027-01-01T06:36:50-05:00",
  "lotes": [
   {
    "fuente": "el_martillo",
@@ -30,7 +30,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-19T06:23:32-05:00",
    "extra": {
-    "visitas": 840,
+    "visitas": 872,
     "familia": "Inmuebles",
     "subcategoria": "Casa",
     "direccion_exhibicion": "CARRERA 20 CL 23 SUR 25 INT 170",
@@ -68,7 +68,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 76,
+    "visitas": 91,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Carrera 49B #90-73, Barrio La Pinuela",
@@ -105,7 +105,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 110,
+    "visitas": 125,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "LA CAMPIÑA - VEREDA EL CERRO",
@@ -142,7 +142,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 93,
+    "visitas": 104,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "El Oasis Primer LT - Base Militar- Vereda La Herra",
@@ -179,7 +179,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 86,
+    "visitas": 94,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Lote 2 El Camning - Vereda Quebrada Seca",
@@ -216,7 +216,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 87,
+    "visitas": 91,
     "familia": "Inmuebles",
     "subcategoria": "Lote",
     "direccion_exhibicion": "Carrera 7 #11-58",
@@ -253,7 +253,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 112,
+    "visitas": 116,
     "familia": "Maquinaria Industrial",
     "subcategoria": "Equipo Refrigeracion",
     "direccion_exhibicion": "Transversal 53 No. 21-65, Barrio El Bosque",
@@ -290,7 +290,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 165,
+    "visitas": 171,
     "familia": "Elementos Varios",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Transversal 53 No. 21-65, Barrio El Bosque",
@@ -327,7 +327,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 204,
+    "visitas": 209,
     "familia": "Vehículos",
     "subcategoria": "Motocarro",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -364,7 +364,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 1100,
+    "visitas": 1170,
     "familia": "Vehículos",
     "subcategoria": "Microbus",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -401,7 +401,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 842,
+    "visitas": 873,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -438,7 +438,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 1276,
+    "visitas": 1323,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -475,7 +475,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 1166,
+    "visitas": 1193,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -512,7 +512,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 361,
+    "visitas": 373,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -549,7 +549,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 409,
+    "visitas": 418,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -586,7 +586,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 420,
+    "visitas": 430,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Vereda la playa sector Sika KM 34 + 600",
@@ -623,7 +623,7 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-24T06:37:44-05:00",
    "extra": {
-    "visitas": 494,
+    "visitas": 506,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "Comfenalco Lote Oriente, Vereda la Playa sector si",
@@ -660,13 +660,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -697,13 +697,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 21,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -734,13 +734,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 23,
+    "visitas": 46,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -771,13 +771,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 19,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -808,13 +808,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 18,
+    "visitas": 44,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -845,13 +845,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 19,
+    "visitas": 49,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -882,13 +882,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 13,
+    "visitas": 28,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -919,13 +919,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 12,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -956,13 +956,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 13,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 48 # 20-01",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -993,13 +993,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1030,13 +1030,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 12,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1067,13 +1067,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 14,
+    "visitas": 34,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1104,13 +1104,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1141,13 +1141,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 48 # 20-01",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1178,13 +1178,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1215,13 +1215,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1252,13 +1252,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 13,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1289,13 +1289,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 35A #16 - 80 ACOPI CENTRO LOGISTICO EL COR",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1326,13 +1326,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1363,13 +1363,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1400,13 +1400,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1437,13 +1437,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1474,13 +1474,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1511,13 +1511,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 8,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1548,13 +1548,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 12,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "TRANSVERSAL 18 #11-06 PEAJE CALLE 13 ? 200 METROS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1585,13 +1585,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 9,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1622,13 +1622,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 5,
+    "visitas": 7,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1659,13 +1659,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Camioneta",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1696,13 +1696,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 6,
+    "visitas": 8,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CALLE 37 # 18-35",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1733,13 +1733,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "AVENIDA LAS VEGAS CRA 48 N° 25 SUR 136, ENVIGADO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1770,13 +1770,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 11,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "VIA 40 # 78 -12 FRENTE AL CAIMAN DEL RIO",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1807,13 +1807,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 10,
     "familia": "Vehículos",
     "subcategoria": "Automóvil",
     "direccion_exhibicion": "CARRERA 45 # 145 SUR 180 VARIANTE CALDAS",
     "horario_exhibicion": "<a href=https://bit.ly/4vDSQ6f>Inscribete aquí</a>"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1844,13 +1844,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 40,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "Calle 58 No. 58B-09",
     "horario_exhibicion": "CITA PREVIA CRISTIAN CASTRO 3168300964"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1881,13 +1881,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 29,
+    "visitas": 55,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cra 54 Nro 26-54 CAN",
     "horario_exhibicion": "Cita previa jeniffer_caicedo@bancopopular.com.co"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1918,13 +1918,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 24,
+    "visitas": 36,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "Cra 54 Nro 26-54 CAN",
     "horario_exhibicion": "Cita previa jeniffer_caicedo@bancopopular.com.co"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1955,13 +1955,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 26,
+    "visitas": 38,
     "familia": "Vehículos",
     "subcategoria": "Campero",
     "direccion_exhibicion": "AV 5 11 20 P 2 BRR CENTRO",
     "horario_exhibicion": "CITA PREVIA 3168300964"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -1992,13 +1992,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 56,
+    "visitas": 95,
     "familia": "Vehículos",
     "subcategoria": "Motocicleta",
     "direccion_exhibicion": "AV 5 11 20 P 2 BRR CENTRO",
     "horario_exhibicion": "CITA PREVIA 3168300964"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2029,13 +2029,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 30,
+    "visitas": 55,
     "familia": "Chatarra Otros",
     "subcategoria": "Varios",
     "direccion_exhibicion": "Cra 50 #12Sur-149",
     "horario_exhibicion": "CITA PREVIA"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2066,13 +2066,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 16,
+    "visitas": 34,
     "familia": "Chatarra Otros",
     "subcategoria": "Muebles y Enseres",
     "direccion_exhibicion": "KM 3.5 Vía Heliconia Vereda La Montañíta",
     "horario_exhibicion": "Jaime Bocanegra TEL: 0543838123 / 3125056820 Cita"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2103,13 +2103,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 20,
+    "visitas": 34,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "Calle 15 a # 127-70 Fontibon",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2140,13 +2140,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 17 No. 7 - 35",
     "horario_exhibicion": "Únicamente por FotografíasCel: 315-3552560"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2177,13 +2177,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CLL 2 No. 4 - 31",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2214,13 +2214,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Varios",
     "direccion_exhibicion": "CLL. 3 No. 2 - 05 (ATRIO DE LA PARROQUIA)",
     "horario_exhibicion": "Unicamente por fotografias"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2251,13 +2251,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 20,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "CALLE 35 NO. 19-65, PISO 7. ED. BANCO POPULAR. BUC",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2288,13 +2288,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 20,
     "familia": "Muebles",
     "subcategoria": "Equipos de Oficina",
     "direccion_exhibicion": "CALLE 35  No. 19-73 - BUCARAMANGA",
     "horario_exhibicion": "únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2325,13 +2325,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Archivadores",
     "direccion_exhibicion": "CALLE 82 No. 55-55 PISO 4 / BARRANQUILLA",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2362,13 +2362,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 8,
+    "visitas": 16,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Cll 39 Nro 1B-78 MONTERIA",
     "horario_exhibicion": "únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2399,13 +2399,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 7,
+    "visitas": 14,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA BARRANQUILLA - CARRERA 44  No. 38-11  Barr",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2436,13 +2436,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 16,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "Calle 72  no. 48-  76  local 1 Barranquilla",
     "horario_exhibicion": "Exhibición únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2473,13 +2473,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "OFICINA CALLE MURILLO , CALLE 45  No. 29-34 Barran",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2510,13 +2510,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 10,
+    "visitas": 18,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "AVENIDA VENEZUELA  No. 8-22  PISOS 2,3, 4 y 5",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2547,12 +2547,12 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 9,
+    "visitas": 16,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "GOBERNACIÓN DEL ATLÁNTICO CALLE 40 NO 45-46, PISO"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2583,13 +2583,13 @@
    "estado": "abierto",
    "visto_primera_vez": "2026-12-31T06:38:39-05:00",
    "extra": {
-    "visitas": 11,
+    "visitas": 19,
     "familia": "Muebles",
     "subcategoria": "Elementos Oficina",
     "direccion_exhibicion": "BARRIO PIE DEL CERRO ENTRE CALLE 30 CARTAGENA",
     "horario_exhibicion": "Únicamente por fotografías"
    },
-   "nuevo": true
+   "nuevo": false
   },
   {
    "fuente": "el_martillo",
@@ -2690,7 +2690,7 @@
    "extra": {
     "groundArea": "3,2HA",
     "address": "San Antonio - Vereda la Isla",
-    "visits": 9233
+    "visits": 9237
    },
    "nuevo": false
   }
